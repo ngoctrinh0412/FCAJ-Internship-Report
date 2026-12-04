@@ -6,7 +6,7 @@ defaultContentLanguage = "en"
 
 # Hugo theme
 theme = "hugo-theme-learn"
-
+buildFuture = true
 # Search functionality
 [outputs]
 home = ["HTML", "RSS", "JSON"]
