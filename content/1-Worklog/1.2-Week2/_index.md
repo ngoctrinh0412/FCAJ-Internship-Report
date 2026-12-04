@@ -1,57 +1,66 @@
+
 ---
 title: "Week 2 Worklog"
-date: 2024-01-01
-weight: 1
+date: 2026-10-08
+weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
 ---
-{{% notice warning %}} 
-⚠️ **Note:** The following information is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
-
 
 ### Week 2 Objectives:
 
-* Connect and get acquainted with members of First Cloud AI Journey.
-* Understand basic AWS services, how to use the console & CLI.
+* Explore methods and strategies for migrating traditional infrastructure to the AWS Cloud.
+* Understand workload assessment and cloud migration planning processes.
+* Learn how AWS VM Import/Export can be used to migrate virtual servers to Amazon EC2.
+* Study database schema conversion using AWS Schema Conversion Tool (SCT).
+* Explore database migration processes using AWS Database Migration Service (DMS).
+* Develop awareness of data integrity, downtime, security, and risk management during cloud migration.
 
 ### Tasks to be carried out this week:
-| Day | Task                                                                                                                                                                                                   | Start Date | Completion Date | Reference Material                        |
-| --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ---------- | --------------- | ----------------------------------------- |
-| 2   | - Get acquainted with FCAJ members <br> - Read and take note of internship unit rules and regulations                                                                                                   | 08/11/2025 | 08/11/2025      |
-| 3   | - Learn about AWS and its types of services <br>&emsp; + Compute <br>&emsp; + Storage <br>&emsp; + Networking <br>&emsp; + Database <br>&emsp; + ... <br>                                              | 08/12/2025 | 08/12/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 4   | - Create AWS Free Tier account <br> - Learn about AWS Console & AWS CLI <br> - **Practice:** <br>&emsp; + Create AWS account <br>&emsp; + Install & configure AWS CLI <br> &emsp; + How to use AWS CLI | 08/13/2025 | 08/13/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 5   | - Learn basic EC2: <br>&emsp; + Instance types <br>&emsp; + AMI <br>&emsp; + EBS <br>&emsp; + ... <br> - SSH connection methods to EC2 <br> - Learn about Elastic IP   <br>                            | 08/14/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
-| 6   | - **Practice:** <br>&emsp; + Launch an EC2 instance <br>&emsp; + Connect via SSH <br>&emsp; + Attach an EBS volume                                                                                     | 08/15/2025 | 08/15/2025      | <https://cloudjourney.awsstudygroup.com/> |
 
+| Day | Task | Start Date | Expected Completion Date | Reference Material |
+| --- | --- | --- | --- | --- |
+| Thu | **Cloud Migration Overview** <br> - Explore the concept of cloud migration. <br> - Study server, application, and database migration strategies. <br> - Learn about workload assessment and migration planning. <br> - Identify security, cost, and system downtime requirements. | 08/10/2026 | 08/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Fri | **Introduction to AWS VM Import/Export** <br> - Explore the functionality and use cases of AWS VM Import/Export. <br> - Study supported virtual machine image formats. <br> - Understand the roles of Amazon S3, IAM Roles, and Amazon EC2 during virtual server migration. <br> - Identify migration prerequisites. | 09/10/2026 | 09/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) |
+| Sat | **Virtual Server Migration to AWS** <br> - Study the virtual machine image preparation process. <br> - Explore how to upload virtual machine images to Amazon S3. <br> - Learn about importing virtual machines and creating Amazon Machine Images (AMIs). <br> - Study the process of launching EC2 instances from imported AMIs. <br> - Explore post-migration server validation procedures. | 10/10/2026 | 10/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) |
+| Sun | **Database Migration Overview** <br> - Explore AWS Database Migration Service (DMS). <br> - Learn about AWS Schema Conversion Tool (SCT). <br> - Distinguish between homogeneous and heterogeneous database migrations. <br> - Understand the roles of DMS and SCT in database migration. | 11/10/2026 | 11/10/2026 | [AWS DMS and SCT](https://000043.awsfcaj.com/) |
+| Mon | **Database Schema Conversion with AWS SCT** <br> - Study source and target database connection procedures. <br> - Explore compatibility assessment between database engines. <br> - Learn about converting schemas, tables, and database objects. <br> - Identify components requiring manual adjustments after conversion. | 12/10/2026 | 12/10/2026 | [AWS DMS and SCT](https://000043.awsfcaj.com/) |
+| Tue | **Database Migration with AWS DMS** <br> - Learn about Replication Instances, Source Endpoints, and Target Endpoints. <br> - Study Database Migration Task configuration. <br> - Explore Full Load and Change Data Capture (CDC). <br> - Learn about migration progress monitoring and error detection. | 13/10/2026 | 13/10/2026 | [AWS DMS and SCT](https://000043.awsfcaj.com/) |
+| Wed | **Post-Migration Validation and Assessment** <br> - Explore data integrity and consistency validation methods. <br> - Study post-migration system performance assessment. <br> - Learn about risk mitigation and rollback procedures. <br> - Consolidate knowledge of AWS VM Import/Export, DMS, and SCT. <br> - Explore resource cleanup procedures to avoid unnecessary costs. | 14/10/2026 | 14/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) <br> [AWS DMS and SCT](https://000043.awsfcaj.com/) |
 
-### Week 2 Achievements:
+### Week 2 Expected Achievements:
 
-* Understood what AWS is and mastered the basic service groups: 
-  * Compute
-  * Storage
-  * Networking 
-  * Database
-  * ...
+* **Cloud Migration Knowledge:**
+  * Understand the objectives and benefits of migrating workloads to AWS.
+  * Recognize the main stages of assessment, planning, execution, and post-migration validation.
+  * Understand migration considerations, including cost, security, performance, and downtime.
 
-* Successfully created and configured an AWS Free Tier account.
+* **Virtual Server Migration with AWS VM Import/Export:**
+  * Understand the functionality and operating principles of AWS VM Import/Export.
+  * Recognize the role of Amazon S3 in storing virtual machine images.
+  * Understand the process of converting virtual machines into Amazon Machine Images (AMIs).
+  * Understand how imported AMIs can be used to launch Amazon EC2 instances.
+  * Recognize IAM permission and role configuration requirements during migration.
 
-* Became familiar with the AWS Management Console and learned how to find, access, and use services via the web interface.
+* **Database Schema Conversion with AWS SCT:**
+  * Understand the role of AWS SCT in converting schemas between different database engines.
+  * Understand compatibility assessment between source and target database schemas.
+  * Recognize schema conversion procedures and database objects requiring manual adjustments.
 
-* Installed and configured AWS CLI on the computer, including:
-  * Access Key
-  * Secret Key
-  * Default Region
-  * ...
+* **Database Migration with AWS DMS:**
+  * Understand the architecture and fundamental components of AWS DMS.
+  * Distinguish between Replication Instances, Source Endpoints, Target Endpoints, and Migration Tasks.
+  * Understand the differences between Full Load and Change Data Capture (CDC).
+  * Understand migration monitoring, error detection, and post-migration data validation.
 
-* Used AWS CLI to perform basic operations such as:
+* **Risk Management and System Optimization:**
+  * Recognize the importance of maintaining data integrity and consistency.
+  * Understand methods for minimizing system downtime during migration.
+  * Recognize the importance of rollback plans in the event of migration failures.
+  * Understand how to identify and remove unused AWS resources to minimize unnecessary expenses.
 
-  * Check account & configuration information
-  * Retrieve the list of regions
-  * View EC2 service
-  * Create and manage key pairs
-  * Check information about running services
-  * ...
+### References
 
-* Acquired the ability to connect between the web interface and CLI to manage AWS resources in parallel.
-* ...
+* [First Cloud Journey - Migrate to AWS](https://cloudjourney.awsfcaj.com/)
+* [Migrate virtual servers with AWS VM Import/Export](https://000014.awsfcaj.com/)
+* [Database Migration with AWS DMS and SCT](https://000043.awsfcaj.com/)
