@@ -1,27 +1,27 @@
-baseURL = "https://workshop-sample.awsfcaj.com/"
+
+baseURL = "https://ngoc​trinh0412.github.io/FCAJ-Internship-Report/"
 relativeURLs = false
 canonifyURLs = false
 defaultContentLanguage = "en"
 
-# Change the default theme to be use when building the site with Hugo
+# Hugo theme
 theme = "hugo-theme-learn"
 
-# For search functionality
+# Search functionality
 [outputs]
-home = [ "HTML", "RSS", "JSON"]
+home = ["HTML", "RSS", "JSON"]
 
 [params]
-  # Change default color scheme with a variant one. Can be "red", "blue", "green".
   themeVariant = "workshop"
-  # Git hub repo link
   editURL = ""
-  description = ""
-  author = "thienlh@thienlu.com"
+  description = "AWS FCAJ Internship Report - Nguyen Thi Ngoc Trinh"
+  author = "Nguyen Thi Ngoc Trinh"
   showVisitedLinks = true
   disableBreadcrumb = false
   disableNextPrev = false
-  
+
 [Languages]
+
 [Languages.en]
 title = "Internship Report"
 weight = 1
@@ -47,7 +47,7 @@ languageName = "Tiếng Việt"
 [[Languages.vi.menu.shortcuts]]
 name = "<i class='fab fa-aws'></i> AWS Study Group - Blog"
 identifier = "AWS Study Group"
-url = "http://awsstudygroup.com"
+url = "https://awsstudygroup.com"
 weight = 20
 
 [[Languages.vi.menu.shortcuts]]

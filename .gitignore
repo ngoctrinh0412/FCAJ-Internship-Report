@@ -1,1 +1,12 @@
-public/*
+# Hugo generated files
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Environment files
+.env
+.env.local
+
+# Operating system files
+.DS_Store
+Thumbs.db
