@@ -1,126 +1,111 @@
+
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** into your report, including this warning.
-{{% /notice %}}
+# BUILDRATHON KICKOFF – CODE THE FUTURE WITH CMC GLOBAL
 
-# Summary Report: “GenAI-powered App-DB Modernization workshop”
+## Event Information
 
-### Event Objectives
+- **Event Name:** Buildrathon Kickoff: Code the Future with CMC Global – Advancing Your Career in the Era of Cloud & Generative AI.
+- **Date & Time:** 09:00 – 12:00, September 26, 2026.
+- **Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam.
+- **Organizer:** AWS Study Group – FCAJ, in collaboration with CMC Global.
+- **Role:** Attendee.
+- **Event Information:** [Buildrathon Kickoff](https://luma.com/8fe9vvps).
 
-- Share best practices in modern application design
-- Introduce Domain-Driven Design (DDD) and event-driven architecture
-- Provide guidance on selecting the right compute services
-- Present AI tools to support the development lifecycle
+## 1. Event Objectives
 
-### Speakers
+Buildrathon Kickoff marks the launch of FCAJ Buildrathon 2026 Season 01, aiming to connect technical knowledge with practical applications and career development opportunities in Cloud Computing and Artificial Intelligence.
 
-- **Jignesh Shah** – Director, Open Source Databases
-- **Erica Liu** – Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** – Assc. Specialist SA, Serverless Amazon Web Services
+The event focuses on the following objectives:
 
-### Key Highlights
+- Provide an overview of AWS Cloud, Generative AI, and emerging trends in Agentic AI.
+- Introduce AI application development techniques, including Prompt Engineering, Retrieval-Augmented Generation (RAG), Knowledge Bases, and AI Agents.
+- Create opportunities for hands-on learning, idea exchange, and real-world problem-solving.
+- Share professional experiences and career development insights in Cloud & AI.
+- Connect students with industry experts, mentors, and technology communities.
 
-#### Identifying the drawbacks of legacy application architecture
+## 2. Speakers
 
-- Long product release cycles → Lost revenue/missed opportunities  
-- Inefficient operations → Reduced productivity, higher costs  
-- Non-compliance with security regulations → Security breaches, loss of reputation  
+| Speaker | Position |
+| --- | --- |
+| Thiện Lữ | Program Manager, FCAJ |
+| Trường Bùi | Tech Lead, CMC Global |
+| Phong Phạm | Program Manager, FCAJ |
 
-#### Transitioning to modern application architecture – Microservices
+## 3. Key Topics and Activities
 
-Migrating to a modular system — each function is an **independent service** communicating via **events**, built on three core pillars:
+### AWS Cloud, Generative AI, and Agentic AI
 
-- **Queue Management**: Handle asynchronous tasks  
-- **Caching Strategy**: Optimize performance  
-- **Message Handling**: Flexible inter-service communication  
+This topic explores the role of cloud computing platforms in developing, deploying, and scaling artificial intelligence applications. The discussion highlights the integration of cloud infrastructure with modern AI solutions, particularly the emerging development of AI Agents.
 
-#### Domain-Driven Design (DDD)
+### Prompt Engineering
 
-- **Four-step method**: Identify domain events → arrange timeline → identify actors → define bounded contexts  
-- **Bookstore case study**: Demonstrates real-world DDD application  
-- **Context mapping**: 7 patterns for integrating bounded contexts  
+This session introduces techniques for designing and optimizing prompts for AI models. Clear instructions, relevant context, and well-defined objectives help improve the relevance and effectiveness of generated responses.
 
-#### Event-Driven Architecture
+### Retrieval-Augmented Generation (RAG) and Knowledge Bases
 
-- **3 integration patterns**: Publish/Subscribe, Point-to-point, Streaming  
-- **Benefits**: Loose coupling, scalability, resilience  
-- **Sync vs async comparison**: Understanding the trade-offs  
+This topic introduces an approach that combines language models with external knowledge sources through information retrieval mechanisms. Knowledge Bases organize and provide relevant data, supporting the generation of responses that are better aligned with the context and reference information.
 
-#### Compute Evolution
+### Hands-on AI Agent Challenge
 
-- **Shared Responsibility Model**: EC2 → ECS → Fargate → Lambda  
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value  
-- **Functions vs Containers**: Criteria for appropriate choice  
+The hands-on activity focuses on applying Prompt Engineering, RAG, and Knowledge Bases to develop AI Agent solutions. It provides an opportunity to explore problem-solving processes, develop ideas, and integrate technological components into practical applications.
 
-#### Amazon Q Developer
+### Building a Career in Cloud & AI
 
-- **SDLC automation**: From planning to maintenance  
-- **Code transformation**: Java upgrade, .NET modernization  
-- **AWS Transform agents**: VMware, Mainframe, .NET migration  
+The speakers share insights into career opportunities, workforce demands, and essential competencies in the Cloud & AI industry. The discussion emphasizes foundational knowledge, practical experience, and adaptability to technological changes.
 
-### Key Takeaways
+## 4. Knowledge and Experience Gained
 
-#### Design Mindset
+Through this event, I had the opportunity to expand my understanding of AI application architecture and explore how different technological components work together to address specific problems.
 
-- **Business-first approach**: Always start from the business domain, not the technology  
-- **Ubiquitous language**: Importance of a shared vocabulary between business and tech teams  
-- **Bounded contexts**: Identifying and managing complexity in large systems  
+The key knowledge and experiences gained include:
 
-#### Technical Architecture
+- Understanding the relationships between Prompt Engineering, RAG, Knowledge Bases, and AI Agents within AI application architectures.
+- Recognizing the importance of data and information retrieval mechanisms in determining the quality of AI-generated responses.
+- Understanding how AWS Cloud supports the development and deployment of AI applications.
+- Developing a solution-oriented mindset based on practical requirements rather than focusing solely on technology.
+- Exploring opportunities to integrate Data Engineering with Generative AI.
 
-- **Event storming technique**: Practical method for modeling business processes  
-- Use **event-driven communication** instead of synchronous calls  
-- **Integration patterns**: When to use sync, async, pub/sub, streaming  
-- **Compute spectrum**: Criteria for choosing between VM, containers, and serverless  
+From a Data Engineering perspective, the discussions on RAG and Knowledge Bases helped me recognize the potential of applying data collection, cleaning, transformation, and organization processes to build knowledge sources for AI systems.
 
-#### Modernization Strategy
+This represents a promising direction for future personal projects and professional development.
 
-- **Phased approach**: No rushing — follow a clear roadmap  
-- **7Rs framework**: Multiple modernization paths depending on the application  
-- **ROI measurement**: Cost reduction + business agility  
+## 5. Learning from Speakers and Industry Experts
 
-### Applying to Work
+Through knowledge-sharing sessions and Q&A activities, I gained additional perspectives on the implementation of Cloud & AI solutions in enterprises, as well as the technical knowledge and professional skills required in the technology industry.
 
-- **Apply DDD** to current projects: Event storming sessions with business teams  
-- **Refactor microservices**: Use bounded contexts to define service boundaries  
-- **Implement event-driven patterns**: Replace some sync calls with async messaging  
-- **Adopt serverless**: Pilot AWS Lambda for suitable use cases  
-- **Try Amazon Q Developer**: Integrate into the dev workflow to boost productivity  
+Insights shared by speakers from FCAJ and CMC Global highlighted that career development requires more than technical knowledge. It also involves practical application, continuous learning, and experience gained through real-world projects.
 
-### Event Experience
+Furthermore, the event provided opportunities to connect with mentors and individuals who share similar technology interests, contributing to a broader learning and knowledge-sharing environment.
 
-Attending the **“GenAI-powered App-DB Modernization”** workshop was extremely valuable, giving me a comprehensive view of modernizing applications and databases using advanced methods and tools. Key experiences included:
+## 6. Lessons Learned
 
-#### Learning from highly skilled speakers
-- Experts from AWS and major tech organizations shared **best practices** in modern application design.  
-- Through real-world case studies, I gained a deeper understanding of applying **DDD** and **Event-Driven Architecture** to large projects.  
+The event provided several valuable lessons:
 
-#### Hands-on technical exposure
-- Participating in **event storming** sessions helped me visualize how to **model business processes** into domain events.  
-- Learned how to **split microservices** and define **bounded contexts** to manage large-system complexity.  
-- Understood trade-offs between **synchronous and asynchronous communication** and integration patterns like **pub/sub, point-to-point, streaming**.  
+- Cloud Computing and Artificial Intelligence are closely connected in the development and deployment of modern applications.
+- The effectiveness of AI systems depends not only on the model but also on data quality, prompts, retrieval mechanisms, and system architecture.
+- Data Engineering plays an important role in building data and knowledge sources for AI applications.
+- Combining theoretical knowledge with hands-on experience strengthens practical problem-solving abilities.
+- Communication, teamwork, and proactive learning are essential skills alongside technical expertise.
 
-#### Leveraging modern tools
-- Explored **Amazon Q Developer**, an AI tool for SDLC support from planning to maintenance.  
-- Learned to **automate code transformation** and pilot serverless with **AWS Lambda** to improve productivity.  
+The event motivated me to continue exploring AWS, strengthen my Data Engineering skills, and further investigate the integration of Generative AI into data systems.
 
-#### Networking and discussions
-- The workshop offered opportunities to exchange ideas with experts, peers, and business teams, enhancing the **ubiquitous language** between business and tech.  
-- Real-world examples reinforced the importance of the **business-first approach** rather than focusing solely on technology.  
+## 7. Event Photos
 
-#### Lessons learned
-- Applying DDD and event-driven patterns reduces **coupling** while improving **scalability** and **resilience**.  
-- Modernization requires a **phased approach** with **ROI measurement**; rushing the process can be risky.  
-- AI tools like Amazon Q Developer can significantly **boost productivity** when integrated into the current workflow.  
+![Buildrathon Kickoff](../../images/4-EventParticipated/Event1/01.jpg)
 
-#### Some event photos
-*Add your event photos here*  
+*Figure 1. Buildrathon Kickoff event.*
 
-> Overall, the event not only provided technical knowledge but also helped me reshape my thinking about application design, system modernization, and cross-team collaboration.
+![Speaker Session](../../images/4-EventParticipated/Event1/02.jpg)
+
+*Figure 2. Speaker session at the event.*
+
+![Event Activities](../../images/4-EventParticipated/Event1/03.jpg)
+
+*Figure 3. Activities during the event.*

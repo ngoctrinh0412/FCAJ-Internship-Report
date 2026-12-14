@@ -1,125 +1,111 @@
+
 ---
 title: "Event 1"
-date: 2024-01-01
+date: 2026-09-26
 weight: 1
 chapter: false
 pre: " <b> 4.1. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+# BUILDRATHON KICKOFF – CODE THE FUTURE WITH CMC GLOBAL
 
-# Bài thu hoạch “GenAI-powered App-DB Modernization workshop”
+## Thông tin sự kiện
 
-### Mục Đích Của Sự Kiện
+- **Tên sự kiện:** Buildrathon Kickoff: Code the Future with CMC Global – Bứt phá sự nghiệp trong kỷ nguyên Cloud & Generative AI.
+- **Thời gian:** 09:00 – 12:00, ngày 26/09/2026.
+- **Địa điểm:** Tầng 26, Bitexco Financial Tower, TP. Hồ Chí Minh.
+- **Đơn vị tổ chức:** AWS Study Group – FCAJ, đồng hành cùng CMC Global.
+- **Vai trò tham gia:** Người tham dự (Attendee).
+- **Thông tin sự kiện:** [Buildrathon Kickoff](https://luma.com/8fe9vvps).
 
-- Chia sẻ best practices trong thiết kế ứng dụng hiện đại
-- Giới thiệu phương pháp DDD và event-driven architecture
-- Hướng dẫn lựa chọn compute services phù hợp
-- Giới thiệu công cụ AI hỗ trợ development lifecycle
+## 1. Mục đích của sự kiện
 
-### Danh Sách Diễn Giả
+Buildrathon Kickoff là sự kiện khởi động chương trình FCAJ Buildrathon 2026 Season 01, hướng đến việc kết nối kiến thức công nghệ với thực tiễn và định hướng nghề nghiệp trong lĩnh vực Cloud Computing và Artificial Intelligence.
 
-- **Jignesh Shah** - Director, Open Source Databases
-- **Erica Liu** - Sr. GTM Specialist, AppMod
-- **Fabrianne Effendi** - Assc. Specialist SA, Serverless Amazon Web Services
+Sự kiện tập trung vào các mục tiêu:
 
-### Nội Dung Nổi Bật
+- Cung cấp góc nhìn tổng quan về AWS Cloud, Generative AI và xu hướng Agentic AI.
+- Giới thiệu các kỹ thuật phát triển ứng dụng AI như Prompt Engineering, Retrieval-Augmented Generation (RAG), Knowledge Base và AI Agent.
+- Tạo môi trường thực hành, trao đổi ý tưởng và giải quyết các bài toán thực tế.
+- Chia sẻ kinh nghiệm và định hướng phát triển nghề nghiệp trong lĩnh vực Cloud & AI.
+- Kết nối sinh viên với các chuyên gia, mentor và cộng đồng công nghệ.
 
-#### Đưa ra các ảnh hưởng tiêu cực của kiến trúc ứng dụng cũ
+## 2. Danh sách diễn giả
 
-- Thời gian release sản phẩm lâu → Mất doanh thu/bỏ lỡ cơ hội
-- Hoạt động kém hiệu quả → Mất năng suất, tốn kém chi phí
-- Không tuân thủ các quy định về bảo mật → Mất an ninh, uy tín
+| Diễn giả | Vai trò |
+| --- | --- |
+| Thiện Lữ | Program Manager, FCAJ |
+| Trường Bùi | Tech Lead, CMC Global |
+| Phong Phạm | Program Manager, FCAJ |
 
-#### Chuyển đổi sang kiến trúc ứng dụng mới - Microservice Architecture
+## 3. Nội dung và hoạt động nổi bật
 
-Chuyển đổi thành hệ thống modular – từng chức năng là một **dịch vụ độc lập** giao tiếp với nhau qua **sự kiện** với 3 trụ cột cốt lõi:
+### AWS Cloud, Generative AI và Agentic AI
 
-- **Queue Management**: Xử lý tác vụ bất đồng bộ
-- **Caching Strategy:** Tối ưu performance
-- **Message Handling:** Giao tiếp linh hoạt giữa services
+Tìm hiểu vai trò của nền tảng điện toán đám mây trong quá trình phát triển, triển khai và mở rộng các ứng dụng trí tuệ nhân tạo. Nội dung chia sẻ giúp làm rõ sự kết hợp giữa hạ tầng Cloud và các giải pháp AI hiện đại, đặc biệt là xu hướng phát triển AI Agent.
 
-#### Domain-Driven Design (DDD)
+### Prompt Engineering
 
-- **Phương pháp 4 bước**: Xác định domain events → sắp xếp timeline → identify actors → xác định bounded contexts
-- **Case study bookstore**: Minh họa cách áp dụng DDD thực tế
-- **Context mapping**: 7 patterns tích hợp bounded contexts
+Tiếp cận các kỹ thuật xây dựng và tối ưu câu lệnh đầu vào cho mô hình AI. Việc thiết kế prompt rõ ràng, có ngữ cảnh và mục tiêu cụ thể giúp nâng cao mức độ phù hợp của kết quả phản hồi.
 
-#### Event-Driven Architecture
+### Retrieval-Augmented Generation (RAG) và Knowledge Base
 
-- **3 patterns tích hợp**: Publish/Subscribe, Point-to-point, Streaming
-- **Lợi ích**: Loose coupling, scalability, resilience
-- **So sánh sync vs async**: Hiểu rõ trade-offs (sự đánh đổi)
+Tìm hiểu phương pháp kết hợp mô hình ngôn ngữ với nguồn tri thức bên ngoài thông qua cơ chế truy xuất thông tin. Knowledge Base đóng vai trò tổ chức và cung cấp dữ liệu liên quan, hỗ trợ mô hình tạo ra phản hồi phù hợp với ngữ cảnh và nguồn thông tin tham chiếu.
 
-#### Compute Evolution
+### Hands-on AI Agent Challenge
 
-- **Shared Responsibility Model**: Từ EC2 → ECS → Fargate → Lambda
-- **Serverless benefits**: No server management, auto-scaling, pay-for-value
-- **Functions vs Containers**: Criteria lựa chọn phù hợp
+Hoạt động thực hành hướng đến việc vận dụng các kiến thức về Prompt Engineering, RAG và Knowledge Base để xây dựng giải pháp AI Agent. Đây là cơ hội tiếp cận quy trình giải quyết vấn đề, phát triển ý tưởng và kết hợp các thành phần công nghệ thành một ứng dụng thực tế.
 
-#### Amazon Q Developer
+### Building a Career in Cloud & AI
 
-- **SDLC automation**: Từ planning đến maintenance
-- **Code transformation**: Java upgrade, .NET modernization
-- **AWS Transform agents**: VMware, Mainframe, .NET migration
+Các diễn giả chia sẻ góc nhìn về cơ hội nghề nghiệp, nhu cầu nhân lực và những năng lực cần thiết để phát triển trong lĩnh vực Cloud & AI. Nội dung nhấn mạnh tầm quan trọng của kiến thức nền tảng, kinh nghiệm thực hành và khả năng thích nghi với sự thay đổi của công nghệ.
 
-### Những Gì Học Được
+## 4. Kiến thức và kinh nghiệm thu nhận
 
-#### Tư Duy Thiết Kế
+Thông qua sự kiện, em có cơ hội mở rộng kiến thức về kiến trúc ứng dụng AI và hiểu rõ hơn cách các thành phần công nghệ phối hợp với nhau để giải quyết một bài toán cụ thể.
 
-- **Business-first approach**: Luôn bắt đầu từ business domain, không phải technology
-- **Ubiquitous language**: Importance của common vocabulary giữa business và tech teams
-- **Bounded contexts**: Cách identify và manage complexity trong large systems
+Những kiến thức và kinh nghiệm nổi bật bao gồm:
 
-#### Kiến Trúc Kỹ Thuật
+- Hiểu mối liên hệ giữa Prompt Engineering, RAG, Knowledge Base và AI Agent trong kiến trúc ứng dụng AI.
+- Nhận thức rõ vai trò của dữ liệu và cơ chế truy xuất thông tin đối với chất lượng phản hồi của mô hình.
+- Hiểu cách nền tảng AWS Cloud hỗ trợ quá trình phát triển và triển khai các ứng dụng AI.
+- Tiếp cận tư duy thiết kế giải pháp xuất phát từ yêu cầu thực tế thay vì chỉ tập trung vào công nghệ.
+- Mở rộng góc nhìn về khả năng kết hợp Data Engineering với Generative AI.
 
-- **Event storming technique**: Phương pháp thực tế để mô hình hóa quy trình kinh doanh
-- Sử dụng **Event-driven communication** thay vì synchronous calls
-- **Integration patterns**: Hiểu khi nào dùng sync, async, pub/sub, streaming
-- **Compute spectrum**: Criteria chọn từ VM → containers → serverless
+Đặc biệt, đối với chuyên ngành Kỹ thuật dữ liệu, nội dung về RAG và Knowledge Base giúp em nhận thấy tiềm năng ứng dụng các quy trình thu thập, làm sạch, chuyển đổi và tổ chức dữ liệu để xây dựng nguồn tri thức phục vụ hệ thống AI.
 
-#### Chiến Lược Hiện Đại Hóa
+Đây cũng là một hướng nghiên cứu có thể vận dụng vào các dự án cá nhân và quá trình phát triển chuyên môn trong tương lai.
 
-- **Phased approach**: Không rush, phải có roadmap rõ ràng
-- **7Rs framework**: Nhiều con đường khác nhau tùy thuộc vào đặc điểm của mỗi ứng dụng
-- **ROI measurement**: Cost reduction + business agility
+## 5. Học hỏi từ các diễn giả và chuyên gia
 
-### Ứng Dụng Vào Công Việc
+Thông qua các phiên chia sẻ và hoạt động hỏi đáp, em có thêm góc nhìn về quá trình triển khai giải pháp Cloud & AI trong doanh nghiệp, cũng như những yêu cầu về kiến thức và kỹ năng đối với nhân lực công nghệ.
 
-- **Áp dụng DDD** cho project hiện tại: Event storming sessions với business team
-- **Refactor microservices**: Sử dụng bounded contexts để identify service boundaries
-- **Implement event-driven patterns**: Thay thế một số sync calls bằng async messaging
-- **Serverless adoption**: Pilot AWS Lambda cho một số use cases phù hợp
-- **Try Amazon Q Developer**: Integrate vào development workflow để boost productivity
+Những chia sẻ từ các diễn giả của FCAJ và CMC Global giúp em hiểu rằng việc phát triển nghề nghiệp không chỉ dựa trên kiến thức chuyên môn mà còn cần khả năng vận dụng kiến thức, chủ động học hỏi và tích lũy kinh nghiệm thông qua các dự án thực tế.
 
-### Trải nghiệm trong event
+Bên cạnh đó, sự kiện còn tạo điều kiện kết nối với các mentor và những người có cùng định hướng công nghệ, góp phần mở rộng môi trường học tập và trao đổi kiến thức.
 
-Tham gia workshop **“GenAI-powered App-DB Modernization”** là một trải nghiệm rất bổ ích, giúp tôi có cái nhìn toàn diện về cách hiện đại hóa ứng dụng và cơ sở dữ liệu bằng các phương pháp và công cụ hiện đại. Một số trải nghiệm nổi bật:
+## 6. Bài học rút ra
 
-#### Học hỏi từ các diễn giả có chuyên môn cao
-- Các diễn giả đến từ AWS và các tổ chức công nghệ lớn đã chia sẻ **best practices** trong thiết kế ứng dụng hiện đại.
-- Qua các case study thực tế, tôi hiểu rõ hơn cách áp dụng **Domain-Driven Design (DDD)** và **Event-Driven Architecture** vào các project lớn.
+Sau khi tham gia sự kiện, em rút ra những bài học sau:
 
-#### Trải nghiệm kỹ thuật thực tế
-- Tham gia các phiên trình bày về **event storming** giúp tôi hình dung cách **mô hình hóa quy trình kinh doanh** thành các domain events.
-- Học cách **phân tách microservices** và xác định **bounded contexts** để quản lý sự phức tạp của hệ thống lớn.
-- Hiểu rõ trade-offs giữa **synchronous và asynchronous communication** cũng như các pattern tích hợp như **pub/sub, point-to-point, streaming**.
+- Cloud Computing và Artificial Intelligence có mối liên hệ chặt chẽ trong quá trình xây dựng và triển khai các ứng dụng hiện đại.
+- Hiệu quả của hệ thống AI không chỉ phụ thuộc vào mô hình mà còn chịu ảnh hưởng bởi chất lượng dữ liệu, prompt, cơ chế truy xuất và kiến trúc hệ thống.
+- Kỹ thuật dữ liệu đóng vai trò quan trọng trong việc xây dựng nguồn dữ liệu và tri thức phục vụ các ứng dụng AI.
+- Việc kết hợp kiến thức lý thuyết với thực hành giúp nâng cao khả năng giải quyết các bài toán thực tế.
+- Kỹ năng giao tiếp, làm việc nhóm và tinh thần chủ động học hỏi là những yếu tố cần thiết bên cạnh năng lực chuyên môn.
 
-#### Ứng dụng công cụ hiện đại
-- Trực tiếp tìm hiểu về **Amazon Q Developer**, công cụ AI hỗ trợ SDLC từ lập kế hoạch đến maintenance.
-- Học cách **tự động hóa code transformation** và pilot serverless với **AWS Lambda**, từ đó nâng cao năng suất phát triển.
+Sự kiện giúp em có thêm động lực tiếp tục nghiên cứu AWS, phát triển kỹ năng Data Engineering và tìm hiểu sâu hơn về khả năng tích hợp Generative AI vào các hệ thống dữ liệu.
 
-#### Kết nối và trao đổi
-- Workshop tạo cơ hội trao đổi trực tiếp với các chuyên gia, đồng nghiệp và team business, giúp **nâng cao ngôn ngữ chung (ubiquitous language)** giữa business và tech.
-- Qua các ví dụ thực tế, tôi nhận ra tầm quan trọng của **business-first approach**, luôn bắt đầu từ nhu cầu kinh doanh thay vì chỉ tập trung vào công nghệ.
+## 7. Hình ảnh minh chứng
 
-#### Bài học rút ra
-- Việc áp dụng DDD và event-driven patterns giúp giảm **coupling**, tăng **scalability** và **resilience** cho hệ thống.
-- Chiến lược hiện đại hóa cần **phased approach** và đo lường **ROI**, không nên vội vàng chuyển đổi toàn bộ hệ thống.
-- Các công cụ AI như Amazon Q Developer có thể **boost productivity** nếu được tích hợp vào workflow phát triển hiện tại.
+![Buildrathon Kickoff](../../../images/4-EventParticipated/Event1/01.jpg)
 
-#### Một số hình ảnh khi tham gia sự kiện
-* Thêm các hình ảnh của các bạn tại đây
-> Tổng thể, sự kiện không chỉ cung cấp kiến thức kỹ thuật mà còn giúp tôi thay đổi cách tư duy về thiết kế ứng dụng, hiện đại hóa hệ thống và phối hợp hiệu quả hơn giữa các team.
+*Hình 1. Sự kiện Buildrathon Kickoff.*
+
+![Speaker Session](../../../images/4-EventParticipated/Event1/02.jpg)
+
+*Hình 2. Phiên chia sẻ của diễn giả tại sự kiện.*
+
+![Event Activities](../../../images/4-EventParticipated/Event1/03.jpg)
+
+*Hình 3. Hoạt động tại sự kiện.*

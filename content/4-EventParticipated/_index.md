@@ -1,44 +1,46 @@
+
 ---
 title: "Events Participated"
-date: 2024-01-01
+date: 2026-10-01
 weight: 4
 chapter: false
 pre: " <b> 4. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy it verbatim** for your report, including this warning.
-{{% /notice %}}
+Throughout my learning journey and participation in the First Cloud AI Journey internship program, I had the opportunity to attend technology events focused on cloud computing and artificial intelligence. These events allowed me to expand my knowledge beyond academic studies, explore emerging technology trends, gain insights into professional working environments, and connect with the AWS community.
 
-> In this section, you should list and describe in detail the events you have participated in during your internship or work experience.  
-> 
-> Each event should be presented in the format Event 1, Event 2, Event 3…, along with the following details:
-> * Event name
-> * Date and time
-> * Location (if applicable)
-> * Your role in the event (attendee, event support, speaker, etc.)
-> * A brief description of the event’s content and main activities
-> * Outcomes or value gained (lessons learned, new skills, contribution to the team/project)
-> * This listing helps demonstrate your actual participation as well as the soft skills and experience you have gained from each event.
+### [Event 1](4.1-event1/)
 
-During my internship, I participated in two events. Each one was a memorable experience that provided new, interesting, and useful knowledge, along with gifts and wonderful moments.
+**Event Name:** Buildrathon Kickoff: Code the Future with CMC Global – Advancing Your Career in the Era of Cloud & Generative AI.
 
-### [Event 1](4.1-Event1/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+**Date & Time:** 09:00 – 12:00, September 26, 2026.
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam.
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
-
-&emsp;**Role:** Attendee  
+**Role:** Attendee.
 
 ---
 
-### [Event 2](4.2-Event2/)  
-&emsp;**Event Name:** GenAI-powered App-DB Modernization workshop  
+### [Event 2](4.2-event2/)
 
-&emsp;**Date & Time:** 09:00, August 13, 2025  
+**Event Name:** AWS Cloud & AI Day Hanoi 2026 – Watch Party Ho Chi Minh City.
 
-&emsp;**Location:** 26th Floor, Bitexco Tower, 02 Hai Trieu Street, Saigon Ward, Ho Chi Minh City  
+**Date & Time:** 08:00 – 17:00, September 29, 2026.
 
-&emsp;**Role:** Attendee  
+**Location:** AWS Vietnam Office, Bitexco Financial Tower, 2 Hai Trieu Street, Ho Chi Minh City, Vietnam.
+
+**Role:** Attendee.
+
+---
+
+---
+
+### [Event 3](4.3-event3/)
+
+**Event Name:** Cloud Mastery x FCAJ – CloudOps.
+
+**Date & Time:** Morning, December 12, 2026.
+
+**Location:** 26th Floor, Bitexco Financial Tower, Ho Chi Minh City, Vietnam.
+
+**Role:** Attendee.
