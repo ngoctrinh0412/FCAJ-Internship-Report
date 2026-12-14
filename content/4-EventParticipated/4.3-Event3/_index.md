@@ -248,4 +248,17 @@ The event broadened my perspective from building cloud systems to ensuring their
 
 ## 7. Event Photos
 
-<!-- Add actual photographs taken at the event. -->
+![Event 3](../../images/4-EventParticipated/Event3/01.jpg)
+*Figure 1. Cloud Mastery x FCAJ – CloudOps event.*
+
+![Event 3](../../images/4-EventParticipated/Event3/02.jpg)
+*Figure 2. From Secure Code to Safe Release session.*
+
+![Event 3](../../images/4-EventParticipated/Event3/03.jpg)
+*Figure 3. Autonomous Cloud Operations.*
+
+![Event 3](../../images/4-EventParticipated/Event3/04.jpg)
+*Figure 4. VPC Peering and Transit Gateway architecture.*
+
+![Event 3](../../images/4-EventParticipated/Event3/07.jpg)
+*Figure 5. Group photo at the event.*

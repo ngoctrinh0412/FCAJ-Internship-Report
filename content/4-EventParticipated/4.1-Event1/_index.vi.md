@@ -98,14 +98,5 @@ Sự kiện giúp em có thêm động lực tiếp tục nghiên cứu AWS, ph�
 
 ## 7. Hình ảnh minh chứng
 
-![Buildrathon Kickoff](../../../images/4-EventParticipated/Event1/01.jpg)
-
-*Hình 1. Sự kiện Buildrathon Kickoff.*
-
-![Speaker Session](../../../images/4-EventParticipated/Event1/02.jpg)
-
-*Hình 2. Phiên chia sẻ của diễn giả tại sự kiện.*
-
-![Event Activities](../../../images/4-EventParticipated/Event1/03.jpg)
-
-*Hình 3. Hoạt động tại sự kiện.*
+![Event 1](../../../images/4-EventParticipated/Event1/05.jpg)
+*Hình 1. Hình ảnh lưu niệm tại sự kiện.*

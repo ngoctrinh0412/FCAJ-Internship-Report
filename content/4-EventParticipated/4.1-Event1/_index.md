@@ -98,14 +98,5 @@ The event motivated me to continue exploring AWS, strengthen my Data Engineering
 
 ## 7. Event Photos
 
-![Buildrathon Kickoff](../../images/4-EventParticipated/Event1/01.jpg)
-
-*Figure 1. Buildrathon Kickoff event.*
-
-![Speaker Session](../../images/4-EventParticipated/Event1/02.jpg)
-
-*Figure 2. Speaker session at the event.*
-
-![Event Activities](../../images/4-EventParticipated/Event1/03.jpg)
-
-*Figure 3. Activities during the event.*
+![Event 1](../../images/4-EventParticipated/Event1/05.jpg)
+*Figure 1. Memorable moments at the event.*

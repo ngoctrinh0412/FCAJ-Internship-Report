@@ -33,8 +33,6 @@ Throughout my learning journey and participation in the First Cloud AI Journey i
 
 ---
 
----
-
 ### [Event 3](4.3-event3/)
 
 **Event Name:** Cloud Mastery x FCAJ – CloudOps.

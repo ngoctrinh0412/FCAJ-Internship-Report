@@ -167,26 +167,11 @@ The event provided additional motivation to explore Cloud Data Engineering, deve
 
 ## 7. Event Photos
 
-![AWS Cloud & AI Day 2026](../../images/4-EventParticipated/Event2/01.jpg)
+![Event 2](../../images/4-EventParticipated/Event2/03.jpg)
+*Figure 1. Keynote session.*
 
-*Figure 1. AWS Cloud & AI Day Hanoi 2026.*
+![Event 2](../../images/4-EventParticipated/Event2/04.jpg)
+*Figure 2. Technical session on Cloud and AI.*
 
-![Keynote Session](../../images/4-EventParticipated/Event2/02.jpg)
-
-*Figure 2. Keynote presentation.*
-
-![AI-DLC and Kiro](../../images/4-EventParticipated/Event2/03.jpg)
-
-*Figure 3. Software development with AI-DLC and Kiro.*
-
-![AWS Security Agent](../../images/4-EventParticipated/Event2/04.jpg)
-
-*Figure 4. AI-powered security with AWS Security Agent.*
-
-![Data and AI](../../images/4-EventParticipated/Event2/05.jpg)
-
-*Figure 5. Technical session on Data and AI.*
-
-![Watch Party](../../images/4-EventParticipated/Event2/06.jpg)
-
-*Figure 6. Watch Party in Ho Chi Minh City.*
+![Event 2](../../images/4-EventParticipated/Event2/05.jpg)
+*Figure 3. Memorable moments at the event.*

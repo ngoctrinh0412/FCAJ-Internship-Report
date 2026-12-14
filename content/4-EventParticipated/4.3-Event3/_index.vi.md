@@ -248,4 +248,17 @@ Sự kiện giúp em mở rộng góc nhìn từ việc xây dựng hệ thống
 
 ## 7. Hình ảnh minh chứng
 
-<!-- Bổ sung hình ảnh thực tế tại sự kiện. -->
+![Event 3](../../../images/4-EventParticipated/Event3/01.jpg)
+*Hình 1. Sự kiện Cloud Mastery x FCAJ – CloudOps.*
+
+![Event 3](../../../images/4-EventParticipated/Event3/02.jpg)
+*Hình 2. Phiên chia sẻ From Secure Code to Safe Release.*
+
+![Event 3](../../../images/4-EventParticipated/Event3/03.jpg)
+*Hình 3. Tự động hóa vận hành hệ thống Cloud.*
+
+![Event 3](../../../images/4-EventParticipated/Event3/04.jpg)
+*Hình 4. Kiến trúc mạng VPC Peering và Transit Gateway.*
+
+![Event 3](../../../images/4-EventParticipated/Event3/07.jpg)
+*Hình 5. Hình ảnh tập thể tại sự kiện.*

@@ -167,26 +167,12 @@ Qua sự kiện, em có thêm định hướng nghiên cứu về Cloud Data Eng
 
 ## 7. Hình ảnh minh chứng
 
-![AWS Cloud & AI Day 2026](../../../images/4-EventParticipated/Event2/01.jpg)
 
-*Hình 1. Sự kiện AWS Cloud & AI Day Hanoi 2026.*
+![Event 2](../../../images/4-EventParticipated/Event2/03.jpg)
+*Hình 1. Phiên Keynote tại sự kiện.*
 
-![Keynote Session](../../../images/4-EventParticipated/Event2/02.jpg)
+![Event 2](../../../images/4-EventParticipated/Event2/04.jpg)
+*Hình 2. Phiên chia sẻ chuyên môn về Cloud và AI.*
 
-*Hình 2. Phiên chia sẻ Keynote.*
-
-![AI-DLC and Kiro](../../../images/4-EventParticipated/Event2/03.jpg)
-
-*Hình 3. Nội dung phát triển phần mềm với AI-DLC và Kiro.*
-
-![AWS Security Agent](../../../images/4-EventParticipated/Event2/04.jpg)
-
-*Hình 4. Giải pháp hỗ trợ bảo mật với AWS Security Agent.*
-
-![Data and AI](../../../images/4-EventParticipated/Event2/05.jpg)
-
-*Hình 5. Nội dung chia sẻ chuyên môn về dữ liệu và AI.*
-
-![Watch Party](../../../images/4-EventParticipated/Event2/06.jpg)
-
-*Hình 6. Không khí sự kiện tại điểm cầu TP. Hồ Chí Minh.*
+![Event 2](../../../images/4-EventParticipated/Event2/05.jpg)
+*Hình 3. Hình ảnh lưu niệm tại sự kiện.*
