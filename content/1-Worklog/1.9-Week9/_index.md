@@ -1,7 +1,7 @@
 
 ---
 title: "Week 9 Worklog"
-date: 2026-11-26
+date: 2026-11-23
 weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
@@ -9,43 +9,75 @@ pre: " <b> 1.9. </b> "
 
 ### Week 9 Objectives:
 
-* Strengthen knowledge of AWS cloud infrastructure.
-* Consolidate knowledge of Amazon VPC, EC2, S3, and RDS.
-* Explore identity management, access control, and resource security.
-* Review system and database migration methods on AWS.
-* Explore AWS service integration for highly available architectures.
-* Strengthen monitoring, backup, and operational cost optimization skills.
+* Explore modern data platform architectures and the AWS data analytics ecosystem.
+* Study the operating principles and development process of Data Lakes using Amazon S3.
+* Explore methods for collecting, organizing, storing, and processing data from multiple sources.
+* Understand ETL, ELT, Batch Processing, and Stream Processing concepts.
+* Study AWS Glue, Amazon Athena, and other AWS data analytics services.
+* Explore NoSQL data storage and retrieval using Amazon DynamoDB.
+* Study report and dashboard development using Amazon QuickSight.
+* Develop knowledge of data governance, data quality, and data security, and relate these concepts to practical Data Engineering problems.
 
-### Tasks to be carried out this week:
+### Tasks to be completed this week:
 
-| Day | Task | Start Date | Expected Completion Date | Reference Material |
+| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| Thu | **AWS Network Architecture Review** <br> - Review VPCs, Public Subnets, Private Subnets, and Route Tables. <br> - Distinguish between Internet Gateways and NAT Gateways. <br> - Review Security Groups and Network ACLs. <br> - Explore network segmentation for multi-tier systems. | 26/11/2026 | 26/11/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
-| Fri | **Compute, Storage, and Database Review** <br> - Review Amazon EC2, Amazon S3, and Amazon RDS. <br> - Compare data storage solutions. <br> - Explore EC2, S3, and RDS integration in application architectures. <br> - Evaluate factors affecting resource costs. | 27/11/2026 | 27/11/2026 | [Amazon EC2](https://000004.awsfcaj.com/) <br> [Amazon S3](https://000057.awsfcaj.com/) <br> [Amazon RDS](https://000005.awsfcaj.com/) |
-| Sat | **Identity Management and System Security** <br> - Review IAM Users, Groups, Roles, and Policies. <br> - Study the Principle of Least Privilege. <br> - Consolidate knowledge of IAM Permission Boundaries and role transfer conditions. <br> - Explore AWS KMS, AWS WAF, and Security Hub integration. | 28/11/2026 | 28/11/2026 | [AWS IAM](https://000002.awsfcaj.com/) <br> [IAM Permission Boundary](https://000030.awsfcaj.com/) <br> [AWS KMS](https://000033.awsfcaj.com/) <br> [AWS WAF](https://000026.awsfcaj.com/) |
-| Sun | **Network Connectivity and High Availability** <br> - Compare VPC Peering and AWS Transit Gateway. <br> - Review Amazon EC2 Auto Scaling. <br> - Explore Multi-AZ deployment architectures. <br> - Analyze system scalability and fault tolerance. | 29/11/2026 | 29/11/2026 | [VPC Peering](https://000019.awsfcaj.com/) <br> [Transit Gateway](https://000020.awsfcaj.com/) <br> [Highly Available Web Application](https://000021.awsfcaj.com/) |
-| Mon | **System and Database Migration** <br> - Review AWS VM Import/Export. <br> - Consolidate database migration workflows using AWS DMS and AWS SCT. <br> - Study pre-migration and post-migration data validation. <br> - Develop downtime mitigation and recovery strategies. | 30/11/2026 | 30/11/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) <br> [AWS DMS and SCT](https://000043.awsfcaj.com/) |
-| Tue | **Monitoring, Backup, and Operational Automation** <br> - Review Amazon CloudWatch and Grafana. <br> - Study AWS Backup and AWS Systems Manager. <br> - Consolidate resource monitoring, logging, and alerting methods. <br> - Explore system administration automation. | 01/12/2026 | 01/12/2026 | [CloudWatch and Grafana](https://000029.awsfcaj.com/) <br> [AWS Backup](https://000013.awsfcaj.com/) <br> [AWS Systems Manager](https://000031.awsfcaj.com/) |
-| Wed | **Architecture Consolidation and Cost Optimization** <br> - Propose an AWS architecture integrating networking, compute, storage, and databases. <br> - Evaluate the architecture using AWS Well-Architected Framework principles. <br> - Review AWS Budgets and EC2 resource optimization methods. <br> - Consolidate knowledge and prepare review documentation. | 02/12/2026 | 02/12/2026 | [AWS Budgets](https://000007.awsfcaj.com/) <br> [EC2 Resource Optimization](https://000032.awsfcaj.com/) |
+| Mon | **Data Lake Architecture and Development on AWS** <br> - Explore the concept and role of Data Lakes in modern data systems. <br> - Differentiate Data Lakes, Data Warehouses, and Data Lakehouses. <br> - Study the process of building a Data Lake using Amazon S3. <br> - Explore data organization across Raw, Processed, and Curated zones. <br> - Understand the roles of AWS Glue Crawler and AWS Glue Data Catalog in metadata management. | 23/11/2026 | 23/11/2026 | [Building Data Lake on AWS](https://000035.awsfcaj.com/) |
+| Tue | **Data Organization and ETL/ELT Pipeline Development** <br> - Explore data collection and source evaluation methods. <br> - Differentiate ETL and ELT processes. <br> - Study data cleaning, standardization, and transformation using AWS Glue. <br> - Explore CSV, JSON, Parquet, and data partitioning techniques. <br> - Study schema management and data quality validation before and after processing. | 24/11/2026 | 24/11/2026 | [Build Data Lake with Your Data](https://000070.awsfcaj.com/) |
+| Wed | **Data Processing and Analytics Services on AWS** <br> - Explore Amazon Athena for SQL queries directly against data stored in Amazon S3. <br> - Study Amazon Redshift in Data Warehouse architectures. <br> - Explore Amazon EMR and distributed data processing with Apache Spark. <br> - Study Amazon Kinesis for real-time data processing systems. <br> - Differentiate Batch Processing and Stream Processing, and compare the use cases of each service. | 25/11/2026 | 25/11/2026 | [Data Analytics Services on AWS](https://000072.awsfcaj.com/) |
+| Thu | **NoSQL Data Management with Amazon DynamoDB** <br> - Explore the characteristics and operating principles of NoSQL databases. <br> - Study Tables, Items, Attributes, Partition Keys, and Sort Keys in DynamoDB. <br> - Differentiate Query and Scan operations. <br> - Explore On-demand and Provisioned capacity modes. <br> - Compare Amazon DynamoDB and Amazon RDS based on data models and access requirements. | 26/11/2026 | 26/11/2026 | [Amazon DynamoDB](https://000039.awsfcaj.com/) |
+| Fri | **Data Visualization, Governance, and Knowledge Review** <br> - Explore Amazon QuickSight functionality and fundamental components. <br> - Study data source connections and the creation of Datasets, Analyses, and Dashboards. <br> - Differentiate Direct Query and SPICE. <br> - Explore chart, filter, and KPI development methods. <br> - Study Data Governance, Data Quality, and data security principles. <br> - Review Data Pipeline architectures and relate acquired knowledge to practical Data Engineering problems. | 27/11/2026 | 27/11/2026 | [Getting Started with Amazon QuickSight](https://000073.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
-### Week 9 Expected Achievements:
+### Expected Achievements for Week 9:
 
-* **AWS Infrastructure:**
-  * Consolidate knowledge of Amazon VPC, EC2, S3, and RDS.
-  * Understand network organization and resource segmentation in multi-tier systems.
-  * Understand scalable and highly available architecture principles.
+* **Data Platform Architecture:**
+  * Understand the concepts, characteristics, and roles of Data Lakes in modern data systems.
+  * Differentiate Data Lakes, Data Warehouses, and Data Lakehouses.
+  * Understand the process of building and organizing Data Lakes using Amazon S3.
+  * Understand the roles of AWS Glue Crawler and AWS Glue Data Catalog in schema and metadata management.
 
-* **Security and Access Management:**
-  * Strengthen knowledge of IAM Roles, Policies, and Permission Boundaries.
-  * Understand the Principle of Least Privilege.
-  * Recognize the roles of AWS KMS, AWS WAF, and Security Hub.
+* **Data Processing and Data Pipeline Development:**
+  * Differentiate ETL and ELT processes.
+  * Understand data collection, cleaning, standardization, and transformation stages.
+  * Understand the role of AWS Glue in data integration and processing.
+  * Differentiate CSV, JSON, and Parquet data formats.
+  * Understand the benefits of data partitioning for query performance.
+  * Recognize the importance of data quality validation.
 
-* **System Migration:**
-  * Understand server and database migration workflows on AWS.
-  * Distinguish the roles of AWS VM Import/Export, DMS, and SCT.
-  * Understand data validation and recovery planning methods.
+* **AWS Data Analytics Services:**
+  * Understand Amazon Athena functionality for SQL-based data queries.
+  * Understand the role of Amazon Redshift in Data Warehouse systems.
+  * Understand distributed data processing capabilities using Amazon EMR and Apache Spark.
+  * Recognize common Amazon Kinesis use cases.
+  * Differentiate Batch Processing and Stream Processing.
+  * Understand the criteria for selecting appropriate analytics services for different workloads.
 
-* **System Operations and Optimization:**
-  * Understand resource monitoring, backup, and operational automation methods.
-  * Develop the ability to propose AWS architectures based on system requirements.
-  * Improve awareness of budget management and cost optimization.
+* **NoSQL Data Management:**
+  * Understand the operating principles and data model of Amazon DynamoDB.
+  * Understand the roles of Partition Keys and Sort Keys in data organization and retrieval.
+  * Differentiate Query and Scan operations.
+  * Understand the differences between On-demand and Provisioned capacity modes.
+  * Understand the criteria for selecting relational or NoSQL databases.
+
+* **Data Analytics and Visualization:**
+  * Understand the role of Business Intelligence in analytics and decision-making.
+  * Understand Amazon QuickSight functionality and fundamental components.
+  * Differentiate Direct Query and SPICE.
+  * Understand data source integration and the creation of Datasets, Analyses, and Dashboards.
+  * Understand appropriate chart selection and KPI development methods.
+
+* **Data Governance and Practical Applications:**
+  * Recognize the importance of Data Governance and Data Quality.
+  * Understand fundamental data access management and security principles on AWS.
+  * Understand the relationships between data collection, storage, processing, and analytics components.
+  * Develop an understanding of scalable, manageable, and maintainable Data Pipeline design.
+  * Relate AWS data platform knowledge to Data Lakehouse architectures and practical Data Engineering problems.
+
+### References
+
+* [First Cloud Journey - Data & Analytics](https://cloudjourney.awsfcaj.com/)
+* [Building Data Lake on AWS](https://000035.awsfcaj.com/)
+* [Build Data Lake with Your Data](https://000070.awsfcaj.com/)
+* [Data Analytics Services on AWS](https://000072.awsfcaj.com/)
+* [Amazon DynamoDB](https://000039.awsfcaj.com/)
+* [Getting Started with Amazon QuickSight](https://000073.awsfcaj.com/)

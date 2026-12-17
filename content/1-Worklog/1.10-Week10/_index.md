@@ -1,7 +1,7 @@
 
 ---
 title: "Week 10 Worklog"
-date: 2026-12-03
+date: 2026-11-30
 weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
@@ -9,49 +9,68 @@ pre: " <b> 1.10. </b> "
 
 ### Week 10 Objectives:
 
-* Strengthen knowledge of application modernization on AWS.
-* Consolidate Monolithic-to-Microservices transformation methods.
-* Improve knowledge of Docker and AWS container services.
-* Compare Amazon ECS, Amazon EKS, and AWS Fargate.
-* Review Serverless and Event-driven Architecture.
-* Explore automated application deployment through CI/CD.
-* Study Cloud-native application monitoring, security, and optimization methods.
+* Explore fundamental concepts of Artificial Intelligence, Machine Learning, and Deep Learning.
+* Study the AWS AI/ML service ecosystem.
+* Explore Amazon SageMaker architecture, functionality, and components.
+* Understand data preparation, model training, evaluation, and deployment processes.
+* Study Generative AI, Computer Vision, and Natural Language Processing services on AWS.
+* Explore MLOps and Responsible AI principles.
+* Learn about the FCJ Workforce Program and its specialized learning paths.
+* Identify career development directions aligned with Data Engineering.
 
-### Tasks to be carried out this week:
+### Tasks to be completed this week:
 
-| Day | Task | Start Date | Expected Completion Date | Reference Material |
+| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| Thu | **Application Architecture Modernization** <br> - Compare Monolithic and Microservices architectures. <br> - Review application decomposition into independent services. <br> - Explore data organization and communication between Microservices. <br> - Analyze the advantages and limitations of each architectural model. | 03/12/2026 | 03/12/2026 | [Application Migrate Monolith](https://000050.awsfcaj.com/) <br> [Create a Microservice](https://000052.awsfcaj.com/) <br> [Data and Workflow Restructuring](https://000053.awsfcaj.com/) |
-| Fri | **Docker and Containerization** <br> - Review Docker Images, Containers, Dockerfiles, and Docker Compose. <br> - Study application packaging and dependency management. <br> - Explore Container Image size optimization. <br> - Review the role of Amazon ECR in Container Image storage. | 04/12/2026 | 04/12/2026 | [Getting Started with Docker](https://000015.awsfcaj.com/) |
-| Sat | **Container Orchestration on AWS** <br> - Consolidate knowledge of Amazon ECS, Amazon EKS, and AWS Fargate. <br> - Compare Container management and deployment methods. <br> - Study Clusters, Tasks, Services, Pods, and Deployments. <br> - Evaluate scalability, complexity, and costs of each service. | 05/12/2026 | 05/12/2026 | [Amazon ECS](https://000016.awsfcaj.com/) <br> [Amazon EKS](https://000126.awsfcaj.com/vi/) <br> [Docker and AWS Fargate](https://000067.awsfcaj.com/vi/) |
-| Sun | **Serverless Architecture** <br> - Review AWS Lambda, Amazon API Gateway, and Amazon DynamoDB. <br> - Explore Lambda integration with Amazon S3. <br> - Consolidate Serverless backend development workflows. <br> - Compare Serverless and Container-based architectures. | 06/12/2026 | 06/12/2026 | [Lambda with S3 and DynamoDB](https://000078.awsfcaj.com/) <br> [API Gateway Frontend](https://000079.awsfcaj.com/) |
-| Mon | **Event-driven Architecture and Workflow Orchestration** <br> - Review Amazon SQS and Amazon SNS. <br> - Study asynchronous communication between services. <br> - Consolidate knowledge of AWS Step Functions. <br> - Propose data and event processing orchestration approaches. | 07/12/2026 | 07/12/2026 | [Microservices Messaging and Eventing](https://000054.awsfcaj.com/) <br> [AWS Step Functions](https://000047.awsfcaj.com/) <br> [SQS and SNS](https://000083.awsfcaj.com/) |
-| Tue | **CI/CD and Infrastructure as Code** <br> - Review AWS CodePipeline and continuous integration and deployment workflows. <br> - Explore application deployment from GitHub to AWS. <br> - Consolidate knowledge of AWS CloudFormation and AWS SAM. <br> - Study automated Container and Serverless application deployment methods. | 08/12/2026 | 08/12/2026 | [AWS CodePipeline](https://000017.awsfcaj.com/) <br> [CI/CD on EKS](https://000062.awsfcaj.com/vi/) <br> [AWS CloudFormation](https://000037.awsfcaj.com/) <br> [AWS SAM](https://000080.awsfcaj.com/) |
-| Wed | **Application Security, Monitoring, and Architecture Consolidation** <br> - Review user authentication with Amazon Cognito. <br> - Study application monitoring using Amazon CloudWatch and AWS X-Ray. <br> - Propose a Cloud-native architecture integrating previously studied services. <br> - Evaluate security, scalability, operations, and costs. <br> - Consolidate knowledge and prepare technical documentation. | 09/12/2026 | 09/12/2026 | [Amazon Cognito](https://000081.awsfcaj.com/) <br> [CloudWatch and X-Ray](https://000085.awsfcaj.com/) |
+| Mon | **Introduction to AI/ML and Amazon SageMaker** <br> - Explore Artificial Intelligence, Machine Learning, and Deep Learning concepts. <br> - Differentiate supervised, unsupervised, and reinforcement learning. <br> - Study classification, regression, and clustering problems. <br> - Explore Amazon SageMaker architecture and components. <br> - Study Machine Learning development environments using SageMaker Studio, Jupyter Notebook, Amazon S3, and IAM Roles. | 30/11/2026 | 30/11/2026 | [First Cloud Journey - AI/ML](https://cloudjourney.awsfcaj.com/) <br> [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) |
+| Tue | **Data Preparation, Model Training, and Evaluation** <br> - Explore data exploration, cleaning, and standardization methods. <br> - Study Feature Engineering and Feature Selection. <br> - Explore data splitting into training, validation, and test datasets. <br> - Study model training using SageMaker Training Jobs. <br> - Explore evaluation metrics such as Accuracy, Precision, Recall, F1-score, MAE, and RMSE. <br> - Study Overfitting, Underfitting, and methods for improving model quality. | 01/12/2026 | 01/12/2026 | [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) |
+| Wed | **Model Deployment, MLOps, and Responsible AI** <br> - Explore model storage and deployment using SageMaker Endpoints. <br> - Differentiate Real-time Inference and Batch Inference. <br> - Study model version management and Machine Learning lifecycle automation principles. <br> - Explore model quality monitoring, Data Drift, and Model Drift. <br> - Study Responsible AI principles, including fairness, explainability, security, and privacy. <br> - Explore SageMaker resource selection and cleanup methods to minimize unnecessary costs. | 02/12/2026 | 02/12/2026 | [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) |
+| Thu | **Generative AI and AWS AI Services** <br> - Explore Generative AI, Foundation Models, and Large Language Models (LLMs). <br> - Study the role of Amazon Bedrock in Generative AI application development. <br> - Explore image and video analysis capabilities using Amazon Rekognition. <br> - Study Natural Language Processing capabilities using Amazon Comprehend. <br> - Compare managed AI services with custom Machine Learning model development. <br> - Relate AI integration capabilities to Cloud-native applications and AWS data platforms. | 03/12/2026 | 03/12/2026 | [AI Services on AWS](https://000056.awsfcaj.com/) <br> [First Cloud Journey - AI/ML](https://cloudjourney.awsfcaj.com/) |
+| Fri | **FCJ Workforce and Professional Development** <br> - Explore the objectives, participation requirements, and learning methods of the FCJ Workforce Program. <br> - Study the role of Mentors and self-paced learning. <br> - Explore six learning paths: AWS Foundation, DevOps & Automation, Security & Compliance, Data & Analytics, Serverless & Modern Applications, and AI/ML & Generative AI. <br> - Review acquired Data Engineering and AI/ML knowledge. <br> - Identify additional skills required for Data Engineer and Cloud Engineer positions. <br> - Develop a learning and career development direction within the AWS ecosystem. | 04/12/2026 | 04/12/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) <br> [Data Analytics Services on AWS](https://000072.awsfcaj.com/) |
 
-### Week 10 Expected Achievements:
+### Expected Achievements for Week 10:
 
-* **Application Modernization:**
-  * Understand the differences between Monolithic and Microservices architectures.
-  * Understand application decomposition into independent services.
-  * Understand data organization and communication between Microservices.
+* **Artificial Intelligence and Machine Learning Fundamentals:**
+  * Understand Artificial Intelligence, Machine Learning, and Deep Learning concepts.
+  * Differentiate supervised, unsupervised, and reinforcement learning.
+  * Understand common Machine Learning problems, including classification, regression, and clustering.
+  * Understand the role of AI/ML in data analytics, prediction, and decision-making.
 
-* **Containers and Container Orchestration:**
-  * Strengthen knowledge of Docker and Container Images.
-  * Distinguish between Amazon ECS, Amazon EKS, and AWS Fargate.
-  * Understand factors affecting Container deployment platform selection.
+* **Machine Learning Development with Amazon SageMaker:**
+  * Understand Amazon SageMaker functionality and architecture.
+  * Understand the roles of SageMaker Studio and Jupyter Notebook.
+  * Understand Amazon S3 and IAM integration with Machine Learning environments.
+  * Understand data preparation, model training, and evaluation processes.
+  * Understand appropriate evaluation metric selection for different Machine Learning problems.
+  * Recognize Overfitting and Underfitting.
 
-* **Serverless and Event-driven Architecture:**
-  * Understand AWS Lambda, API Gateway, S3, and DynamoDB integration.
-  * Recognize the roles of Amazon SQS and SNS in asynchronous communication.
-  * Understand workflow orchestration using AWS Step Functions.
+* **Model Deployment and MLOps:**
+  * Understand Machine Learning model deployment processes.
+  * Understand the role of SageMaker Endpoints in providing inference capabilities.
+  * Differentiate Real-time Inference and Batch Inference.
+  * Understand model version management, automation, and monitoring principles.
+  * Recognize issues related to Data Drift and Model Drift.
+  * Recognize the importance of Responsible AI and resource cost management.
 
-* **DevOps and Automation:**
-  * Understand CI/CD workflows and the role of AWS CodePipeline.
-  * Strengthen Infrastructure as Code knowledge using CloudFormation and AWS SAM.
-  * Understand automated application deployment methods.
+* **Generative AI and AWS AI Services:**
+  * Understand Generative AI, Foundation Models, and Large Language Models.
+  * Understand the role of Amazon Bedrock in Generative AI application development.
+  * Understand common use cases of Amazon Rekognition and Amazon Comprehend.
+  * Differentiate managed AI services and custom Machine Learning model development.
+  * Understand AI/ML integration capabilities within AWS applications and data platforms.
 
-* **Application Security and Monitoring:**
-  * Understand the role of Amazon Cognito in user authentication.
-  * Understand application monitoring using CloudWatch and X-Ray.
-  * Develop the ability to propose Cloud-native architectures based on system requirements.
+* **FCJ Workforce and Career Development:**
+  * Understand the objectives, learning methods, and requirements of the FCJ Workforce Program.
+  * Understand the overview of six specialized learning paths.
+  * Recognize the importance of Mentors, self-directed learning, and knowledge sharing.
+  * Identify Data & Analytics as a professional development direction aligned with Data Engineering.
+  * Understand how Cloud Computing, Data Engineering, and AI/ML can be combined in practical projects.
+  * Identify knowledge and skills required for continued professional development.
+
+### References
+
+* [First Cloud Journey - AI/ML Service on AWS](https://cloudjourney.awsfcaj.com/)
+* [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/)
+* [AI Services on AWS](https://000056.awsfcaj.com/)
+* [First Cloud Journey - FCJ Workforce Program](https://cloudjourney.awsfcaj.com/)
+* [Data Analytics Services on AWS](https://000072.awsfcaj.com/)

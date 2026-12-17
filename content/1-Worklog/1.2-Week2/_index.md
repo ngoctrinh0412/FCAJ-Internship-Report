@@ -1,7 +1,7 @@
 
 ---
 title: "Week 2 Worklog"
-date: 2026-10-08
+date: 2026-10-05
 weight: 2
 chapter: false
 pre: " <b> 1.2. </b> "
@@ -9,58 +9,58 @@ pre: " <b> 1.2. </b> "
 
 ### Week 2 Objectives:
 
-* Explore methods and strategies for migrating traditional infrastructure to the AWS Cloud.
-* Understand workload assessment and cloud migration planning processes.
-* Learn how AWS VM Import/Export can be used to migrate virtual servers to Amazon EC2.
-* Study database schema conversion using AWS Schema Conversion Tool (SCT).
-* Explore database migration processes using AWS Database Migration Service (DMS).
-* Develop awareness of data integrity, downtime, security, and risk management during cloud migration.
+* Understand the fundamental components of AWS networking infrastructure.
+* Learn how to launch, configure, and connect to Amazon EC2 instances.
+* Explore resource access management through IAM Roles.
+* Become familiar with development environments and AWS resource management through the AWS CLI.
+* Explore strategies for migrating traditional systems to AWS.
+* Study the virtual server migration process using AWS VM Import/Export.
 
-### Tasks to be carried out this week:
+### Tasks to be completed this week:
 
-| Day | Task | Start Date | Expected Completion Date | Reference Material |
+| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| Thu | **Cloud Migration Overview** <br> - Explore the concept of cloud migration. <br> - Study server, application, and database migration strategies. <br> - Learn about workload assessment and migration planning. <br> - Identify security, cost, and system downtime requirements. | 08/10/2026 | 08/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
-| Fri | **Introduction to AWS VM Import/Export** <br> - Explore the functionality and use cases of AWS VM Import/Export. <br> - Study supported virtual machine image formats. <br> - Understand the roles of Amazon S3, IAM Roles, and Amazon EC2 during virtual server migration. <br> - Identify migration prerequisites. | 09/10/2026 | 09/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) |
-| Sat | **Virtual Server Migration to AWS** <br> - Study the virtual machine image preparation process. <br> - Explore how to upload virtual machine images to Amazon S3. <br> - Learn about importing virtual machines and creating Amazon Machine Images (AMIs). <br> - Study the process of launching EC2 instances from imported AMIs. <br> - Explore post-migration server validation procedures. | 10/10/2026 | 10/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) |
-| Sun | **Database Migration Overview** <br> - Explore AWS Database Migration Service (DMS). <br> - Learn about AWS Schema Conversion Tool (SCT). <br> - Distinguish between homogeneous and heterogeneous database migrations. <br> - Understand the roles of DMS and SCT in database migration. | 11/10/2026 | 11/10/2026 | [AWS DMS and SCT](https://000043.awsfcaj.com/) |
-| Mon | **Database Schema Conversion with AWS SCT** <br> - Study source and target database connection procedures. <br> - Explore compatibility assessment between database engines. <br> - Learn about converting schemas, tables, and database objects. <br> - Identify components requiring manual adjustments after conversion. | 12/10/2026 | 12/10/2026 | [AWS DMS and SCT](https://000043.awsfcaj.com/) |
-| Tue | **Database Migration with AWS DMS** <br> - Learn about Replication Instances, Source Endpoints, and Target Endpoints. <br> - Study Database Migration Task configuration. <br> - Explore Full Load and Change Data Capture (CDC). <br> - Learn about migration progress monitoring and error detection. | 13/10/2026 | 13/10/2026 | [AWS DMS and SCT](https://000043.awsfcaj.com/) |
-| Wed | **Post-Migration Validation and Assessment** <br> - Explore data integrity and consistency validation methods. <br> - Study post-migration system performance assessment. <br> - Learn about risk mitigation and rollback procedures. <br> - Consolidate knowledge of AWS VM Import/Export, DMS, and SCT. <br> - Explore resource cleanup procedures to avoid unnecessary costs. | 14/10/2026 | 14/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) <br> [AWS DMS and SCT](https://000043.awsfcaj.com/) |
+| Mon | **AWS Networking Infrastructure** <br> - Explore Amazon VPC and its fundamental components. <br> - Differentiate Public Subnets and Private Subnets. <br> - Understand the functions of Route Tables and Internet Gateways. <br> - Study network traffic control using Security Groups and Network ACLs. | 05/10/2026 | 05/10/2026 | [Amazon VPC](https://000003.awsfcaj.com/) |
+| Tue | **Amazon EC2 Compute Services** <br> - Explore Amazon EC2, AMIs, and Instance Types. <br> - Study the process of launching and configuring EC2 instances. <br> - Understand Key Pairs, Security Groups, and server connection methods. <br> - Explore EC2 instance lifecycle management. | 06/10/2026 | 06/10/2026 | [Amazon EC2](https://000004.awsfcaj.com/) |
+| Wed | **Access Management and Development Environments** <br> - Explore how IAM Roles grant permissions to applications and EC2 instances. <br> - Differentiate IAM Users and IAM Roles. <br> - Explore the AWS Cloud9 development environment. <br> - Become familiar with the AWS CLI and basic resource management commands. | 07/10/2026 | 07/10/2026 | [IAM Role](https://000048.awsfcaj.com/) <br> [AWS Cloud9](https://000049.awsfcaj.com/) <br> [AWS CLI](https://000011.awsfcaj.com/) |
+| Thu | **Introduction to Cloud Migration** <br> - Understand the objectives and benefits of migrating systems to AWS. <br> - Explore application and server migration strategies. <br> - Study system assessment and migration planning methods. <br> - Identify security, cost, and downtime requirements. | 08/10/2026 | 08/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Fri | **Virtual Server Migration with AWS VM Import/Export** <br> - Explore the service's functionality and supported virtual machine formats. <br> - Understand the roles of Amazon S3, IAM Roles, and Amazon EC2 in the migration process. <br> - Study the process of importing virtual machines and creating Amazon Machine Images (AMIs). <br> - Explore how to launch EC2 instances from imported AMIs and perform post-migration validation. <br> - Review acquired knowledge and explore resource cleanup procedures. | 09/10/2026 | 09/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) |
 
-### Week 2 Expected Achievements:
+### Expected Achievements for Week 2:
+
+* **Networking Infrastructure:**
+  * Understand the functions of Amazon VPC and its fundamental networking components.
+  * Differentiate Public Subnets and Private Subnets.
+  * Understand the roles of Route Tables, Internet Gateways, Security Groups, and Network ACLs.
+
+* **Compute Services:**
+  * Understand the process of launching and configuring EC2 instances.
+  * Understand how to select appropriate AMIs and Instance Types.
+  * Become familiar with server connection and management methods on AWS.
+
+* **Access and Resource Management:**
+  * Understand the role of IAM Roles in granting access permissions to AWS services.
+  * Differentiate IAM Users and IAM Roles.
+  * Gain an overview of the AWS Cloud9 development environment.
+  * Become familiar with AWS resource management through the AWS CLI.
 
 * **Cloud Migration Knowledge:**
-  * Understand the objectives and benefits of migrating workloads to AWS.
-  * Recognize the main stages of assessment, planning, execution, and post-migration validation.
-  * Understand migration considerations, including cost, security, performance, and downtime.
+  * Understand the objectives and benefits of migrating systems to AWS.
+  * Understand the stages of assessment, planning, and post-migration validation.
+  * Recognize migration considerations, including security, costs, and downtime.
 
-* **Virtual Server Migration with AWS VM Import/Export:**
+* **Virtual Server Migration:**
   * Understand the functionality and operating principles of AWS VM Import/Export.
-  * Recognize the role of Amazon S3 in storing virtual machine images.
-  * Understand the process of converting virtual machines into Amazon Machine Images (AMIs).
-  * Understand how imported AMIs can be used to launch Amazon EC2 instances.
-  * Recognize IAM permission and role configuration requirements during migration.
-
-* **Database Schema Conversion with AWS SCT:**
-  * Understand the role of AWS SCT in converting schemas between different database engines.
-  * Understand compatibility assessment between source and target database schemas.
-  * Recognize schema conversion procedures and database objects requiring manual adjustments.
-
-* **Database Migration with AWS DMS:**
-  * Understand the architecture and fundamental components of AWS DMS.
-  * Distinguish between Replication Instances, Source Endpoints, Target Endpoints, and Migration Tasks.
-  * Understand the differences between Full Load and Change Data Capture (CDC).
-  * Understand migration monitoring, error detection, and post-migration data validation.
-
-* **Risk Management and System Optimization:**
-  * Recognize the importance of maintaining data integrity and consistency.
-  * Understand methods for minimizing system downtime during migration.
-  * Recognize the importance of rollback plans in the event of migration failures.
-  * Understand how to identify and remove unused AWS resources to minimize unnecessary expenses.
+  * Understand the roles of Amazon S3 and IAM Roles in virtual server migration.
+  * Understand the process of importing virtual machines, creating AMIs, and launching EC2 instances.
+  * Recognize the importance of post-migration validation and resource cleanup to minimize unnecessary costs.
 
 ### References
 
-* [First Cloud Journey - Migrate to AWS](https://cloudjourney.awsfcaj.com/)
-* [Migrate virtual servers with AWS VM Import/Export](https://000014.awsfcaj.com/)
-* [Database Migration with AWS DMS and SCT](https://000043.awsfcaj.com/)
+* [First Cloud Journey - Explore AWS Services](https://cloudjourney.awsfcaj.com/)
+* [Amazon Virtual Private Cloud](https://000003.awsfcaj.com/)
+* [Amazon Elastic Compute Cloud](https://000004.awsfcaj.com/)
+* [AWS IAM Role](https://000048.awsfcaj.com/)
+* [AWS Cloud9](https://000049.awsfcaj.com/)
+* [AWS Command Line Interface](https://000011.awsfcaj.com/)
+* [Migrate Virtual Servers with AWS VM Import/Export](https://000014.awsfcaj.com/)

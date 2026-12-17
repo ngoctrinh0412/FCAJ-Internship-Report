@@ -1,7 +1,7 @@
 
 ---
 title: "Week 11 Worklog"
-date: 2026-12-10
+date: 2026-12-07
 weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
@@ -9,52 +9,76 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Objectives:
 
-* Consolidate knowledge of modern data platform development on AWS.
-* Strengthen knowledge of Data Lakes, Data Warehouses, and Data Pipelines.
-* Explore data organization, processing, and management using Amazon S3.
-* Consolidate knowledge of AWS Glue, Amazon Athena, and Amazon QuickSight.
-* Explore automated data processing using Serverless architectures.
-* Strengthen Machine Learning and Amazon SageMaker knowledge.
-* Propose an integrated Data Engineering, Data Analytics, and Machine Learning architecture on AWS.
+* Develop advanced knowledge of network connectivity and infrastructure management on AWS.
+* Explore multi-VPC connectivity architectures using VPC Peering and AWS Transit Gateway.
+* Study budget management and AWS service cost optimization methods.
+* Explore On-demand pricing, Savings Plans, and Reserved Instances.
+* Study resource utilization assessment and Amazon EC2 optimization methods.
+* Explore operational cost analysis and visualization techniques.
+* Study data processing performance and cost optimization using AWS Glue and Amazon Athena.
+* Develop an approach to system design that balances performance, scalability, and cost.
 
-### Tasks to be carried out this week:
+### Tasks to be completed this week:
 
-| Day | Task | Start Date | Expected Completion Date | Reference Material |
+| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| Thu | **AWS Data Platform Architecture Consolidation** <br> - Review Data Lake, Data Warehouse, and Data Lakehouse concepts. <br> - Study data ingestion, storage, processing, and analytics components. <br> - Explore Raw, Processed, and Curated data zones. <br> - Analyze data flows from input sources to analytics systems. | 10/12/2026 | 10/12/2026 | [Building Data Lake on AWS](https://000035.awsfcaj.com/) |
-| Fri | **Data Storage and Organization with Amazon S3** <br> - Review data organization in S3 Buckets. <br> - Compare CSV, JSON, and Parquet formats. <br> - Study data partitioning and Metadata management. <br> - Explore data security, access control, and lifecycle management methods. | 11/12/2026 | 11/12/2026 | [Build Data Lake with Your Data](https://000070.awsfcaj.com/) |
-| Sat | **Data Processing and ETL Pipeline Development** <br> - Consolidate ETL and ELT knowledge. <br> - Review AWS Glue, Glue Crawlers, and Glue Data Catalog. <br> - Study data cleaning, normalization, and transformation processes. <br> - Explore data quality validation methods. <br> - Propose data processing workflows from Raw to Curated zones. | 12/12/2026 | 12/12/2026 | [Building Data Lake on AWS](https://000035.awsfcaj.com/) <br> [Data Analytics Services on AWS](https://000072.awsfcaj.com/) |
-| Sun | **Data Querying and Analytics** <br> - Review Amazon Athena and SQL-based data querying. <br> - Explore Metadata utilization from AWS Glue Data Catalog. <br> - Study data aggregation methods for reporting. <br> - Explore query optimization using partitioning and Parquet. <br> - Evaluate factors affecting data analytics costs. | 13/12/2026 | 13/12/2026 | [Data Analytics Services on AWS](https://000072.awsfcaj.com/) <br> [AWS Glue and Amazon Athena](https://000040.awsfcaj.com/) |
-| Mon | **Data Visualization and Business Intelligence** <br> - Review Amazon QuickSight. <br> - Study Dataset, Analysis, and Dashboard development. <br> - Identify appropriate KPIs for data analytics use cases. <br> - Explore chart and filter selection methods. <br> - Propose dashboards for analytics and decision support. | 14/12/2026 | 14/12/2026 | [Getting Started with Amazon QuickSight](https://000073.awsfcaj.com/) |
-| Tue | **Machine Learning Integration into Data Platforms** <br> - Review Amazon SageMaker and the Machine Learning lifecycle. <br> - Explore processed data utilization for model training. <br> - Consolidate Feature Selection and model evaluation methods. <br> - Explore prediction result storage for analytics purposes. <br> - Study Machine Learning applications in forecasting and decision support. | 15/12/2026 | 15/12/2026 | [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) |
-| Wed | **Integrated AWS Data Architecture Design** <br> - Propose an architecture integrating Amazon S3, AWS Glue, Amazon Athena, and Amazon QuickSight. <br> - Explore Pipeline automation using AWS Lambda and Step Functions. <br> - Propose Amazon SageMaker integration when predictive analytics is required. <br> - Evaluate data quality, security, scalability, and costs. <br> - Prepare architecture documentation for the individual workshop. | 16/12/2026 | 16/12/2026 | [Data Analytics Services on AWS](https://000072.awsfcaj.com/) <br> [AWS Step Functions](https://000047.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Mon | **Advanced Network Connectivity with VPC Peering and AWS Transit Gateway** <br> - Review Amazon VPC, Subnet, and Route Table architecture. <br> - Explore VPC Peering operating principles and configuration processes. <br> - Study centralized network connectivity using AWS Transit Gateway. <br> - Compare Full Mesh and Hub-and-Spoke network topologies. <br> - Evaluate scalability, management complexity, and costs of each connectivity approach. | 07/12/2026 | 07/12/2026 | [VPC Peering](https://000019.awsfcaj.com/) <br> [AWS Transit Gateway](https://000020.awsfcaj.com/) |
+| Tue | **Budget Management and AWS Pricing Models** <br> - Explore factors affecting AWS service costs. <br> - Differentiate On-demand pricing, Savings Plans, and Reserved Instances. <br> - Study appropriate use cases for each pricing model. <br> - Review AWS Budgets and budget alert configuration. <br> - Explore AWS Free Tier and AWS Credits when eligible. | 08/12/2026 | 08/12/2026 | [Savings Plans and Reserved Instances](https://000042.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
+| Wed | **Amazon EC2 and Container Resource Optimization** <br> - Explore methods for assessing CPU, memory, and system resource utilization. <br> - Study Rightsizing techniques for selecting appropriate EC2 configurations. <br> - Understand the role of AWS Compute Optimizer in recommending resource configurations. <br> - Study resource optimization methods for containerized applications. <br> - Explore methods for identifying and removing unused resources. | 09/12/2026 | 09/12/2026 | [EC2 Resource Optimization](https://000032.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Thu | **AWS Cost Analysis and Visualization** <br> - Explore AWS Cost Explorer and cost management tools. <br> - Study cost analysis by service, account, and time period. <br> - Understand the role of Cost Allocation Tags in cost classification. <br> - Study cost reporting and resource expenditure visualization methods. <br> - Explore methods for identifying unusual costs and proposing optimization strategies. | 10/12/2026 | 10/12/2026 | [AWS Cost Visualization](https://000034.awsfcaj.com/) |
+| Fri | **Data Analytics Performance and Cost Optimization** <br> - Review data processing architectures combining Amazon S3, AWS Glue, and Amazon Athena. <br> - Study the differences between CSV and Parquet formats. <br> - Explore Snappy compression and data partitioning techniques. <br> - Study methods for comparing query execution time, data scanned, and costs before and after optimization. <br> - Review Data Pipeline optimization techniques and relate them to Technical Blog topics. <br> - Consolidate knowledge of performance optimization, resource management, and AWS cost control. | 11/12/2026 | 11/12/2026 | [Cost Optimization with AWS Glue and Amazon Athena](https://000040.awsfcaj.com/) <br> [Data Analytics Services on AWS](https://000072.awsfcaj.com/) |
 
-### Week 11 Expected Achievements:
+### Expected Achievements for Week 11:
 
-* **Data Platform Architecture:**
-  * Distinguish between Data Lakes, Data Warehouses, and Data Lakehouses.
-  * Understand data flows from input sources to analytics systems.
-  * Understand data zone organization throughout processing stages.
+* **Advanced Network Connectivity:**
+  * Understand the operating principles of VPC Peering and AWS Transit Gateway.
+  * Differentiate Full Mesh and Hub-and-Spoke network topologies.
+  * Understand fundamental routing and multi-VPC connectivity principles.
+  * Understand factors to consider when selecting network connectivity solutions.
+  * Recognize the importance of network scalability and cost management.
 
-* **Data Storage and Processing:**
-  * Strengthen knowledge of Amazon S3 and data storage formats.
-  * Understand the roles of AWS Glue, Glue Crawlers, and Glue Data Catalog.
-  * Understand ETL and ELT workflows.
-  * Recognize the importance of data quality validation and Metadata management.
+* **Budget Management and Pricing Models:**
+  * Understand factors affecting AWS service costs.
+  * Differentiate On-demand pricing, Savings Plans, and Reserved Instances.
+  * Understand appropriate use cases for each pricing model.
+  * Reinforce knowledge of AWS Budgets and budget alerts.
+  * Understand the principles of using AWS Free Tier and AWS Credits when eligible.
 
-* **Data Analytics and Visualization:**
-  * Understand data querying on Amazon S3 using Amazon Athena.
-  * Understand query performance and processing cost optimization techniques.
-  * Understand dashboard development workflows using Amazon QuickSight.
-  * Develop the ability to propose appropriate KPIs and visualizations.
+* **Compute and Container Resource Optimization:**
+  * Understand methods for assessing system resource utilization.
+  * Understand Amazon EC2 Rightsizing principles.
+  * Understand the role of AWS Compute Optimizer in recommending resource configurations.
+  * Understand appropriate resource selection principles for containerized applications.
+  * Recognize the importance of identifying and removing unused resources.
 
-* **Machine Learning:**
-  * Strengthen Amazon SageMaker knowledge.
-  * Understand processed data integration into model training workflows.
-  * Understand model evaluation and prediction result utilization methods.
+* **Cost Analysis and Visualization:**
+  * Understand AWS Cost Explorer and cost management tools.
+  * Understand cost analysis methods by service, account, and time period.
+  * Understand the role of Cost Allocation Tags in cost management.
+  * Understand cost reporting and visualization methods.
+  * Identify factors contributing to unnecessary operational costs.
 
-* **Integrated System Design:**
-  * Develop the ability to propose Data Engineering architectures on AWS.
-  * Understand storage, processing, analytics, and visualization service integration.
-  * Understand Pipeline automation using Serverless services.
-  * Establish a technical direction for individual workshop development.
+* **AWS Data Platform Optimization:**
+  * Understand factors affecting Amazon Athena query performance and costs.
+  * Differentiate CSV and Parquet data formats.
+  * Understand the benefits of Snappy compression and data partitioning.
+  * Understand optimization evaluation methods based on query execution time, data scanned, and costs.
+  * Understand how Amazon S3, AWS Glue, and Amazon Athena can be combined to build efficient data analytics platforms.
+  * Relate data optimization knowledge to practical Data Engineering problems.
+
+* **System Optimization Mindset:**
+  * Understand the relationships between performance, scalability, and operational costs.
+  * Understand appropriate service and resource configuration selection principles.
+  * Develop an understanding of efficient, manageable, and cost-conscious AWS system design.
+
+### References
+
+* [First Cloud Journey - Optimizing the System](https://cloudjourney.awsfcaj.com/)
+* [VPC Peering](https://000019.awsfcaj.com/)
+* [AWS Transit Gateway](https://000020.awsfcaj.com/)
+* [Savings Plans and Reserved Instances](https://000042.awsfcaj.com/)
+* [Manage Usage Costs on AWS with AWS Budgets](https://000007.awsfcaj.com/)
+* [EC2 Resource Optimization](https://000032.awsfcaj.com/)
+* [AWS Cost Visualization](https://000034.awsfcaj.com/)
+* [Cost Optimization with AWS Glue and Amazon Athena](https://000040.awsfcaj.com/)
+* [Data Analytics Services on AWS](https://000072.awsfcaj.com/)

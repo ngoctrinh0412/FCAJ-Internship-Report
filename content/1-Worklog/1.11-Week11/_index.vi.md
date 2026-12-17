@@ -1,7 +1,7 @@
 
 ---
 title: "Worklog Tuần 11"
-date: 2026-12-10
+date: 2026-12-07
 weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
@@ -9,52 +9,76 @@ pre: " <b> 1.11. </b> "
 
 ### Mục tiêu tuần 11:
 
-* Hệ thống hóa kiến thức về xây dựng nền tảng dữ liệu hiện đại trên AWS.
-* Củng cố kiến thức về Data Lake, Data Warehouse và Data Pipeline.
-* Nghiên cứu cách tổ chức, xử lý và quản lý dữ liệu trên Amazon S3.
-* Tổng hợp kiến thức về AWS Glue, Amazon Athena và Amazon QuickSight.
-* Tìm hiểu khả năng tự động hóa quy trình xử lý dữ liệu bằng kiến trúc Serverless.
-* Củng cố kiến thức về Machine Learning và Amazon SageMaker.
-* Đề xuất kiến trúc tích hợp Data Engineering, Data Analytics và Machine Learning trên AWS.
+* Nâng cao kiến thức về kết nối mạng và quản lý cơ sở hạ tầng trên AWS.
+* Tìm hiểu kiến trúc kết nối nhiều VPC bằng VPC Peering và AWS Transit Gateway.
+* Nghiên cứu các phương pháp quản lý ngân sách và tối ưu chi phí sử dụng dịch vụ AWS.
+* Tìm hiểu các mô hình định giá On-demand, Savings Plans và Reserved Instances.
+* Nghiên cứu phương pháp đánh giá mức độ sử dụng và tối ưu tài nguyên Amazon EC2.
+* Tìm hiểu cách phân tích và trực quan hóa chi phí vận hành hệ thống.
+* Nghiên cứu các kỹ thuật tối ưu hiệu năng và chi phí xử lý dữ liệu bằng AWS Glue và Amazon Athena.
+* Củng cố tư duy thiết kế hệ thống cân bằng giữa hiệu năng, khả năng mở rộng và chi phí.
 
 ### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 5 | **Tổng hợp kiến trúc nền tảng dữ liệu trên AWS** <br> - Ôn tập các khái niệm Data Lake, Data Warehouse và Data Lakehouse. <br> - Nghiên cứu các thành phần thu thập, lưu trữ, xử lý và phân tích dữ liệu. <br> - Tìm hiểu cách tổ chức các vùng Raw, Processed và Curated. <br> - Phân tích luồng dữ liệu từ nguồn đầu vào đến hệ thống phân tích. | 10/12/2026 | 10/12/2026 | [Building Data Lake on AWS](https://000035.awsfcaj.com/) |
-| 6 | **Lưu trữ và tổ chức dữ liệu với Amazon S3** <br> - Ôn tập cách tổ chức dữ liệu trong S3 Bucket. <br> - So sánh các định dạng CSV, JSON và Parquet. <br> - Nghiên cứu phương pháp phân vùng dữ liệu và quản lý Metadata. <br> - Tìm hiểu các phương pháp bảo mật, phân quyền và quản lý vòng đời dữ liệu. | 11/12/2026 | 11/12/2026 | [Build Data Lake with Your Data](https://000070.awsfcaj.com/) |
-| 7 | **Xử lý dữ liệu và xây dựng ETL Pipeline** <br> - Tổng hợp kiến thức về ETL và ELT. <br> - Ôn tập AWS Glue, Glue Crawler và Glue Data Catalog. <br> - Nghiên cứu các bước làm sạch, chuẩn hóa và chuyển đổi dữ liệu. <br> - Tìm hiểu phương pháp kiểm tra chất lượng dữ liệu. <br> - Đề xuất luồng xử lý dữ liệu từ Raw đến Curated. | 12/12/2026 | 12/12/2026 | [Building Data Lake on AWS](https://000035.awsfcaj.com/) <br> [Data Analytics Services on AWS](https://000072.awsfcaj.com/) |
-| CN | **Truy vấn và phân tích dữ liệu** <br> - Ôn tập Amazon Athena và phương pháp truy vấn dữ liệu bằng SQL. <br> - Nghiên cứu cách sử dụng Metadata từ AWS Glue Data Catalog. <br> - Tìm hiểu phương pháp tổng hợp dữ liệu phục vụ báo cáo. <br> - Nghiên cứu tối ưu truy vấn bằng Partition và định dạng Parquet. <br> - Đánh giá các yếu tố ảnh hưởng đến chi phí phân tích dữ liệu. | 13/12/2026 | 13/12/2026 | [Data Analytics Services on AWS](https://000072.awsfcaj.com/) <br> [AWS Glue and Amazon Athena](https://000040.awsfcaj.com/) |
-| 2 | **Trực quan hóa dữ liệu và Business Intelligence** <br> - Ôn tập Amazon QuickSight. <br> - Nghiên cứu cách xây dựng Dataset, Analysis và Dashboard. <br> - Xác định các chỉ số KPI phù hợp với bài toán phân tích dữ liệu. <br> - Tìm hiểu phương pháp lựa chọn biểu đồ và bộ lọc. <br> - Đề xuất Dashboard phục vụ phân tích và hỗ trợ ra quyết định. | 14/12/2026 | 14/12/2026 | [Getting Started with Amazon QuickSight](https://000073.awsfcaj.com/) |
-| 3 | **Tích hợp Machine Learning vào nền tảng dữ liệu** <br> - Ôn tập Amazon SageMaker và vòng đời Machine Learning. <br> - Nghiên cứu cách sử dụng dữ liệu đã xử lý làm đầu vào huấn luyện mô hình. <br> - Tổng hợp phương pháp lựa chọn đặc trưng và đánh giá mô hình. <br> - Tìm hiểu khả năng lưu trữ kết quả dự đoán để phục vụ phân tích. <br> - Nghiên cứu các ứng dụng Machine Learning trong dự báo và hỗ trợ ra quyết định. | 15/12/2026 | 15/12/2026 | [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) |
-| 4 | **Thiết kế kiến trúc dữ liệu tích hợp trên AWS** <br> - Đề xuất kiến trúc kết hợp Amazon S3, AWS Glue, Amazon Athena và Amazon QuickSight. <br> - Nghiên cứu khả năng tự động hóa Pipeline với AWS Lambda và Step Functions. <br> - Đề xuất phương án tích hợp Amazon SageMaker khi cần dự đoán dữ liệu. <br> - Đánh giá kiến trúc dựa trên chất lượng dữ liệu, bảo mật, khả năng mở rộng và chi phí. <br> - Chuẩn bị tài liệu thiết kế phục vụ Workshop cá nhân. | 16/12/2026 | 16/12/2026 | [Data Analytics Services on AWS](https://000072.awsfcaj.com/) <br> [AWS Step Functions](https://000047.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| 2 | **Kết nối mạng nâng cao với VPC Peering và AWS Transit Gateway** <br> - Ôn tập kiến trúc Amazon VPC, Subnet và Route Table. <br> - Tìm hiểu nguyên lý hoạt động và quy trình thiết lập VPC Peering. <br> - Nghiên cứu kiến trúc kết nối tập trung bằng AWS Transit Gateway. <br> - So sánh mô hình kết nối Full Mesh và Hub-and-Spoke. <br> - Đánh giá khả năng mở rộng, độ phức tạp quản trị và chi phí của từng phương án kết nối. | 07/12/2026 | 07/12/2026 | [VPC Peering](https://000019.awsfcaj.com/) <br> [AWS Transit Gateway](https://000020.awsfcaj.com/) |
+| 3 | **Quản lý ngân sách và các mô hình định giá AWS** <br> - Tìm hiểu các yếu tố ảnh hưởng đến chi phí sử dụng dịch vụ AWS. <br> - Phân biệt On-demand, Savings Plans và Reserved Instances. <br> - Nghiên cứu các trường hợp sử dụng phù hợp với từng mô hình định giá. <br> - Ôn tập AWS Budgets và phương pháp thiết lập cảnh báo ngân sách. <br> - Tìm hiểu cách sử dụng AWS Free Tier và AWS Credits khi đủ điều kiện. | 08/12/2026 | 08/12/2026 | [Savings Plans and Reserved Instances](https://000042.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
+| 4 | **Tối ưu tài nguyên Amazon EC2 và hệ thống Container** <br> - Tìm hiểu phương pháp đánh giá mức độ sử dụng CPU, bộ nhớ và tài nguyên hệ thống. <br> - Nghiên cứu kỹ thuật Rightsizing để lựa chọn cấu hình EC2 phù hợp. <br> - Tìm hiểu vai trò của AWS Compute Optimizer trong việc đề xuất cấu hình tài nguyên. <br> - Nghiên cứu phương pháp tối ưu tài nguyên cho các ứng dụng Container. <br> - Tìm hiểu cách phát hiện và dọn dẹp tài nguyên không còn sử dụng. | 09/12/2026 | 09/12/2026 | [EC2 Resource Optimization](https://000032.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| 5 | **Phân tích và trực quan hóa chi phí trên AWS** <br> - Tìm hiểu chức năng của AWS Cost Explorer và các công cụ quản lý chi phí. <br> - Nghiên cứu phương pháp phân tích chi phí theo dịch vụ, tài khoản và khoảng thời gian. <br> - Tìm hiểu vai trò của Cost Allocation Tags trong việc phân loại chi phí. <br> - Nghiên cứu phương pháp xây dựng báo cáo và trực quan hóa chi phí sử dụng tài nguyên. <br> - Tìm hiểu cách nhận diện các khoản chi phí bất thường và đề xuất phương án tối ưu. | 10/12/2026 | 10/12/2026 | [AWS Cost Visualization](https://000034.awsfcaj.com/) |
+| 6 | **Tối ưu hiệu năng và chi phí phân tích dữ liệu** <br> - Ôn tập kiến trúc xử lý dữ liệu kết hợp Amazon S3, AWS Glue và Amazon Athena. <br> - Nghiên cứu sự khác biệt giữa định dạng CSV và Parquet. <br> - Tìm hiểu cơ chế nén dữ liệu bằng Snappy và kỹ thuật Partitioning. <br> - Nghiên cứu phương pháp so sánh thời gian truy vấn, dung lượng dữ liệu quét và chi phí trước và sau khi tối ưu. <br> - Tổng hợp các kỹ thuật tối ưu Data Pipeline và liên hệ với nội dung Technical Blog. <br> - Tổng hợp kiến thức về tối ưu hiệu năng, quản lý tài nguyên và kiểm soát chi phí trên AWS. | 11/12/2026 | 11/12/2026 | [Cost Optimization with AWS Glue and Amazon Athena](https://000040.awsfcaj.com/) <br> [Data Analytics Services on AWS](https://000072.awsfcaj.com/) |
 
 ### Kết quả dự kiến đạt được tuần 11:
 
-* **Kiến trúc nền tảng dữ liệu:**
-  * Phân biệt được Data Lake, Data Warehouse và Data Lakehouse.
-  * Hiểu luồng dữ liệu từ nguồn đầu vào đến hệ thống phân tích.
-  * Nắm được phương pháp tổ chức các vùng dữ liệu theo từng giai đoạn xử lý.
+* **Kết nối mạng nâng cao:**
+  * Hiểu nguyên lý hoạt động của VPC Peering và AWS Transit Gateway.
+  * Phân biệt được mô hình kết nối Full Mesh và Hub-and-Spoke.
+  * Nắm được các nguyên tắc định tuyến và kết nối giữa nhiều VPC.
+  * Hiểu các yếu tố cần xem xét khi lựa chọn giải pháp kết nối mạng.
+  * Nhận thức được tầm quan trọng của khả năng mở rộng và quản lý chi phí mạng.
 
-* **Lưu trữ và xử lý dữ liệu:**
-  * Củng cố kiến thức về Amazon S3 và các định dạng lưu trữ dữ liệu.
-  * Hiểu vai trò của AWS Glue, Glue Crawler và Glue Data Catalog.
-  * Nắm được quy trình ETL và ELT.
-  * Hiểu tầm quan trọng của kiểm tra chất lượng dữ liệu và quản lý Metadata.
+* **Quản lý ngân sách và mô hình định giá:**
+  * Hiểu các yếu tố ảnh hưởng đến chi phí sử dụng dịch vụ AWS.
+  * Phân biệt được On-demand, Savings Plans và Reserved Instances.
+  * Nắm được các trường hợp sử dụng phù hợp với từng mô hình định giá.
+  * Củng cố kiến thức về AWS Budgets và cảnh báo ngân sách.
+  * Hiểu các nguyên tắc sử dụng AWS Free Tier và AWS Credits khi đủ điều kiện.
 
-* **Phân tích và trực quan hóa dữ liệu:**
-  * Hiểu phương pháp truy vấn dữ liệu trên Amazon S3 bằng Amazon Athena.
-  * Nắm được các kỹ thuật tối ưu truy vấn và chi phí xử lý.
-  * Hiểu quy trình xây dựng Dashboard với Amazon QuickSight.
-  * Có khả năng đề xuất các chỉ số KPI và biểu đồ phù hợp với bài toán.
+* **Tối ưu tài nguyên điện toán và Container:**
+  * Hiểu phương pháp đánh giá mức độ sử dụng tài nguyên hệ thống.
+  * Nắm được các nguyên tắc Rightsizing đối với Amazon EC2.
+  * Hiểu vai trò của AWS Compute Optimizer trong việc đề xuất cấu hình tài nguyên.
+  * Nắm được các nguyên tắc lựa chọn tài nguyên phù hợp với ứng dụng Container.
+  * Nhận thức được tầm quan trọng của việc kiểm tra và dọn dẹp tài nguyên không sử dụng.
 
-* **Machine Learning:**
-  * Củng cố kiến thức về Amazon SageMaker.
-  * Hiểu cách kết hợp dữ liệu đã xử lý với quy trình huấn luyện mô hình.
-  * Nắm được các phương pháp đánh giá và sử dụng kết quả dự đoán.
+* **Phân tích và trực quan hóa chi phí:**
+  * Hiểu chức năng của AWS Cost Explorer và các công cụ quản lý chi phí.
+  * Nắm được phương pháp phân tích chi phí theo dịch vụ, tài khoản và thời gian.
+  * Hiểu vai trò của Cost Allocation Tags trong quản lý chi phí.
+  * Nắm được phương pháp xây dựng báo cáo và trực quan hóa chi phí.
+  * Có khả năng nhận diện các yếu tố gây phát sinh chi phí không cần thiết.
 
-* **Thiết kế hệ thống tích hợp:**
-  * Có khả năng đề xuất kiến trúc Data Engineering trên AWS.
-  * Hiểu cách kết hợp các dịch vụ lưu trữ, xử lý, phân tích và trực quan hóa dữ liệu.
-  * Nắm được phương pháp tự động hóa Pipeline bằng các dịch vụ Serverless.
-  * Hình thành định hướng kỹ thuật phục vụ xây dựng Workshop cá nhân.
+* **Tối ưu nền tảng dữ liệu trên AWS:**
+  * Hiểu các yếu tố ảnh hưởng đến hiệu năng và chi phí truy vấn Amazon Athena.
+  * Phân biệt được đặc điểm của định dạng CSV và Parquet.
+  * Hiểu lợi ích của kỹ thuật nén Snappy và phân vùng dữ liệu.
+  * Nắm được phương pháp đánh giá hiệu quả tối ưu dựa trên thời gian truy vấn, dung lượng dữ liệu quét và chi phí.
+  * Hiểu cách kết hợp Amazon S3, AWS Glue và Amazon Athena để xây dựng nền tảng phân tích dữ liệu hiệu quả.
+  * Có khả năng liên hệ kiến thức tối ưu dữ liệu với các bài toán Kỹ thuật dữ liệu trong thực tế.
+
+* **Tư duy tối ưu hệ thống:**
+  * Hiểu mối liên hệ giữa hiệu năng, khả năng mở rộng và chi phí vận hành.
+  * Nắm được các nguyên tắc lựa chọn dịch vụ và cấu hình tài nguyên phù hợp với yêu cầu hệ thống.
+  * Hình thành tư duy thiết kế hệ thống AWS hiệu quả, dễ quản lý và có khả năng kiểm soát chi phí.
+
+### Tài liệu tham khảo
+
+* [First Cloud Journey - Optimizing the System](https://cloudjourney.awsfcaj.com/)
+* [VPC Peering](https://000019.awsfcaj.com/)
+* [AWS Transit Gateway](https://000020.awsfcaj.com/)
+* [Savings Plans and Reserved Instances](https://000042.awsfcaj.com/)
+* [Manage Usage Costs on AWS with AWS Budgets](https://000007.awsfcaj.com/)
+* [EC2 Resource Optimization](https://000032.awsfcaj.com/)
+* [AWS Cost Visualization](https://000034.awsfcaj.com/)
+* [Cost Optimization with AWS Glue and Amazon Athena](https://000040.awsfcaj.com/)
+* [Data Analytics Services on AWS](https://000072.awsfcaj.com/)

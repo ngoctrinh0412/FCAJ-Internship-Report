@@ -1,7 +1,7 @@
 
 ---
 title: "Worklog Tuần 8"
-date: 2026-11-19
+date: 2026-11-16
 weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
@@ -9,73 +9,72 @@ pre: " <b> 1.8. </b> "
 
 ### Mục tiêu tuần 8:
 
-* Tìm hiểu tổng quan về chương trình đào tạo First Cloud Journey Workforce (FCJ Workforce).
-* Nắm được mục tiêu, phương thức đào tạo, điều kiện tham gia và các yêu cầu của chương trình.
-* Tìm hiểu các lộ trình phát triển chuyên môn trong hệ sinh thái AWS.
-* Xác định hướng phát triển phù hợp với chuyên ngành Kỹ thuật dữ liệu, tập trung vào Data & Analytics và AI/ML.
-* Nghiên cứu các yêu cầu thiết kế, triển khai và xây dựng tài liệu cho dự án thực tế trên AWS.
-* Tìm hiểu các hoạt động chia sẻ kiến thức và đóng góp cho cộng đồng AWS.
-* Củng cố kiến thức về quản lý chi phí và tối ưu tài nguyên trên AWS.
-* Xây dựng định hướng phát triển nghề nghiệp và kế hoạch thực hiện Workshop cá nhân.
+* Tìm hiểu công nghệ Container, Docker và quy trình đóng gói ứng dụng.
+* Nghiên cứu các dịch vụ triển khai và điều phối Container trên nền tảng AWS.
+* Tìm hiểu cách triển khai ứng dụng bằng Amazon Lightsail Containers, Amazon ECS và AWS Fargate.
+* Nắm được kiến trúc Kubernetes và phương pháp quản lý ứng dụng trên Amazon EKS.
+* Nghiên cứu quy trình tích hợp và triển khai liên tục (CI/CD) bằng AWS CodePipeline.
+* Tìm hiểu cách tích hợp GitHub, AWS CodeBuild và Amazon ECR trong quá trình tự động hóa triển khai ứng dụng.
+* Nâng cao kiến thức về bảo mật, giám sát và quản lý tài nguyên Container.
 
 ### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 5 | **Tổng quan chương trình FCJ Workforce** <br> - Tìm hiểu lịch sử hình thành, mục tiêu và định hướng phát triển của chương trình FCJ Workforce. <br> - Nghiên cứu các điều kiện tham gia chương trình. <br> - Tìm hiểu phương thức học tập tự chủ (Self-paced Learning) và cơ chế hỗ trợ từ Mentor. <br> - Nghiên cứu yêu cầu về kiến thức nền tảng, kỹ năng tiếng Anh và khả năng tự học. <br> - Tìm hiểu các hình thức hỗ trợ dành cho sinh viên trong quá trình học tập và thực tập. | 19/11/2026 | 19/11/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
-| 6 | **Tìm hiểu các lộ trình đào tạo chuyên sâu trên AWS** <br> - Ôn tập nội dung AWS Foundation. <br> - Tìm hiểu lộ trình DevOps & Automation. <br> - Nghiên cứu lộ trình Security & Compliance. <br> - Tìm hiểu lộ trình Data & Analytics. <br> - Nghiên cứu lộ trình Serverless & Modern Applications. <br> - Tìm hiểu lộ trình AI/ML & Generative AI. <br> - So sánh các lộ trình đào tạo dựa trên kiến thức, kỹ năng và định hướng nghề nghiệp. | 20/11/2026 | 20/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) |
-| 7 | **Định hướng phát triển chuyên ngành Data & Analytics** <br> - Tổng hợp kiến thức về Data Lake, ETL/ELT và các dịch vụ phân tích dữ liệu đã nghiên cứu trong tuần 6. <br> - Tìm hiểu các yêu cầu chuyên môn của lộ trình Data & Analytics. <br> - Nghiên cứu kiến trúc xử lý dữ liệu theo thời gian thực, Business Intelligence và Data Governance. <br> - Tìm hiểu khả năng tích hợp Machine Learning vào nền tảng dữ liệu. <br> - Liên hệ kiến thức AWS với các bài toán thực tế trong lĩnh vực Kỹ thuật dữ liệu. <br> - Xác định các kiến thức và kỹ năng cần tiếp tục phát triển. | 21/11/2026 | 21/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) <br> [Data Analytics Services on AWS](https://000072.awsfcaj.com/) |
-| CN | **Nghiên cứu các cấp độ và yêu cầu xây dựng dự án** <br> - Tìm hiểu các cấp độ dự án Junior, Middle, Senior và Principal trong chương trình FCJ Workforce. <br> - Nghiên cứu các yêu cầu về thiết kế kiến trúc, triển khai hệ thống và xây dựng tài liệu kỹ thuật. <br> - Tìm hiểu yêu cầu xây dựng Demo Video, Technical Blog và trình bày dự án. <br> - Nghiên cứu các nguyên tắc thiết kế hệ thống theo AWS Well-Architected Framework. <br> - Tìm hiểu cách đánh giá chất lượng dự án dựa trên khả năng hoạt động, bảo mật, hiệu năng và chi phí. <br> - Nghiên cứu các ý tưởng dự án phù hợp với kiến thức đã học. | 22/11/2026 | 22/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) |
-| 2 | **Hoạt động chia sẻ kiến thức và cộng đồng AWS** <br> - Tìm hiểu vai trò của cộng đồng AWS Study Group trong việc học tập và phát triển kỹ năng. <br> - Nghiên cứu các chủ đề trong Speaker Sharing Program, bao gồm AWS Architecture, DevOps, Security, Data & Analytics, AI/ML và Modern Applications. <br> - Tìm hiểu yêu cầu chuẩn bị Slide, Demo, tài liệu kỹ thuật và nội dung Q&A. <br> - Nghiên cứu cách xây dựng bài viết kỹ thuật để chia sẻ kiến thức với cộng đồng. <br> - Tìm hiểu chương trình AWS Community Builder và các cơ hội kết nối với chuyên gia AWS. | 23/11/2026 | 23/11/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) <br> [AWS Community Builders](https://aws.amazon.com/developer/community/community-builders/) |
-| 3 | **Quản lý chi phí và tài nguyên AWS** <br> - Tìm hiểu các khoản chi phí có thể phát sinh trong quá trình học tập và thực hành trên AWS. <br> - Ôn tập cách sử dụng AWS Budgets để theo dõi chi phí và thiết lập cảnh báo ngân sách. <br> - Nghiên cứu các phương pháp tận dụng AWS Free Tier và AWS Credits khi đủ điều kiện. <br> - Tìm hiểu cách lựa chọn tài nguyên phù hợp với nhu cầu thực hành. <br> - Nghiên cứu phương pháp kiểm tra và dọn dẹp tài nguyên không còn sử dụng. <br> - Xây dựng kế hoạch thực hành phù hợp với ngân sách cá nhân. | 24/11/2026 | 24/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
-| 4 | **Định hướng nghề nghiệp và xây dựng kế hoạch Workshop cá nhân** <br> - Tìm hiểu các cơ hội thực tập và việc làm trong lĩnh vực Cloud Computing. <br> - Nghiên cứu các kỹ năng cần thiết đối với vị trí Data Engineer và Cloud Engineer. <br> - Tìm hiểu cách xây dựng CV, GitHub Portfolio và tài liệu giới thiệu dự án kỹ thuật. <br> - Tổng hợp kiến thức AWS đã nghiên cứu trong bảy tuần trước. <br> - Xác định ý tưởng Workshop cá nhân phù hợp với chuyên ngành Kỹ thuật dữ liệu. <br> - Lập kế hoạch nghiên cứu, thiết kế kiến trúc, triển khai, kiểm thử và xây dựng tài liệu Workshop song ngữ. | 25/11/2026 | 25/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) |
+| 2 | **Công nghệ Docker và Amazon Lightsail Containers** <br> - Tìm hiểu nguyên lý hoạt động của Docker, Docker Image và Container. <br> - Nghiên cứu quy trình xây dựng Image bằng Dockerfile. <br> - Tìm hiểu vai trò của Container Registry trong việc lưu trữ và quản lý Image. <br> - Nghiên cứu quy trình đóng gói và triển khai ứng dụng bằng Amazon Lightsail Containers. | 16/11/2026 | 16/11/2026 | [Docker](https://000015.awsfcaj.com/) <br> [Amazon Lightsail Containers](https://000046.awsfcaj.com/vi/) |
+| 3 | **Điều phối Container với Amazon ECS và AWS Fargate** <br> - Tìm hiểu kiến trúc và các thành phần Cluster, Task Definition, Task và Service của Amazon ECS. <br> - Nghiên cứu cách triển khai và quản lý ứng dụng Container trên Amazon ECS. <br> - Tìm hiểu vai trò của AWS Fargate trong việc chạy Container mà không cần trực tiếp quản lý máy chủ. <br> - Nghiên cứu phương pháp chuyển đổi ứng dụng Monolithic sang Microservices bằng Docker và AWS Fargate. | 17/11/2026 | 17/11/2026 | [Amazon ECS](https://000016.awsfcaj.com/) <br> [Monolith to Microservices with Docker and AWS Fargate](https://000067.awsfcaj.com/vi/) |
+| 4 | **Kubernetes và Amazon EKS** <br> - Tìm hiểu kiến trúc Kubernetes và các thành phần Control Plane, Worker Node, Pod, Deployment và Service. <br> - Nghiên cứu quy trình khởi tạo EKS Cluster và Node Group. <br> - Tìm hiểu cách sử dụng kubectl và tệp YAML để quản lý tài nguyên Kubernetes. <br> - Nghiên cứu phương pháp triển khai, kiểm tra trạng thái và mở rộng ứng dụng trên Amazon EKS. | 18/11/2026 | 18/11/2026 | [Getting Started with Amazon EKS](https://000126.awsfcaj.com/vi/) |
+| 5 | **Tự động hóa quy trình phát hành ứng dụng với CI/CD** <br> - Tìm hiểu các khái niệm Continuous Integration, Continuous Delivery và Continuous Deployment. <br> - Nghiên cứu kiến trúc và các giai đoạn của AWS CodePipeline. <br> - Tìm hiểu vai trò của AWS CodeBuild trong quá trình xây dựng và kiểm thử ứng dụng. <br> - Nghiên cứu phương pháp tự động hóa quá trình phát hành ứng dụng truyền thống và ứng dụng Serverless. <br> - Tìm hiểu cách theo dõi trạng thái Pipeline và xử lý lỗi triển khai. | 19/11/2026 | 19/11/2026 | [AWS CodePipeline](https://000017.awsfcaj.com/) <br> [Automating Application Deployment](https://000023.awsfcaj.com/) <br> [Auto-release Apps](https://000051.awsfcaj.com/) <br> [CI/CD with CodePipeline](https://000152.awsfcaj.com/vi/) <br> [Serverless CI/CD](https://000084.awsfcaj.com/) |
+| 6 | **Tích hợp CI/CD trên Amazon EKS và tổng hợp kiến thức** <br> - Tìm hiểu cách tích hợp GitHub làm nguồn mã nguồn cho quy trình CI/CD. <br> - Nghiên cứu cách xây dựng Docker Image và lưu trữ Image trên Amazon ECR. <br> - Tìm hiểu phương pháp tự động cập nhật ứng dụng trên Amazon EKS khi mã nguồn thay đổi. <br> - Nghiên cứu các nguyên tắc quản lý phiên bản, quét lỗ hổng Image và khôi phục ứng dụng. <br> - Tìm hiểu khái niệm Service Mesh trong quản lý giao tiếp giữa các dịch vụ. <br> - So sánh Lightsail Containers, ECS và EKS, đồng thời tìm hiểu cách dọn dẹp tài nguyên nhằm hạn chế chi phí. | 20/11/2026 | 20/11/2026 | [CI/CD on EKS with CodePipeline and GitHub](https://000062.awsfcaj.com/vi/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
 ### Kết quả dự kiến đạt được tuần 8:
 
-* **Kiến thức về chương trình FCJ Workforce:**
-  * Hiểu mục tiêu, định hướng và phương thức đào tạo của chương trình FCJ Workforce.
-  * Nắm được các điều kiện tham gia và yêu cầu phát triển kỹ năng trong quá trình học tập.
-  * Hiểu vai trò của Mentor, khả năng tự học và tinh thần chia sẻ kiến thức.
-  * Nhận biết được các hình thức hỗ trợ sinh viên trong quá trình học tập, thực tập và phát triển nghề nghiệp.
+* **Kiến thức nền tảng về Container:**
+  * Hiểu nguyên lý hoạt động của Docker và công nghệ Container.
+  * Phân biệt được Docker Image, Container, Dockerfile và Container Registry.
+  * Nắm được quy trình đóng gói và triển khai ứng dụng Container.
+  * Hiểu chức năng và các trường hợp sử dụng Amazon Lightsail Containers.
 
-* **Định hướng lộ trình đào tạo chuyên sâu:**
-  * Nắm được nội dung tổng quan của sáu lộ trình đào tạo trong chương trình FCJ Workforce.
-  * Phân biệt được các hướng phát triển về DevOps, Security, Data & Analytics, Serverless và AI/ML.
-  * Xác định được Data & Analytics là hướng phát triển phù hợp với chuyên ngành Kỹ thuật dữ liệu.
-  * Hiểu khả năng kết hợp kiến thức Cloud Computing, Data Engineering và Machine Learning trong các dự án thực tế.
+* **Điều phối Container với Amazon ECS và AWS Fargate:**
+  * Hiểu kiến trúc và các thành phần cơ bản của Amazon ECS.
+  * Nắm được phương pháp triển khai và quản lý ứng dụng Container.
+  * Hiểu vai trò của AWS Fargate trong việc đơn giản hóa quá trình quản lý cơ sở hạ tầng.
+  * Nắm được nguyên tắc chuyển đổi ứng dụng Monolithic sang Microservices bằng Docker và AWS Fargate.
 
-* **Kỹ năng nghiên cứu và xây dựng dự án:**
-  * Hiểu các yêu cầu đối với dự án ở cấp độ Junior, Middle, Senior và Principal.
-  * Nắm được quy trình xây dựng dự án từ xác định yêu cầu, thiết kế kiến trúc đến triển khai và kiểm thử.
-  * Hiểu tầm quan trọng của tài liệu kỹ thuật, Demo Video và Technical Blog.
-  * Nắm được các nguyên tắc cơ bản của AWS Well-Architected Framework.
-  * Nhận thức được tầm quan trọng của việc giải thích các quyết định thiết kế và chứng minh kết quả triển khai.
+* **Kubernetes và Amazon EKS:**
+  * Hiểu kiến trúc tổng quan và nguyên lý hoạt động của Kubernetes.
+  * Phân biệt được Control Plane, Worker Node, Pod, Deployment và Service.
+  * Nắm được vai trò của Amazon EKS trong việc quản lý cụm Kubernetes.
+  * Hiểu cách sử dụng kubectl và tệp YAML để quản lý tài nguyên Kubernetes.
+  * Nắm được phương pháp kiểm tra trạng thái và mở rộng ứng dụng.
 
-* **Kỹ năng chia sẻ kiến thức và phát triển cộng đồng:**
-  * Hiểu vai trò của cộng đồng AWS Study Group trong quá trình phát triển chuyên môn.
-  * Nắm được các yêu cầu cơ bản khi chuẩn bị nội dung chia sẻ kỹ thuật.
-  * Hiểu cách tổ chức tài liệu, bài viết kỹ thuật và nội dung trình bày dự án.
-  * Nhận biết được các cơ hội học hỏi, kết nối và trao đổi kinh nghiệm với cộng đồng AWS.
-  * Hiểu mục đích và định hướng của chương trình AWS Community Builder.
+* **Tự động hóa quy trình CI/CD:**
+  * Hiểu các nguyên tắc tích hợp và triển khai liên tục trong phát triển phần mềm.
+  * Nắm được vai trò của AWS CodePipeline và AWS CodeBuild.
+  * Hiểu quy trình tự động hóa các giai đoạn lấy mã nguồn, xây dựng, kiểm thử và triển khai ứng dụng.
+  * Nắm được phương pháp tích hợp GitHub với quy trình CI/CD trên AWS.
+  * Hiểu chức năng của Amazon ECR trong việc lưu trữ và quản lý Container Image.
+  * Nắm được quy trình tự động cập nhật ứng dụng trên Amazon EKS.
 
-* **Quản lý chi phí và tài nguyên AWS:**
-  * Nhận biết được các khoản chi phí có thể phát sinh khi thực hành trên AWS.
-  * Nắm được phương pháp theo dõi ngân sách và thiết lập cảnh báo chi phí.
-  * Hiểu các nguyên tắc sử dụng AWS Free Tier và AWS Credits khi đủ điều kiện.
-  * Nắm được phương pháp lựa chọn tài nguyên phù hợp với nhu cầu sử dụng.
-  * Nhận thức được tầm quan trọng của việc kiểm tra và dọn dẹp tài nguyên sau khi thực hành.
-
-* **Định hướng nghề nghiệp và Workshop cá nhân:**
-  * Hiểu các cơ hội phát triển nghề nghiệp trong lĩnh vực Cloud Computing và Data Engineering.
-  * Xác định được các kiến thức và kỹ năng cần bổ sung để phát triển chuyên môn.
-  * Nắm được phương pháp xây dựng Portfolio thông qua các dự án và Workshop thực tế.
-  * Tổng hợp được các nhóm kiến thức AWS đã nghiên cứu trong những tuần trước.
-  * Hình thành định hướng lựa chọn chủ đề Workshop cá nhân phù hợp với chuyên ngành.
-  * Xây dựng kế hoạch chuẩn bị kiến trúc, mã nguồn, kiểm thử và tài liệu song ngữ cho Workshop.
+* **Bảo mật và quản lý hệ thống Container:**
+  * Phân biệt được Amazon Lightsail Containers, Amazon ECS và Amazon EKS.
+  * Hiểu các tiêu chí lựa chọn nền tảng Container phù hợp với yêu cầu ứng dụng.
+  * Nắm được các nguyên tắc quản lý phiên bản và quét lỗ hổng Container Image.
+  * Hiểu vai trò của Service Mesh trong quản lý lưu lượng và giao tiếp giữa các Microservices.
+  * Nhận thức được tầm quan trọng của việc giám sát, quản lý tài nguyên và kiểm soát chi phí.
+  * Hình thành tư duy thiết kế hệ thống Container có khả năng mở rộng, bảo mật và dễ dàng triển khai tự động.
 
 ### Tài liệu tham khảo
 
-* [First Cloud Journey - FCJ Workforce Program](https://cloudjourney.awsfcaj.com/)
-* [AWS Community Builders](https://aws.amazon.com/developer/community/community-builders/)
-* [Manage Usage Costs on AWS with AWS Budgets](https://000007.awsfcaj.com/)
-* [Data Analytics Services on AWS](https://000072.awsfcaj.com/)
+* [First Cloud Journey - Container Services](https://cloudjourney.awsfcaj.com/)
+* [Docker](https://000015.awsfcaj.com/)
+* [Getting Started with Amazon Lightsail Containers](https://000046.awsfcaj.com/vi/)
+* [Amazon ECS](https://000016.awsfcaj.com/)
+* [Monolith to Microservices with Docker and AWS Fargate](https://000067.awsfcaj.com/vi/)
+* [Getting Started with Amazon EKS](https://000126.awsfcaj.com/vi/)
+* [AWS CodePipeline](https://000017.awsfcaj.com/)
+* [Automating Application Deployment](https://000023.awsfcaj.com/)
+* [Auto-release Apps](https://000051.awsfcaj.com/)
+* [CI/CD with CodePipeline](https://000152.awsfcaj.com/vi/)
+* [Serverless CI/CD with CodePipeline](https://000084.awsfcaj.com/)
+* [CI/CD on EKS with CodePipeline and GitHub](https://000062.awsfcaj.com/vi/)

@@ -1,7 +1,7 @@
 
 ---
 title: "Week 8 Worklog"
-date: 2026-11-19
+date: 2026-11-16
 weight: 8
 chapter: false
 pre: " <b> 1.8. </b> "
@@ -9,73 +9,72 @@ pre: " <b> 1.8. </b> "
 
 ### Week 8 Objectives:
 
-* Explore the First Cloud Journey Workforce (FCJ Workforce) training program.
-* Understand the program objectives, learning methods, participation conditions, and requirements.
-* Explore specialized professional development tracks within the AWS ecosystem.
-* Identify a professional development direction aligned with Data Engineering, focusing on Data & Analytics and AI/ML.
-* Study architecture design, implementation, and technical documentation requirements for practical AWS projects.
-* Explore knowledge-sharing activities and contributions to the AWS community.
-* Strengthen knowledge of AWS cost management and resource optimization.
-* Develop a career development direction and an individual workshop implementation plan.
+* Explore container technology, Docker, and application packaging processes.
+* Study container deployment and orchestration services on AWS.
+* Explore application deployment using Amazon Lightsail Containers, Amazon ECS, and AWS Fargate.
+* Understand Kubernetes architecture and application management on Amazon EKS.
+* Study Continuous Integration and Continuous Deployment (CI/CD) using AWS CodePipeline.
+* Explore the integration of GitHub, AWS CodeBuild, and Amazon ECR in automated application deployment.
+* Develop knowledge of container security, monitoring, and resource management.
 
-### Tasks to be carried out this week:
+### Tasks to be completed this week:
 
-| Day | Task | Start Date | Expected Completion Date | Reference Material |
+| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| Thu | **Introduction to the FCJ Workforce Program** <br> - Explore the history, objectives, and development direction of the FCJ Workforce program. <br> - Study program participation requirements. <br> - Explore self-paced learning methods and mentor support mechanisms. <br> - Study foundational knowledge, English proficiency, and independent learning requirements. <br> - Explore student support opportunities throughout the learning and internship process. | 19/11/2026 | 19/11/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
-| Fri | **Exploring Specialized AWS Training Tracks** <br> - Review AWS Foundation topics. <br> - Explore the DevOps & Automation track. <br> - Study the Security & Compliance track. <br> - Explore the Data & Analytics track. <br> - Study the Serverless & Modern Applications track. <br> - Explore the AI/ML & Generative AI track. <br> - Compare training tracks based on knowledge, skills, and career development opportunities. | 20/11/2026 | 20/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) |
-| Sat | **Professional Development in Data & Analytics** <br> - Consolidate knowledge of Data Lakes, ETL/ELT, and analytics services studied in Week 6. <br> - Explore the professional requirements of the Data & Analytics track. <br> - Study real-time data processing architectures, Business Intelligence, and Data Governance. <br> - Explore Machine Learning integration into modern data platforms. <br> - Relate AWS knowledge to practical Data Engineering use cases. <br> - Identify knowledge and skills requiring further development. | 21/11/2026 | 21/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) <br> [Data Analytics Services on AWS](https://000072.awsfcaj.com/) |
-| Sun | **Practical Project Levels and Development Requirements** <br> - Explore Junior, Middle, Senior, and Principal project levels in the FCJ Workforce program. <br> - Study architecture design, system implementation, and technical documentation requirements. <br> - Explore demo video, technical blog, and project presentation requirements. <br> - Study system design principles based on the AWS Well-Architected Framework. <br> - Explore project quality evaluation based on functionality, security, performance, and cost. <br> - Investigate project ideas aligned with previously acquired knowledge. | 22/11/2026 | 22/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) |
-| Mon | **Knowledge Sharing and AWS Community Engagement** <br> - Explore the role of the AWS Study Group community in learning and professional development. <br> - Study Speaker Sharing Program topics, including AWS Architecture, DevOps, Security, Data & Analytics, AI/ML, and Modern Applications. <br> - Explore presentation slide, demonstration, technical documentation, and Q&A preparation requirements. <br> - Study technical blog writing methods for community knowledge sharing. <br> - Explore the AWS Community Builder program and networking opportunities with AWS professionals. | 23/11/2026 | 23/11/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) <br> [AWS Community Builders](https://aws.amazon.com/developer/community/community-builders/) |
-| Tue | **AWS Cost and Resource Management** <br> - Explore potential expenses associated with AWS learning and hands-on practice. <br> - Review AWS Budgets for cost monitoring and budget alert configuration. <br> - Study methods for utilizing AWS Free Tier and AWS Credits when eligible. <br> - Explore appropriate resource selection based on practical learning requirements. <br> - Study unused resource inspection and cleanup procedures. <br> - Develop a hands-on learning plan aligned with personal budget constraints. | 24/11/2026 | 24/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
-| Wed | **Career Development and Individual Workshop Planning** <br> - Explore internship and employment opportunities in Cloud Computing. <br> - Study essential skills for Data Engineer and Cloud Engineer positions. <br> - Explore CV development, GitHub portfolios, and technical project documentation. <br> - Consolidate AWS knowledge studied during the previous seven weeks. <br> - Identify an individual workshop idea aligned with Data Engineering. <br> - Develop a plan for research, architecture design, implementation, testing, and bilingual workshop documentation. | 25/11/2026 | 25/11/2026 | [FCJ Workforce Program](https://cloudjourney.awsfcaj.com/) |
+| Mon | **Docker Technology and Amazon Lightsail Containers** <br> - Explore the operating principles of Docker, Docker Images, and Containers. <br> - Study the process of building Images using Dockerfiles. <br> - Understand the role of Container Registries in storing and managing Images. <br> - Study application packaging and deployment using Amazon Lightsail Containers. | 16/11/2026 | 16/11/2026 | [Docker](https://000015.awsfcaj.com/) <br> [Amazon Lightsail Containers](https://000046.awsfcaj.com/vi/) |
+| Tue | **Container Orchestration with Amazon ECS and AWS Fargate** <br> - Explore Amazon ECS architecture and its components, including Clusters, Task Definitions, Tasks, and Services. <br> - Study containerized application deployment and management on Amazon ECS. <br> - Understand the role of AWS Fargate in running containers without directly managing servers. <br> - Study the transition from Monolithic applications to Microservices using Docker and AWS Fargate. | 17/11/2026 | 17/11/2026 | [Amazon ECS](https://000016.awsfcaj.com/) <br> [Monolith to Microservices with Docker and AWS Fargate](https://000067.awsfcaj.com/vi/) |
+| Wed | **Kubernetes and Amazon EKS** <br> - Explore Kubernetes architecture and its components, including the Control Plane, Worker Nodes, Pods, Deployments, and Services. <br> - Study the process of creating EKS Clusters and Node Groups. <br> - Explore kubectl and YAML files for Kubernetes resource management. <br> - Study application deployment, status monitoring, and scaling on Amazon EKS. | 18/11/2026 | 18/11/2026 | [Getting Started with Amazon EKS](https://000126.awsfcaj.com/vi/) |
+| Thu | **Application Release Automation with CI/CD** <br> - Explore Continuous Integration, Continuous Delivery, and Continuous Deployment concepts. <br> - Study AWS CodePipeline architecture and pipeline stages. <br> - Understand the role of AWS CodeBuild in application building and testing. <br> - Study automated release processes for traditional and Serverless applications. <br> - Explore pipeline monitoring and deployment troubleshooting methods. | 19/11/2026 | 19/11/2026 | [AWS CodePipeline](https://000017.awsfcaj.com/) <br> [Automating Application Deployment](https://000023.awsfcaj.com/) <br> [Auto-release Apps](https://000051.awsfcaj.com/) <br> [CI/CD with CodePipeline](https://000152.awsfcaj.com/vi/) <br> [Serverless CI/CD](https://000084.awsfcaj.com/) |
+| Fri | **CI/CD Integration on Amazon EKS and Knowledge Review** <br> - Explore GitHub integration as a source repository for CI/CD pipelines. <br> - Study Docker Image building and Image storage using Amazon ECR. <br> - Explore automated application updates on Amazon EKS when source code changes. <br> - Study version management, Image vulnerability scanning, and application rollback principles. <br> - Explore Service Mesh concepts for managing communication between services. <br> - Compare Lightsail Containers, ECS, and EKS, and study resource cleanup procedures to minimize unnecessary costs. | 20/11/2026 | 20/11/2026 | [CI/CD on EKS with CodePipeline and GitHub](https://000062.awsfcaj.com/vi/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
-### Week 8 Expected Achievements:
+### Expected Achievements for Week 8:
 
-* **FCJ Workforce Program Knowledge:**
-  * Understand the objectives, development direction, and training methods of the FCJ Workforce program.
-  * Understand participation conditions and professional skill development requirements.
-  * Recognize the importance of mentorship, independent learning, and knowledge sharing.
-  * Recognize student support opportunities throughout learning, internships, and career development.
+* **Container Fundamentals:**
+  * Understand the operating principles of Docker and container technology.
+  * Differentiate Docker Images, Containers, Dockerfiles, and Container Registries.
+  * Understand containerized application packaging and deployment processes.
+  * Understand the functionality and use cases of Amazon Lightsail Containers.
 
-* **Specialized Training Track Orientation:**
-  * Understand the overall content of the six FCJ Workforce training tracks.
-  * Distinguish between professional development directions in DevOps, Security, Data & Analytics, Serverless, and AI/ML.
-  * Identify Data & Analytics as a professional development direction aligned with Data Engineering.
-  * Understand opportunities to integrate Cloud Computing, Data Engineering, and Machine Learning into practical projects.
+* **Container Orchestration with Amazon ECS and AWS Fargate:**
+  * Understand Amazon ECS architecture and its fundamental components.
+  * Understand containerized application deployment and management methods.
+  * Understand the role of AWS Fargate in simplifying infrastructure management.
+  * Understand the principles of transitioning Monolithic applications to Microservices using Docker and AWS Fargate.
 
-* **Project Research and Development Skills:**
-  * Understand project requirements at Junior, Middle, Senior, and Principal levels.
-  * Understand project development workflows from requirement analysis and architecture design to implementation and testing.
-  * Recognize the importance of technical documentation, demo videos, and technical blogs.
-  * Understand fundamental AWS Well-Architected Framework principles.
-  * Recognize the importance of explaining architectural decisions and demonstrating implementation outcomes.
+* **Kubernetes and Amazon EKS:**
+  * Understand Kubernetes architecture and operating principles.
+  * Differentiate the Control Plane, Worker Nodes, Pods, Deployments, and Services.
+  * Understand the role of Amazon EKS in Kubernetes cluster management.
+  * Understand how kubectl and YAML files are used to manage Kubernetes resources.
+  * Understand application status monitoring and scaling methods.
 
-* **Knowledge Sharing and Community Development:**
-  * Understand the role of the AWS Study Group community in professional development.
-  * Understand fundamental requirements for preparing technical knowledge-sharing sessions.
-  * Understand technical documentation, blog writing, and project presentation methods.
-  * Recognize opportunities for learning, networking, and exchanging experiences within the AWS community.
-  * Understand the purpose and development direction of the AWS Community Builder program.
+* **CI/CD Automation:**
+  * Understand the principles of continuous integration and deployment in software development.
+  * Understand the roles of AWS CodePipeline and AWS CodeBuild.
+  * Understand automated source, build, test, and deployment stages.
+  * Understand GitHub integration with AWS CI/CD pipelines.
+  * Understand the functionality of Amazon ECR in storing and managing Container Images.
+  * Understand automated application updates on Amazon EKS.
 
-* **AWS Cost and Resource Management:**
-  * Recognize potential expenses associated with hands-on AWS practice.
-  * Understand budget monitoring and cost alert configuration methods.
-  * Understand the principles of using AWS Free Tier and AWS Credits when eligible.
-  * Understand appropriate resource selection based on workload requirements.
-  * Recognize the importance of inspecting and cleaning up resources after practical exercises.
-
-* **Career Development and Individual Workshop Planning:**
-  * Understand career development opportunities in Cloud Computing and Data Engineering.
-  * Identify additional knowledge and skills required for professional development.
-  * Understand portfolio development through practical projects and workshops.
-  * Consolidate AWS knowledge studied during previous weeks.
-  * Develop a direction for selecting an individual workshop topic aligned with Data Engineering.
-  * Establish a preparation plan covering architecture, source code, testing, and bilingual workshop documentation.
+* **Container Security and System Management:**
+  * Differentiate Amazon Lightsail Containers, Amazon ECS, and Amazon EKS.
+  * Understand the criteria for selecting container platforms based on application requirements.
+  * Understand Container Image version management and vulnerability scanning principles.
+  * Understand the role of Service Mesh in traffic management and communication between Microservices.
+  * Recognize the importance of monitoring, resource management, and cost control.
+  * Develop an understanding of scalable, secure, and automated container system design.
 
 ### References
 
-* [First Cloud Journey - FCJ Workforce Program](https://cloudjourney.awsfcaj.com/)
-* [AWS Community Builders](https://aws.amazon.com/developer/community/community-builders/)
-* [Manage Usage Costs on AWS with AWS Budgets](https://000007.awsfcaj.com/)
-* [Data Analytics Services on AWS](https://000072.awsfcaj.com/)
+* [First Cloud Journey - Container Services](https://cloudjourney.awsfcaj.com/)
+* [Docker](https://000015.awsfcaj.com/)
+* [Getting Started with Amazon Lightsail Containers](https://000046.awsfcaj.com/vi/)
+* [Amazon ECS](https://000016.awsfcaj.com/)
+* [Monolith to Microservices with Docker and AWS Fargate](https://000067.awsfcaj.com/vi/)
+* [Getting Started with Amazon EKS](https://000126.awsfcaj.com/vi/)
+* [AWS CodePipeline](https://000017.awsfcaj.com/)
+* [Automating Application Deployment](https://000023.awsfcaj.com/)
+* [Auto-release Apps](https://000051.awsfcaj.com/)
+* [CI/CD with CodePipeline](https://000152.awsfcaj.com/vi/)
+* [Serverless CI/CD with CodePipeline](https://000084.awsfcaj.com/)
+* [CI/CD on EKS with CodePipeline and GitHub](https://000062.awsfcaj.com/vi/)

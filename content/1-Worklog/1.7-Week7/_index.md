@@ -1,7 +1,7 @@
 
 ---
 title: "Week 7 Worklog"
-date: 2026-11-12
+date: 2026-11-09
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
@@ -9,79 +9,71 @@ pre: " <b> 1.7. </b> "
 
 ### Week 7 Objectives:
 
-* Explore fundamental concepts of Artificial Intelligence (AI), Machine Learning (ML), and Deep Learning.
-* Study the AWS AI/ML service ecosystem.
-* Explore the architecture, functionality, and components of Amazon SageMaker.
-* Understand the Machine Learning development lifecycle, including data preparation, training, evaluation, and deployment.
-* Study model deployment and inference methods on AWS.
-* Explore Generative AI, Foundation Models, Computer Vision, and Natural Language Processing.
-* Study MLOps, model monitoring, and Responsible AI principles.
-* Relate Machine Learning knowledge to practical data analytics and prediction use cases.
+* Explore methods for modernizing traditional applications on AWS.
+* Study the transition from Monolithic to Microservices architectures.
+* Explore data restructuring, business workflows, and event-driven architectures.
+* Understand the principles of building Serverless applications using AWS Lambda and Amazon API Gateway.
+* Explore frontend development and user authentication using Amazon Cognito.
+* Study business workflow orchestration using AWS Step Functions, Amazon SQS, and Amazon SNS.
+* Explore Serverless application definition and deployment using AWS SAM.
 
-### Tasks to be carried out this week:
+### Tasks to be completed this week:
 
-| Day | Task | Start Date | Expected Completion Date | Reference Material |
+| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| Thu | **Introduction to AI/ML and AWS AI Services** <br> - Explore Artificial Intelligence, Machine Learning, and Deep Learning concepts. <br> - Distinguish between supervised learning, unsupervised learning, and reinforcement learning. <br> - Study classification, regression, and clustering problems. <br> - Explore the AWS AI/ML service ecosystem. <br> - Distinguish between pre-built AI services and custom Machine Learning model development. | 12/11/2026 | 12/11/2026 | [First Cloud Journey - AI/ML](https://cloudjourney.awsfcaj.com/) |
-| Fri | **Getting Started with Amazon SageMaker** <br> - Explore the functionality and overall architecture of Amazon SageMaker. <br> - Study Machine Learning development environments using SageMaker Studio and Jupyter Notebook. <br> - Explore the role of Amazon S3 in storing training datasets and models. <br> - Study IAM Role configuration and access permissions for Machine Learning environments. <br> - Explore components supporting data preparation, model training, and deployment. | 13/11/2026 | 13/11/2026 | [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) |
-| Sat | **Data Preparation and Preprocessing** <br> - Explore data collection and dataset selection methods for model training. <br> - Study Exploratory Data Analysis (EDA). <br> - Explore missing value, duplicate record, and outlier handling methods. <br> - Study data normalization and Feature Selection techniques. <br> - Explore dataset splitting into training, validation, and testing sets. <br> - Study training dataset organization using Amazon S3. | 14/11/2026 | 14/11/2026 | [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) |
-| Sun | **Machine Learning Model Development, Training, and Evaluation** <br> - Explore appropriate Machine Learning algorithm selection based on problem requirements. <br> - Study Training Job configuration and execution using Amazon SageMaker. <br> - Explore model parameters and hyperparameters. <br> - Study model evaluation metrics, including Accuracy, Precision, Recall, F1-score, MAE, and RMSE, depending on the problem type. <br> - Explore Overfitting and Underfitting. <br> - Study methods for improving model performance. | 15/11/2026 | 15/11/2026 | [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) |
-| Mon | **Model Deployment and Inference** <br> - Explore model storage and management after training. <br> - Study Machine Learning model deployment through SageMaker Endpoints. <br> - Distinguish between Real-time Inference and Batch Inference. <br> - Explore how to submit input data and receive model predictions. <br> - Study prediction validation and model performance evaluation. <br> - Explore appropriate deployment resource selection to minimize costs. | 16/11/2026 | 16/11/2026 | [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) |
-| Tue | **Advanced AI Services on AWS** <br> - Explore Generative AI, Foundation Models, and Large Language Models (LLMs). <br> - Study the role of Amazon Bedrock in Generative AI application development. <br> - Explore Computer Vision and image and video analysis capabilities using Amazon Rekognition. <br> - Study Natural Language Processing and text analysis capabilities using Amazon Comprehend. <br> - Explore AI use cases in data analytics, automation, and decision support. <br> - Compare managed AI services with custom Machine Learning model development. | 17/11/2026 | 17/11/2026 | [First Cloud Journey - AI/ML](https://cloudjourney.awsfcaj.com/) |
-| Wed | **MLOps, Responsible AI, and Knowledge Consolidation** <br> - Explore MLOps concepts and the Machine Learning model lifecycle. <br> - Study automation of data preparation, model training, and deployment workflows. <br> - Explore model version management and model quality monitoring. <br> - Study Data Drift and Model Drift. <br> - Explore Responsible AI principles, including fairness, explainability, security, and privacy. <br> - Relate Machine Learning knowledge to practical data analytics and prediction problems. <br> - Consolidate acquired knowledge and explore SageMaker resource cleanup procedures to avoid unnecessary costs. | 18/11/2026 | 18/11/2026 | [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Mon | **Application Modernization and Microservices Architecture** <br> - Explore the characteristics and limitations of Monolithic architecture. <br> - Study the process of migrating Java Spring Boot applications to AWS. <br> - Explore application decomposition into independent Microservices based on business capabilities. <br> - Study data and workflow restructuring across services. | 09/11/2026 | 09/11/2026 | [Application Migrate Monolith](https://000050.awsfcaj.com/) <br> [Create a Microservice](https://000052.awsfcaj.com/) <br> [Data and Workflow Restructuring](https://000053.awsfcaj.com/) |
+| Tue | **Event-driven Architecture and Business Workflow Orchestration** <br> - Differentiate synchronous and asynchronous communication between Microservices. <br> - Explore Event-driven Architecture. <br> - Study Amazon SQS message queues and the Amazon SNS Publish/Subscribe model. <br> - Explore AWS Step Functions and State Machines for business workflow orchestration. | 10/11/2026 | 10/11/2026 | [Microservices Messaging and Eventing](https://000054.awsfcaj.com/) <br> [Order Processing with SQS and SNS](https://000083.awsfcaj.com/) <br> [AWS Step Functions](https://000047.awsfcaj.com/) |
+| Wed | **Serverless Backend Development and API Integration** <br> - Explore the operating principles of Serverless architecture. <br> - Study how AWS Lambda interacts with Amazon S3 and Amazon DynamoDB. <br> - Explore Backend API development using Amazon API Gateway. <br> - Differentiate REST APIs and GraphQL APIs. <br> - Explore AWS AppSync for GraphQL API development. | 11/11/2026 | 11/11/2026 | [Lambda with S3 and DynamoDB](https://000078.awsfcaj.com/) <br> [Frontend and API Gateway](https://000079.awsfcaj.com/) <br> [AWS AppSync](https://000086.awsfcaj.com/) |
+| Thu | **Frontend Development and User Authentication** <br> - Explore Single Page Application (SPA) architecture. <br> - Study frontend and backend integration through API Gateway. <br> - Explore Amazon Cognito, User Pools, and App Clients. <br> - Study user registration, sign-in, and authentication mechanisms. <br> - Explore authentication integration and API access control. | 12/11/2026 | 12/11/2026 | [Single Page Application](https://000055.awsfcaj.com/) <br> [Frontend and API Gateway](https://000079.awsfcaj.com/) <br> [Amazon Cognito](https://000081.awsfcaj.com/) |
+| Fri | **Serverless Application Deployment and Architecture Review** <br> - Explore AWS Serverless Application Model (SAM). <br> - Study SAM Template structures and resource definition methods. <br> - Explore Serverless application packaging, deployment, and updates. <br> - Review the relationships between Lambda, API Gateway, Cognito, S3, and DynamoDB. <br> - Study architecture selection principles and resource cleanup procedures. | 13/11/2026 | 13/11/2026 | [AWS SAM](https://000080.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
-### Week 7 Expected Achievements:
+### Expected Achievements for Week 7:
 
-* **Artificial Intelligence and Machine Learning Fundamentals:**
-  * Understand Artificial Intelligence, Machine Learning, and Deep Learning concepts.
-  * Distinguish between supervised learning, unsupervised learning, and reinforcement learning.
-  * Understand common Machine Learning problems, including classification, regression, and clustering.
-  * Recognize the role of AI/ML in data analytics, prediction, and decision support.
+* **Application Modernization and Microservices Architecture:**
+  * Differentiate Monolithic and Microservices architectures.
+  * Understand the benefits and challenges of modernizing traditional applications into Cloud-native architectures.
+  * Understand service decomposition principles based on business capabilities.
+  * Understand data and workflow restructuring across services.
 
-* **Amazon SageMaker Knowledge:**
-  * Understand the functionality and overall architecture of Amazon SageMaker.
-  * Recognize the roles of SageMaker Studio and Jupyter Notebook in model development.
-  * Understand how Amazon S3 and IAM integrate with Machine Learning environments.
-  * Understand the stages of the Machine Learning development lifecycle on AWS.
+* **Event-driven Architecture and Workflow Orchestration:**
+  * Differentiate synchronous and asynchronous communication.
+  * Understand the operating principles of Event-driven Architecture.
+  * Differentiate Amazon SQS message queues and the Amazon SNS Publish/Subscribe model.
+  * Understand the role of AWS Step Functions in task and business workflow orchestration.
 
-* **Data Preparation and Processing:**
-  * Understand the importance of data quality for model training outcomes.
-  * Understand data exploration, cleaning, and normalization methods.
-  * Recognize the roles of Feature Engineering and Feature Selection.
-  * Distinguish between training, validation, and testing datasets.
-  * Understand dataset organization methods for model training.
+* **Serverless Backend Development:**
+  * Understand the operating principles and benefits of Serverless architecture.
+  * Understand how AWS Lambda interacts with Amazon S3 and Amazon DynamoDB.
+  * Understand how Amazon API Gateway and AWS Lambda can be combined to develop Backend APIs.
+  * Differentiate REST APIs and GraphQL APIs.
+  * Understand the fundamental functionality of AWS AppSync.
 
-* **Model Training and Evaluation:**
-  * Understand Machine Learning algorithm selection and model training workflows.
-  * Recognize the functionality of Training Jobs on Amazon SageMaker.
-  * Distinguish between model parameters and hyperparameters.
-  * Understand appropriate evaluation metric selection for different Machine Learning problems.
-  * Recognize Overfitting and Underfitting.
-  * Understand fundamental methods for improving model prediction performance.
+* **Application Frontend and User Authentication:**
+  * Understand the architecture and operating principles of Single Page Applications.
+  * Understand frontend and backend integration through APIs.
+  * Understand the role of Amazon Cognito in user identity management.
+  * Understand fundamental concepts of User Pools, App Clients, and user authentication.
+  * Recognize the importance of API access control.
 
-* **Machine Learning Model Deployment and Inference:**
-  * Understand model deployment workflows after training.
-  * Recognize the role of SageMaker Endpoints in providing inference capabilities.
-  * Distinguish between Real-time Inference and Batch Inference.
-  * Understand prediction validation and post-deployment model performance evaluation methods.
-  * Recognize the importance of selecting appropriate deployment resources based on workload requirements.
-
-* **Advanced AWS AI Services:**
-  * Understand Generative AI, Foundation Models, and Large Language Models.
-  * Recognize the role of Amazon Bedrock in Generative AI application development.
-  * Understand Computer Vision use cases using Amazon Rekognition.
-  * Recognize text analytics and Natural Language Processing capabilities using Amazon Comprehend.
-  * Distinguish between managed AI services and custom Machine Learning model development.
-
-* **MLOps and Responsible AI:**
-  * Understand MLOps concepts and the role of automation throughout the Machine Learning lifecycle.
-  * Understand model version management, deployment, and monitoring principles.
-  * Recognize issues related to Data Drift and Model Drift.
-  * Understand the importance of fairness, explainability, and security in AI systems.
-  * Recognize responsibilities associated with data collection, data usage, and AI model development.
-  * Relate AI/ML knowledge to practical analytics and prediction problems in Data Engineering.
+* **Serverless Application Deployment:**
+  * Understand the functionality and benefits of AWS SAM.
+  * Understand the fundamental structure of SAM Templates.
+  * Understand Serverless application definition, packaging, and deployment processes.
+  * Identify appropriate AWS services for different application components.
+  * Develop an understanding of scalable, secure, and maintainable Cloud-native application design.
 
 ### References
 
-* [First Cloud Journey - AI/ML Service on AWS](https://cloudjourney.awsfcaj.com/)
-* [Getting Started with Amazon SageMaker](https://000200.awsfcaj.com/)
+* [First Cloud Journey - Modernize the Application](https://cloudjourney.awsfcaj.com/)
+* [Application Migrate Monolith](https://000050.awsfcaj.com/)
+* [Create a Microservice](https://000052.awsfcaj.com/)
+* [Data and Workflow Restructuring](https://000053.awsfcaj.com/)
+* [Microservices Messaging and Eventing](https://000054.awsfcaj.com/)
+* [Single Page Application](https://000055.awsfcaj.com/)
+* [AWS Step Functions](https://000047.awsfcaj.com/)
+* [Lambda with S3 and DynamoDB](https://000078.awsfcaj.com/)
+* [Frontend and API Gateway](https://000079.awsfcaj.com/)
+* [AWS SAM](https://000080.awsfcaj.com/)
+* [Amazon Cognito](https://000081.awsfcaj.com/)
+* [Order Processing with SQS and SNS](https://000083.awsfcaj.com/)
+* [AWS AppSync](https://000086.awsfcaj.com/)

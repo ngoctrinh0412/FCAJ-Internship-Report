@@ -1,7 +1,7 @@
 
 ---
 title: "Week 5 Worklog"
-date: 2026-10-29
+date: 2026-10-26
 weight: 5
 chapter: false
 pre: " <b> 1.5. </b> "
@@ -9,75 +9,61 @@ pre: " <b> 1.5. </b> "
 
 ### Week 5 Objectives:
 
-* Strengthen foundational knowledge of container technologies, Docker, and application containerization.
-* Explore container deployment and orchestration services on AWS.
-* Study containerized application deployment using Amazon Lightsail Containers.
-* Explore Kubernetes architecture and application management using Amazon Elastic Kubernetes Service (Amazon EKS).
-* Study the transformation of monolithic applications into microservices using Docker and AWS Fargate.
-* Explore CI/CD pipeline development using AWS CodePipeline and GitHub integration.
-* Enhance knowledge of security, monitoring, scalability, and cost optimization for containerized systems.
+* Explore methods for automating system operations and resource management on AWS.
+* Study how AWS Lambda can automate system administration tasks.
+* Develop knowledge of monitoring, metric visualization, and application observability.
+* Explore resource organization and management using Tags and AWS Resource Groups.
+* Study server administration using AWS Systems Manager and Session Manager.
+* Understand Infrastructure as Code (IaC) and infrastructure deployment using AWS CloudFormation.
 
-### Tasks to be carried out this week:
+### Tasks to be completed this week:
 
-| Day | Task | Start Date | Expected Completion Date | Reference Material |
+| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| Thu | **Container Fundamentals and Amazon Lightsail Containers** <br> - Review Docker, Docker Images, and container fundamentals. <br> - Explore the role of container registries in storing and managing images. <br> - Study the functionality and use cases of Amazon Lightsail Containers. <br> - Explore application containerization and deployment using Amazon Lightsail. <br> - Study resource configuration and application access after deployment. | 29/10/2026 | 29/10/2026 | [Amazon Lightsail Containers](https://000046.awsfcaj.com/vi/) |
-| Fri | **Introduction to Kubernetes and Amazon EKS** <br> - Explore Kubernetes architecture and operating principles. <br> - Study Control Planes, Worker Nodes, Pods, Deployments, and Services. <br> - Understand the role of Amazon EKS in managing Kubernetes clusters on AWS. <br> - Explore networking, IAM permissions, and resource requirements before deploying an EKS cluster. | 30/10/2026 | 30/10/2026 | [Getting Started with Amazon EKS](https://000126.awsfcaj.com/vi/) |
-| Sat | **Application Deployment and Management on Amazon EKS** <br> - Explore EKS cluster and node group provisioning. <br> - Study how to interact with Kubernetes clusters using kubectl. <br> - Learn about defining Kubernetes resources using YAML files. <br> - Explore application deployment using Deployments and Services. <br> - Study Pod status inspection, application logs, and system scalability. | 31/10/2026 | 31/10/2026 | [Getting Started with Amazon EKS](https://000126.awsfcaj.com/vi/) |
-| Sun | **CI/CD Automation with AWS CodePipeline** <br> - Review Continuous Integration and Continuous Delivery concepts. <br> - Explore AWS CodePipeline architecture and pipeline stages. <br> - Study automated source retrieval, application building, testing, and deployment workflows. <br> - Explore the role of AWS CodeBuild in application build processes. <br> - Study pipeline monitoring and deployment troubleshooting methods. | 01/11/2026 | 01/11/2026 | [CI/CD with CodePipeline](https://000152.awsfcaj.com/vi/) |
-| Mon | **Monolith to Microservices with Docker and AWS Fargate** <br> - Review the differences between monolithic and microservices architectures. <br> - Explore methods for decomposing applications into independent services. <br> - Study containerization of individual microservices using Docker. <br> - Explore Amazon ECS Clusters, Task Definitions, Tasks, and Services. <br> - Study container execution using AWS Fargate without directly managing servers. <br> - Explore communication and independent scaling between microservices. | 02/11/2026 | 02/11/2026 | [Monolith to Microservices with Docker and AWS Fargate](https://000067.awsfcaj.com/vi/) |
-| Tue | **CI/CD Integration on Amazon EKS with CodePipeline and GitHub** <br> - Explore GitHub integration as a source repository for CI/CD workflows. <br> - Study Docker image building from application source code. <br> - Learn about storing container images in Amazon Elastic Container Registry (Amazon ECR). <br> - Explore automated application updates on Amazon EKS when source code changes. <br> - Study image version management, deployment status validation, and application rollback procedures. | 03/11/2026 | 03/11/2026 | [CI/CD on EKS with CodePipeline and GitHub](https://000062.awsfcaj.com/vi/) |
-| Wed | **Container System Review, Security, and Optimization** <br> - Compare Amazon Lightsail Containers, Amazon ECS, and Amazon EKS. <br> - Explore the role of AWS Fargate in simplifying container infrastructure management. <br> - Study Docker image size optimization and image version management principles. <br> - Explore container security, image vulnerability scanning, and access management concepts. <br> - Study the role of service meshes in traffic management, security, and service communication observability. <br> - Explore appropriate resource selection and unused resource cleanup to minimize unnecessary costs. <br> - Consolidate knowledge of container orchestration and CI/CD on AWS. | 04/11/2026 | 04/11/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Mon | **Operational Automation with AWS Lambda** <br> - Explore the operating principles of AWS Lambda. <br> - Study how to automate resource administration tasks without managing servers. <br> - Explore the process of automatically stopping EC2 instances and sending notifications to Slack. <br> - Understand the role of IAM Roles in granting Lambda execution permissions. | 26/10/2026 | 26/10/2026 | [AWS Lambda](https://000022.awsfcaj.com/) |
+| Tue | **System Monitoring and Observability** <br> - Explore how Amazon CloudWatch and Grafana can be combined to visualize system metrics. <br> - Study dashboard development for resource monitoring. <br> - Explore logs and performance metrics for Serverless applications. <br> - Understand the role of AWS X-Ray in request tracing and bottleneck identification. | 27/10/2026 | 27/10/2026 | [CloudWatch and Grafana](https://000029.awsfcaj.com/) <br> [CloudWatch and X-Ray](https://000085.awsfcaj.com/) |
+| Wed | **AWS Resource Organization and Management** <br> - Explore the functionality and structure of AWS Tags. <br> - Study resource classification by project, environment, and purpose. <br> - Explore AWS Resource Groups for centralized resource management. <br> - Understand the role of Tags in cost tracking and system administration. | 28/10/2026 | 28/10/2026 | [Tags and AWS Resource Groups](https://000027.awsfcaj.com/) |
+| Thu | **System Administration with AWS Systems Manager** <br> - Explore the functionality and fundamental components of AWS Systems Manager. <br> - Study methods for managing and automating server administration tasks. <br> - Explore Session Manager for connecting to and managing EC2 instances. <br> - Understand the security and access management benefits of Session Manager. | 29/10/2026 | 29/10/2026 | [AWS Systems Manager](https://000031.awsfcaj.com/) <br> [Session Manager](https://000058.awsfcaj.com/) |
+| Fri | **Infrastructure as Code with AWS CloudFormation** <br> - Explore the concept of Infrastructure as Code (IaC). <br> - Study CloudFormation Templates and Stacks. <br> - Explore resource definition, deployment, updates, and deletion using CloudFormation. <br> - Understand the benefits of IaC for infrastructure consistency and reusability. <br> - Review acquired knowledge of operational automation and AWS resource management. | 30/10/2026 | 30/10/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/) |
 
-### Week 5 Expected Achievements:
+### Expected Achievements for Week 5:
 
-* **Container Fundamentals:**
-  * Understand the operating principles of Docker and container technologies.
-  * Distinguish between Docker Images, Containers, and Container Registries.
-  * Understand application containerization, image storage, and deployment workflows.
-  * Recognize the importance of image size optimization and application version management.
+* **Operational Automation:**
+  * Understand the operating principles and use cases of AWS Lambda.
+  * Understand methods for automating AWS resource administration tasks.
+  * Understand the role of IAM Roles in granting Lambda permissions.
+  * Recognize the benefits of automation for operational efficiency and cost control.
 
-* **Application Deployment with Amazon Lightsail Containers:**
-  * Understand the functionality and use cases of Amazon Lightsail Containers.
-  * Understand containerized application deployment procedures using Amazon Lightsail.
-  * Understand resource configuration and application access after deployment.
-  * Recognize the advantages of Amazon Lightsail for small-scale applications and simplified deployment requirements.
+* **System Monitoring and Observability:**
+  * Understand how Amazon CloudWatch and Grafana can be combined to visualize system metrics.
+  * Understand fundamental principles of monitoring dashboard development.
+  * Understand the role of AWS X-Ray in request tracing.
+  * Recognize the importance of combining Metrics, Logs, and Traces for incident detection and analysis.
 
-* **Container Orchestration with Kubernetes and Amazon EKS:**
-  * Understand the overall architecture and operating principles of Kubernetes.
-  * Distinguish between Control Planes, Worker Nodes, Pods, Deployments, and Services.
-  * Recognize the role of Amazon EKS in managing Kubernetes clusters.
-  * Understand how kubectl and YAML files are used to manage Kubernetes resources.
-  * Understand container application status inspection, monitoring, and scaling methods.
+* **Resource Organization and Management:**
+  * Understand the functions of Tags and AWS Resource Groups.
+  * Understand methods for classifying and organizing AWS resources.
+  * Understand the role of Tags in resource administration and cost tracking.
 
-* **Microservices Architecture and AWS Fargate:**
-  * Understand methods for transforming monolithic applications into microservices.
-  * Understand how independent services can be containerized using Docker.
-  * Understand the fundamental architecture and container management components of Amazon ECS.
-  * Recognize the role of AWS Fargate in running containers without directly managing servers.
-  * Understand the benefits of microservices for application scalability and maintainability.
+* **Infrastructure Administration:**
+  * Understand the functionality and use cases of AWS Systems Manager.
+  * Understand methods for managing and automating server administration tasks.
+  * Understand how Session Manager enables server access without requiring inbound SSH or RDP ports for the session.
+  * Recognize the benefits of centralized management and secure system access.
 
-* **Deployment Automation with CI/CD:**
-  * Understand continuous integration and continuous delivery workflows in software development.
-  * Recognize the roles of AWS CodePipeline and AWS CodeBuild in deployment automation.
-  * Understand GitHub integration with AWS CI/CD workflows.
-  * Recognize the role of Amazon ECR in storing and managing container images.
-  * Understand automated image building and application updates on Amazon EKS.
-  * Recognize the importance of version management and application rollback when deployment failures occur.
-
-* **Container Security, Monitoring, and Optimization:**
-  * Distinguish between Amazon Lightsail Containers, Amazon ECS, and Amazon EKS.
-  * Understand container platform selection principles based on application requirements.
-  * Understand fundamental concepts of container security, image vulnerability scanning, and access management.
-  * Recognize the role of service meshes in managing communication between microservices.
-  * Recognize the importance of monitoring, appropriate resource selection, and operational cost optimization.
-  * Develop an architectural mindset focused on scalable, secure, and automated containerized systems.
+* **Infrastructure as Code:**
+  * Understand the concept and benefits of Infrastructure as Code.
+  * Understand the fundamental structure of CloudFormation Templates and Stacks.
+  * Understand resource definition, deployment, and lifecycle management using AWS CloudFormation.
+  * Develop an understanding of consistent, reusable, and automated infrastructure design.
 
 ### References
 
-* [First Cloud Journey - Container Services](https://cloudjourney.awsfcaj.com/)
-* [Getting Started with Amazon Lightsail Containers](https://000046.awsfcaj.com/vi/)
-* [Getting Started with Amazon EKS](https://000126.awsfcaj.com/vi/)
-* [CI/CD with CodePipeline](https://000152.awsfcaj.com/vi/)
-* [Monolith to Microservices with Docker and AWS Fargate](https://000067.awsfcaj.com/vi/)
-* [CI/CD on EKS with CodePipeline and GitHub](https://000062.awsfcaj.com/vi/)
+* [First Cloud Journey - Optimizing the System](https://cloudjourney.awsfcaj.com/)
+* [AWS Lambda](https://000022.awsfcaj.com/)
+* [Amazon CloudWatch and Grafana](https://000029.awsfcaj.com/)
+* [CloudWatch and X-Ray](https://000085.awsfcaj.com/)
+* [Tags and AWS Resource Groups](https://000027.awsfcaj.com/)
+* [AWS Systems Manager](https://000031.awsfcaj.com/)
+* [AWS Session Manager](https://000058.awsfcaj.com/)
+* [AWS CloudFormation](https://000037.awsfcaj.com/)
