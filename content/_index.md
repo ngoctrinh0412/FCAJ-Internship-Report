@@ -1,7 +1,7 @@
 
 ---
 title: "Internship Report"
-date: 2026-12-04
+date: 2026-10-01
 weight: 1
 chapter: false
 ---
@@ -30,9 +30,9 @@ chapter: false
 
 &emsp; **Internship Position:** Workforce Bootcamp - First Cloud AI Journey
 
-&emsp; **Internship Duration:** From 01/10/2026 to 01/01/2017
+&emsp; **Internship Duration:** From 01/10/2026 to 01/01/2027
 
-![Profile picture](images/avatar.png)
+![Avatar](images/avatar.png)
 
 ### Report Content
 

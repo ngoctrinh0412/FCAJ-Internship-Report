@@ -1,22 +1,17 @@
 ---
-title: "Các bài blogs đã đăng"
-date: 2024-01-01
+title: "Bài blog đã đăng"
+date: 2026-12-14
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}  
-⚠️ **Lưu ý:** Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng **không sao chép nguyên văn** cho bài báo cáo của bạn kể cả warning này.
-{{% /notice %}}
+Trong quá trình thực tập tại First Cloud AI Journey (FCAJ), em đã tìm hiểu các phương pháp xây dựng và tối ưu nền tảng phân tích dữ liệu trên AWS. Từ những kiến thức đã nghiên cứu, em xây dựng bài viết kỹ thuật cá nhân nhằm chia sẻ kiến thức và những bài học thu nhận được với cộng đồng AWS Study Group.
 
-Tại đây sẽ là phần liệt kê, giới thiệu các blogs mà các bạn đã đăng trên [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). Ví dụ:
+### [Blog 1 - Tối ưu hiệu năng và chi phí truy vấn Amazon Athena với Parquet, Snappy và Partitioning](3.1-blog1/)
 
-###  [Blog 1 - SESSION POLICIES TRONG AMAZON EKS POD IDENTITY](3.1-Blog1/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+Bài viết tập trung phân tích các yếu tố ảnh hưởng đến hiệu năng và chi phí truy vấn dữ liệu trên Amazon Athena. Thông qua việc so sánh định dạng CSV với Parquet kết hợp kỹ thuật nén Snappy và phân vùng dữ liệu, bài viết làm rõ lợi ích của việc tổ chức dữ liệu phù hợp đối với thời gian truy vấn, dung lượng dữ liệu quét và chi phí phân tích.
 
-###  [Blog 2 - ...](3.2-Blog2/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+Quá trình nghiên cứu và xây dựng bài viết giúp em củng cố kiến thức về Amazon S3, AWS Glue và Amazon Athena, đồng thời nâng cao khả năng phân tích số liệu, tối ưu hệ thống dữ liệu và trình bày nội dung kỹ thuật.
 
-###  [Blog 3 - ...](3.3-Blog3/)
-Blog này giới thiệu Amazon EKS Pod Identity vừa bổ sung tính năng session policies, cho phép bạn thu hẹp quyền IAM một cách linh hoạt và chính xác cho từng pod mà không cần tạo thêm nhiều IAM roles riêng biệt. Đây là bước tiến quan trọng giúp áp dụng nguyên tắc least privilege hiệu quả hơn trong môi trường Kubernetes quy mô lớn.
+**Cộng đồng chia sẻ:** [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj)

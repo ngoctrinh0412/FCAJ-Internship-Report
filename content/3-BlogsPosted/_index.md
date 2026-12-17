@@ -1,22 +1,17 @@
 ---
 title: "Blogs Posted"
-date: 2024-01-01
+date: 2026-12-14
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
+During my internship at First Cloud AI Journey (FCAJ), I explored methods for building and optimizing data analytics platforms on AWS. Based on the knowledge acquired, I developed an individual technical blog to share technical insights and lessons learned with the AWS Study Group community.
 
-This section will list and introduce the blogs you have posted to [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). For example:
+### [Blog 1 - Optimizing Amazon Athena Query Performance and Costs with Parquet, Snappy, and Partitioning](3.1-blog1/)
 
-###  [Blog 1 - SESSION POLICIES IN AMAZON EKS POD IDENTITY](3.1-Blog1/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+This article examines factors affecting query performance and data analytics costs in Amazon Athena. By comparing CSV with Parquet combined with Snappy compression and data partitioning, the article highlights the benefits of appropriate data organization in reducing query execution time, data scanned, and analytics costs.
 
-###  [Blog 2 - ...](3.2-Blog2/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+Researching and developing this article helped me strengthen my knowledge of Amazon S3, AWS Glue, and Amazon Athena while improving my data analysis, data platform optimization, and technical communication skills.
 
-###  [Blog 3 - ...](3.3-Blog3/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+**Community:** [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj)

@@ -1,4 +1,3 @@
-
 ---
 title: "Event 3"
 date: 2026-12-12

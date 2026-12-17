@@ -1,4 +1,3 @@
-
 ---
 title: "Các sự kiện đã tham gia"
 date: 2026-10-01
@@ -30,8 +29,6 @@ Trong hành trình tìm hiểu và tham gia chương trình thực tập tại F
 **Địa điểm:** Văn phòng AWS Việt Nam, Bitexco Financial Tower, số 2 Hải Triều, TP. Hồ Chí Minh.
 
 **Vai trò:** Người tham dự (Attendee).
-
----
 
 ---
 
