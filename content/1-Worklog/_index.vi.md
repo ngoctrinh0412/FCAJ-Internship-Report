@@ -22,10 +22,10 @@ pre: " <b> 1. </b> "
 
 **Tuần 8:** [Container, điều phối ứng dụng và tự động hóa CI/CD trên AWS](1.8-week8/)
 
-**Tuần 9:** [Kỹ thuật dữ liệu và phân tích dữ liệu trên AWS](1.9-week9/)
+**Tuần 9:** [Lựa chọn đề tài và thiết kế giải pháp](1.9-week9/)
 
-**Tuần 10:** [Trí tuệ nhân tạo, học máy và định hướng phát triển chuyên môn trên AWS](1.10-week10/)
+**Tuần 10:** [Nghiên cứu và thiết lập các dịch vụ AWS](1.10-week10/)
 
-**Tuần 11:** [Kết nối mạng nâng cao và tối ưu chi phí trên AWS](1.11-week11/)
+**Tuần 11:** [Đánh giá và hoàn thiện giải pháp](1.11-week11/)
 
-**Tuần 12:** [Hoàn thiện Workshop và tổng kết quá trình thực tập](1.12-week12/)
+**Tuần 12:** [Tích hợp hệ thống và xây dựng Workshop](1.12-week12/)

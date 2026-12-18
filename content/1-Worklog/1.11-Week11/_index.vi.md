@@ -7,78 +7,37 @@ chapter: false
 pre: " <b> 1.11. </b> "
 ---
 
-### Mục tiêu tuần 11:
+### Mục tiêu tuần 11
 
-* Nâng cao kiến thức về kết nối mạng và quản lý cơ sở hạ tầng trên AWS.
-* Tìm hiểu kiến trúc kết nối nhiều VPC bằng VPC Peering và AWS Transit Gateway.
-* Nghiên cứu các phương pháp quản lý ngân sách và tối ưu chi phí sử dụng dịch vụ AWS.
-* Tìm hiểu các mô hình định giá On-demand, Savings Plans và Reserved Instances.
-* Nghiên cứu phương pháp đánh giá mức độ sử dụng và tối ưu tài nguyên Amazon EC2.
-* Tìm hiểu cách phân tích và trực quan hóa chi phí vận hành hệ thống.
-* Nghiên cứu các kỹ thuật tối ưu hiệu năng và chi phí xử lý dữ liệu bằng AWS Glue và Amazon Athena.
-* Củng cố tư duy thiết kế hệ thống cân bằng giữa hiệu năng, khả năng mở rộng và chi phí.
+* Tiếp nhận đánh giá và góp ý đối với kiến trúc dự án LostLink.
+* Điều chỉnh giải pháp kỹ thuật dựa trên các yêu cầu cần hoàn thiện.
+* Chuyển đổi phương án CI/CD từ AWS CodeCommit và AWS CodeBuild sang GitHub Actions.
+* Nghiên cứu bảo mật, tối ưu chi phí và nâng cao hiệu quả triển khai hệ thống.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc cần thực hiện trong tuần
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
+| Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |
-| 2 | **Kết nối mạng nâng cao với VPC Peering và AWS Transit Gateway** <br> - Ôn tập kiến trúc Amazon VPC, Subnet và Route Table. <br> - Tìm hiểu nguyên lý hoạt động và quy trình thiết lập VPC Peering. <br> - Nghiên cứu kiến trúc kết nối tập trung bằng AWS Transit Gateway. <br> - So sánh mô hình kết nối Full Mesh và Hub-and-Spoke. <br> - Đánh giá khả năng mở rộng, độ phức tạp quản trị và chi phí của từng phương án kết nối. | 07/12/2026 | 07/12/2026 | [VPC Peering](https://000019.awsfcaj.com/) <br> [AWS Transit Gateway](https://000020.awsfcaj.com/) |
-| 3 | **Quản lý ngân sách và các mô hình định giá AWS** <br> - Tìm hiểu các yếu tố ảnh hưởng đến chi phí sử dụng dịch vụ AWS. <br> - Phân biệt On-demand, Savings Plans và Reserved Instances. <br> - Nghiên cứu các trường hợp sử dụng phù hợp với từng mô hình định giá. <br> - Ôn tập AWS Budgets và phương pháp thiết lập cảnh báo ngân sách. <br> - Tìm hiểu cách sử dụng AWS Free Tier và AWS Credits khi đủ điều kiện. | 08/12/2026 | 08/12/2026 | [Savings Plans and Reserved Instances](https://000042.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
-| 4 | **Tối ưu tài nguyên Amazon EC2 và hệ thống Container** <br> - Tìm hiểu phương pháp đánh giá mức độ sử dụng CPU, bộ nhớ và tài nguyên hệ thống. <br> - Nghiên cứu kỹ thuật Rightsizing để lựa chọn cấu hình EC2 phù hợp. <br> - Tìm hiểu vai trò của AWS Compute Optimizer trong việc đề xuất cấu hình tài nguyên. <br> - Nghiên cứu phương pháp tối ưu tài nguyên cho các ứng dụng Container. <br> - Tìm hiểu cách phát hiện và dọn dẹp tài nguyên không còn sử dụng. | 09/12/2026 | 09/12/2026 | [EC2 Resource Optimization](https://000032.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
-| 5 | **Phân tích và trực quan hóa chi phí trên AWS** <br> - Tìm hiểu chức năng của AWS Cost Explorer và các công cụ quản lý chi phí. <br> - Nghiên cứu phương pháp phân tích chi phí theo dịch vụ, tài khoản và khoảng thời gian. <br> - Tìm hiểu vai trò của Cost Allocation Tags trong việc phân loại chi phí. <br> - Nghiên cứu phương pháp xây dựng báo cáo và trực quan hóa chi phí sử dụng tài nguyên. <br> - Tìm hiểu cách nhận diện các khoản chi phí bất thường và đề xuất phương án tối ưu. | 10/12/2026 | 10/12/2026 | [AWS Cost Visualization](https://000034.awsfcaj.com/) |
-| 6 | **Tối ưu hiệu năng và chi phí phân tích dữ liệu** <br> - Ôn tập kiến trúc xử lý dữ liệu kết hợp Amazon S3, AWS Glue và Amazon Athena. <br> - Nghiên cứu sự khác biệt giữa định dạng CSV và Parquet. <br> - Tìm hiểu cơ chế nén dữ liệu bằng Snappy và kỹ thuật Partitioning. <br> - Nghiên cứu phương pháp so sánh thời gian truy vấn, dung lượng dữ liệu quét và chi phí trước và sau khi tối ưu. <br> - Tổng hợp các kỹ thuật tối ưu Data Pipeline và liên hệ với nội dung Technical Blog. <br> - Tổng hợp kiến thức về tối ưu hiệu năng, quản lý tài nguyên và kiểm soát chi phí trên AWS. | 11/12/2026 | 11/12/2026 | [Cost Optimization with AWS Glue and Amazon Athena](https://000040.awsfcaj.com/) <br> [Data Analytics Services on AWS](https://000072.awsfcaj.com/) |
+| Thứ 2 | - Tiếp nhận đánh giá và góp ý đối với đề xuất dự án LostLink.<br>- Xác định những vấn đề cần làm rõ về kiến trúc, Vector Search, trạng thái bài đăng và chức năng thông báo.<br>- Thảo luận phương án điều chỉnh giữa các thành viên. | 07/12/2026 | 07/12/2026 | [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) |
+| Thứ 3 | - Đánh giá lại phương án sử dụng AWS CodeCommit và AWS CodeBuild.<br>- Nghiên cứu GitHub Actions để thay thế quy trình CI/CD ban đầu.<br>- Tìm hiểu Workflow, Job, Step, Trigger và Runner. | 08/12/2026 | 08/12/2026 | [GitHub Actions](https://docs.github.com/en/actions) |
+| Thứ 4 | - Điều chỉnh phương án quản lý mã nguồn và tự động hóa triển khai sang GitHub Actions.<br>- Nghiên cứu cơ chế xác thực với AWS thông qua OpenID Connect (OIDC) và IAM Role.<br>- Xem xét nguyên tắc cấp quyền tối thiểu trong quy trình CI/CD. | 09/12/2026 | 09/12/2026 | [GitHub Actions OIDC with AWS](https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-amazon-web-services) |
+| Thứ 5 | - Rà soát các thành phần cơ sở hạ tầng, bảo mật và giám sát hệ thống.<br>- Phối hợp với các thành viên phụ trách API, Vector Search và Notification để thống nhất yêu cầu tích hợp.<br>- Đánh giá các vấn đề về quyền truy cập và chi phí triển khai. | 10/12/2026 | 10/12/2026 | [AWS IAM](https://docs.aws.amazon.com/iam/), [Amazon CloudWatch](https://docs.aws.amazon.com/cloudwatch/) |
+| Thứ 6 | - Rà soát phương án kiến trúc và những thay đổi sau khi tiếp nhận góp ý.<br>- Tổng hợp tài liệu kỹ thuật phục vụ quá trình tích hợp hệ thống.<br>- Nghiên cứu tối ưu chi phí truy vấn Amazon Athena với Parquet và Partitioning để chuẩn bị bài blog kỹ thuật cá nhân. | 11/12/2026 | 11/12/2026 | [Amazon Athena Data Optimization](https://docs.aws.amazon.com/athena/latest/ug/performance-tuning-data-optimization-techniques.html) |
 
-### Kết quả dự kiến đạt được tuần 11:
+### Phối hợp thực hiện dự án nhóm
 
-* **Kết nối mạng nâng cao:**
-  * Hiểu nguyên lý hoạt động của VPC Peering và AWS Transit Gateway.
-  * Phân biệt được mô hình kết nối Full Mesh và Hub-and-Spoke.
-  * Nắm được các nguyên tắc định tuyến và kết nối giữa nhiều VPC.
-  * Hiểu các yếu tố cần xem xét khi lựa chọn giải pháp kết nối mạng.
-  * Nhận thức được tầm quan trọng của khả năng mở rộng và quản lý chi phí mạng.
+Sau khi tiếp nhận góp ý, nhóm tiến hành điều chỉnh các thành phần của hệ thống theo nhiệm vụ của từng thành viên:
 
-* **Quản lý ngân sách và mô hình định giá:**
-  * Hiểu các yếu tố ảnh hưởng đến chi phí sử dụng dịch vụ AWS.
-  * Phân biệt được On-demand, Savings Plans và Reserved Instances.
-  * Nắm được các trường hợp sử dụng phù hợp với từng mô hình định giá.
-  * Củng cố kiến thức về AWS Budgets và cảnh báo ngân sách.
-  * Hiểu các nguyên tắc sử dụng AWS Free Tier và AWS Credits khi đủ điều kiện.
+* **Trinh:** Chuyển đổi phương án CI/CD từ AWS CodeCommit và AWS CodeBuild sang GitHub Actions; rà soát cơ sở hạ tầng và các yêu cầu bảo mật.
+* **Mẫn:** Bổ sung các trạng thái của bài đăng vào API.
+* **HGiang:** Nghiên cứu và làm rõ bài toán Vector Search.
+* **QDat:** Bổ sung chức năng thông báo (Notification) cho hệ thống.
 
-* **Tối ưu tài nguyên điện toán và Container:**
-  * Hiểu phương pháp đánh giá mức độ sử dụng tài nguyên hệ thống.
-  * Nắm được các nguyên tắc Rightsizing đối với Amazon EC2.
-  * Hiểu vai trò của AWS Compute Optimizer trong việc đề xuất cấu hình tài nguyên.
-  * Nắm được các nguyên tắc lựa chọn tài nguyên phù hợp với ứng dụng Container.
-  * Nhận thức được tầm quan trọng của việc kiểm tra và dọn dẹp tài nguyên không sử dụng.
+### Kết quả đạt được
 
-* **Phân tích và trực quan hóa chi phí:**
-  * Hiểu chức năng của AWS Cost Explorer và các công cụ quản lý chi phí.
-  * Nắm được phương pháp phân tích chi phí theo dịch vụ, tài khoản và thời gian.
-  * Hiểu vai trò của Cost Allocation Tags trong quản lý chi phí.
-  * Nắm được phương pháp xây dựng báo cáo và trực quan hóa chi phí.
-  * Có khả năng nhận diện các yếu tố gây phát sinh chi phí không cần thiết.
-
-* **Tối ưu nền tảng dữ liệu trên AWS:**
-  * Hiểu các yếu tố ảnh hưởng đến hiệu năng và chi phí truy vấn Amazon Athena.
-  * Phân biệt được đặc điểm của định dạng CSV và Parquet.
-  * Hiểu lợi ích của kỹ thuật nén Snappy và phân vùng dữ liệu.
-  * Nắm được phương pháp đánh giá hiệu quả tối ưu dựa trên thời gian truy vấn, dung lượng dữ liệu quét và chi phí.
-  * Hiểu cách kết hợp Amazon S3, AWS Glue và Amazon Athena để xây dựng nền tảng phân tích dữ liệu hiệu quả.
-  * Có khả năng liên hệ kiến thức tối ưu dữ liệu với các bài toán Kỹ thuật dữ liệu trong thực tế.
-
-* **Tư duy tối ưu hệ thống:**
-  * Hiểu mối liên hệ giữa hiệu năng, khả năng mở rộng và chi phí vận hành.
-  * Nắm được các nguyên tắc lựa chọn dịch vụ và cấu hình tài nguyên phù hợp với yêu cầu hệ thống.
-  * Hình thành tư duy thiết kế hệ thống AWS hiệu quả, dễ quản lý và có khả năng kiểm soát chi phí.
-
-### Tài liệu tham khảo
-
-* [First Cloud Journey - Optimizing the System](https://cloudjourney.awsfcaj.com/)
-* [VPC Peering](https://000019.awsfcaj.com/)
-* [AWS Transit Gateway](https://000020.awsfcaj.com/)
-* [Savings Plans and Reserved Instances](https://000042.awsfcaj.com/)
-* [Manage Usage Costs on AWS with AWS Budgets](https://000007.awsfcaj.com/)
-* [EC2 Resource Optimization](https://000032.awsfcaj.com/)
-* [AWS Cost Visualization](https://000034.awsfcaj.com/)
-* [Cost Optimization with AWS Glue and Amazon Athena](https://000040.awsfcaj.com/)
-* [Data Analytics Services on AWS](https://000072.awsfcaj.com/)
+* Xác định được những vấn đề cần hoàn thiện trong kiến trúc và chức năng của LostLink.
+* Điều chỉnh phương án CI/CD sang sử dụng GitHub Actions.
+* Hiểu rõ hơn cơ chế xác thực giữa GitHub Actions và AWS thông qua OIDC.
+* Thống nhất các yêu cầu phối hợp giữa cơ sở hạ tầng, Backend, AI và Frontend.
+* Củng cố kiến thức về bảo mật, tối ưu chi phí và tự động hóa triển khai.
+* Chuẩn bị nội dung nghiên cứu cho bài blog kỹ thuật cá nhân về Amazon Athena.

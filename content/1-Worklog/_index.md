@@ -22,10 +22,11 @@ pre: " <b> 1. </b> "
 
 **Week 8:** [Container Orchestration and CI/CD Automation on AWS](1.8-week8/)
 
-**Week 9:** [Data Engineering and Analytics on AWS](1.9-week9/)
 
-**Week 10:** [Artificial Intelligence, Machine Learning, and Professional Development on AWS](1.10-week10/)
+**Week 9:** [Project Topic Selection and Solution Design](1.9-week9/)
 
-**Week 11:** [Advanced Networking and Cost Optimization on AWS](1.11-week11/)
+**Week 10:** [AWS Services Research and Configuration](1.10-week10/)
 
-**Week 12:** [Workshop Finalization and Internship Review](1.12-week12/)
+**Week 11:** [Solution Evaluation and Refinement](1.11-week11/)
+
+**Week 12:** [System Integration and Workshop Development](1.12-week12/)
