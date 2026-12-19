@@ -1,31 +1,26 @@
 ---
 title: "Workshop"
-date: 2024-01-01
 weight: 5
 chapter: false
-pre: " <b> 5. </b> "
+pre: "<b>5. </b>"
 ---
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your report, including this warning.
-{{% /notice %}}
 
-# Secure Hybrid Access to S3 using VPC Endpoints
+## LostLink – Intelligent Lost & Found Network using Multimodal AI on AWS
 
-#### Overview
+The workshop follows AWS service dependencies: environment, storage, permissions, identity, Lambda, AI, API Gateway, WebSocket, frontend, testing and cleanup.
 
-**AWS PrivateLink** provides private connectivity to AWS services from VPCs and your on-premises networks, without exposing your traffic to the Public Internet.
+Historical values were recorded in prior implementation discussions. Unverified sections describe lab procedures that must be checked against actual deployed resources/source, not claims of completion. Use your own generated IDs and avoid exposing sensitive information.
 
-In this lab, you will learn how to create, configure, and test VPC endpoints that enable your workloads to reach AWS services without traversing the Public Internet.
+### Contents
 
-You will create two types of endpoints to access Amazon S3: a Gateway VPC endpoint, and an Interface VPC endpoint. These two types of VPC endpoints offer different benefits depending on if you are accessing Amazon S3 from the cloud or your on-premises location
-+ **Gateway** - Create a gateway endpoint to send traffic to Amazon S3 or DynamoDB using private IP addresses.You route traffic from your VPC to the gateway endpoint using route tables.
-+ **Interface** - Create an interface endpoint to send traffic to endpoint services that use a Network Load Balancer to distribute traffic. Traffic destined for the endpoint service is resolved using DNS.
-
-#### Content
-
-1. [Workshop overview](5.1-Workshop-overview)
-2. [Prerequiste](5.2-Prerequiste/)
-3. [Access S3 from VPC](5.3-S3-vpc/)
-4. [Access S3 from On-premises](5.4-S3-onprem/)
-5. [VPC Endpoint Policies (Bonus)](5.5-Policy/)
-6. [Clean up](5.6-Cleanup/)
+1. [System overview](5.1-workshop-overview/)
+2. [Prerequisites](5.2-prerequisites/)
+3. [Set up storage and database](5.3-storage-and-database/)
+4. [Configure IAM roles and policies](5.4-iam/)
+5. [Configure user authentication with Amazon Cognito](5.5-cognito/)
+6. [Build AWS Lambda functions](5.6-lambda/)
+7. [Build the multimodal AI system](5.7-multimodal-ai/)
+8. [Configure Amazon API Gateway](5.8-api-gateway/)
+9. [Build and deploy the frontend](5.9-frontend/)
+10. [Monitor and test the system](5.10-monitoring-and-testing/)
+11. [Resource cleanup](5.11-cleanup/)
