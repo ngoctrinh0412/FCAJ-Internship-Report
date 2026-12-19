@@ -262,3 +262,4 @@ The event broadened my perspective from building cloud systems to ensuring their
 
 ![Event 3](../../images/4-EventParticipated/Event3/07.jpg)
 *Figure 5. Group photo at the event.*
+![Event 3](../../images/4-EventParticipated/Event3/05.png)

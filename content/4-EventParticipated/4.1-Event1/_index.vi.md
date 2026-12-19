@@ -100,3 +100,4 @@ Sự kiện giúp em có thêm động lực tiếp tục nghiên cứu AWS, ph�
 
 ![Event 1](../../../images/4-EventParticipated/Event1/05.jpg)
 *Hình 1. Hình ảnh lưu niệm tại sự kiện.*
+![Event 1](../../images/4-EventParticipated/Event1/02.png)

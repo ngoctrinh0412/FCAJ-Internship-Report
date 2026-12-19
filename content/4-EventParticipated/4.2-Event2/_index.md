@@ -175,3 +175,4 @@ The event provided additional motivation to explore Cloud Data Engineering, deve
 
 ![Event 2](../../images/4-EventParticipated/Event2/05.jpg)
 *Figure 3. Memorable moments at the event.*
+![Event 2](../../images/4-EventParticipated/Event2/01.png)

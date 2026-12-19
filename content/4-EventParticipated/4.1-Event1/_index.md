@@ -100,3 +100,4 @@ The event motivated me to continue exploring AWS, strengthen my Data Engineering
 
 ![Event 1](../../images/4-EventParticipated/Event1/05.jpg)
 *Figure 1. Memorable moments at the event.*
+![Event 1](../../images/4-EventParticipated/Event1/02.png)

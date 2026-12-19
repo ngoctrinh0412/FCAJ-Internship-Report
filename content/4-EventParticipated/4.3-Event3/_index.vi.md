@@ -261,3 +261,4 @@ Sự kiện giúp em mở rộng góc nhìn từ việc xây dựng hệ thống
 
 ![Event 3](../../../images/4-EventParticipated/Event3/07.jpg)
 *Hình 5. Hình ảnh tập thể tại sự kiện.*
+![Event 3](../../images/4-EventParticipated/Event3/05.png)
