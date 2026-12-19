@@ -1,124 +1,115 @@
+
 ---
 title: "Blog 1"
-date: 2026-12-17
+date: 2026-12-14
 weight: 1
 chapter: false
 pre: " <b> 3.1. </b> "
 ---
 
-# SAME SQL QUERY, DIFFERENT ATHENA COSTS? OPTIMIZING DATA LAKES WITH PARQUET AND PARTITIONING
-
 ### Article Information
 
 - **Author:** Nguyen Thi Ngoc Trinh
 - **Topic:** Data Engineering & Cost Optimization
-- **Publication Date:** [Actual publication date]
+- **Publication Date:** December 14, 2026
 - **Platform:** AWS Study Group
 - **Original Article:** [View Facebook Post](https://www.facebook.com/share/p/154hCsocF3L/)
 
-## Introduction
+---
 
-Amazon Athena enables users to query data directly from Amazon S3 using SQL without managing servers. However, an important aspect of its per-query pricing model is that costs are determined by the amount of data scanned.
+# SAME SQL QUERY, WHY ARE ATHENA QUERY COSTS DIFFERENT? OPTIMIZING DATA LAKES WITH PARQUET AND PARTITIONING
 
-This means that even when using the same dataset and analytical requirements, the way data is organized on Amazon S3 can create significant differences in query performance and costs.
+Amazon Athena allows users to query data directly on Amazon S3 using SQL without managing servers. However, one notable difference is that under the per-query pricing model, Athena charges based on the amount of data scanned.
 
-![AWS Data Processing and Analytics Architecture](../../images/3-BlogsPosted/Blog1/architecture.jpg)
+This means that even with the same dataset and analytical requirements, the way data is organized on S3 can create significant differences in performance and cost.
 
-*Figure 1. Illustrative data processing and analytics architecture using Amazon S3, AWS Glue, and Amazon Athena.*
+**1. Why Is Parquet More Suitable Than CSV for Data Analytics?**
 
-## 1. Why Is Parquet More Suitable Than CSV for Data Analytics?
+CSV stores data in rows (Row-based Storage), while Apache Parquet organizes data into columns (Columnar Storage).
 
-CSV stores data in a row-based format, while Apache Parquet organizes data using columnar storage.
+Suppose a transaction table contains 20 columns, but a query only needs transaction dates and revenue. With CSV, Athena still has to read data containing the remaining columns. In contrast, Parquet allows only the required columns to be read.
 
-Consider a transaction table containing 20 columns, where a query only requires transaction dates and revenue. With CSV, Athena still needs to read data containing the remaining columns. In contrast, Parquet allows Athena to read only the required columns.
+Furthermore, values within the same column often share similar characteristics, allowing Parquet to compress data more efficiently and reduce the storage space required on S3.
 
-Furthermore, values within the same column often share similar characteristics, enabling more efficient compression and reducing storage requirements on Amazon S3.
+**2. Partitioning – No Need to Scan the Entire Dataset**
 
-## 2. Partitioning – Avoiding Unnecessary Data Scans
-
-In addition to storage formats, the way data is partitioned on Amazon S3 directly affects query performance.
+In addition to storage formats, the way data is partitioned on S3 directly affects query performance.
 
 For example, transaction data can be organized by year and month:
 
-- `transactions/year=2026/month=01/`
-- `transactions/year=2026/month=02/`
-- `transactions/year=2026/month=03/`
+- transactions/year=2026/month=01/
+- transactions/year=2026/month=02/
+- transactions/year=2026/month=03/
 
-When a query contains the condition `WHERE year = '2026' AND month = '03'`, Athena can skip irrelevant partitions.
+When a query contains the condition WHERE year = '2026' AND month = '03', Athena can skip irrelevant partitions.
 
-This mechanism is known as **Partition Pruning**. It reduces the amount of data that must be read rather than scanning the entire dataset before filtering the results.
+This mechanism is called **Partition Pruning**, which reduces the amount of data that needs to be read from the beginning instead of scanning the entire dataset before filtering the results.
 
-## 3. Performance Comparison Based on AWS Experimental Results
+**3. Performance Comparison Based on AWS Experiments (SEE IMAGE)**
 
-In its Amazon Athena ETL documentation, AWS published a comparison between an original CSV dataset and data converted to Parquet, compressed using Snappy, and partitioned by year.
+In the Amazon Athena ETL documentation, AWS published a comparison between the original CSV data and data converted to Parquet, compressed using Snappy, and partitioned by year.
 
-For a query analyzing weather data from 2018, the following results were reported:
+For a query analyzing weather data from 2018, the following results were recorded:
 
-| Metric | Original CSV | Parquet + Snappy + Partitioning |
-| --- | --- | --- |
-| Query execution time | 18.65 seconds | 1.92 seconds |
-| Data scanned | 11.35 GB | 68 MB |
+🔹 **Original CSV:**
 
-The query execution time decreased by approximately 90%, while the amount of data scanned decreased by approximately 99.4%.
+- Query execution time: 18.65 seconds.
+- Data scanned: 11.35 GB.
 
-The analytical requirements remained unchanged. The improvement resulted from optimizing the storage format, compression, and data organization.
+🔹 **Parquet Combined with Partitioning:**
 
-**Benchmark Source:** [AWS – Use CTAS and INSERT INTO for ETL and data analysis](https://docs.aws.amazon.com/athena/latest/ug/ctas-insert-into-etl.html).
+- Query execution time: 1.92 seconds.
+- Data scanned: 68 MB.
 
-## 4. How Much Can Improved Performance Reduce Costs?
+As a result, execution time decreased by nearly 90%, while the amount of data scanned decreased by approximately 99.4%.
 
-Assuming a reference price of USD 5 per TB of data scanned, the estimated cost of executing the query 1,000 times is:
+The notable point is that the analytical requirements remained unchanged. The improvement came from optimizing data formats, compression, and organization.
 
-| Data Format | Estimated Cost |
-| --- | --- |
-| CSV | USD 56.75 |
-| Parquet with Partitioning | USD 0.34 |
-| Cost difference | USD 56.41 |
+![AWS Data Processing and Analytics Architecture](../../images/3-BlogsPosted/Blog1/architecture.jpg)
 
-This represents approximately 99.4% in query cost savings under this scenario.
+**4. How Much Can Improved Performance Reduce Costs?**
 
-For dashboards and reports that are refreshed frequently, optimizing data at the storage layer can provide significant long-term benefits.
+Assuming a reference price of USD 5 per TB of data scanned, the estimated costs for executing the above query 1,000 times are:
 
-These figures are estimates based on the amount of data scanned and the reference pricing rate. They exclude ETL, storage, and other related service costs.
+- CSV: approximately USD 56.75.
+- Parquet combined with Partitioning: approximately USD 0.34.
 
-## 5. Important Considerations When Optimizing Data Lakes
+The difference is approximately USD 56.41, equivalent to a 99.4% reduction in query costs in this scenario.
 
-Converting all data to Parquet and creating numerous partitions does not necessarily guarantee better performance.
+For dashboard or reporting systems that are updated frequently, optimizing data at the storage layer can provide significant long-term benefits.
 
-- **Over-partitioning:** Excessively granular partitions can increase metadata processing overhead.
-- **Small Files Problem:** A large number of small files increases the number of Amazon S3 read operations.
-- **Partition Key:** Partition keys should be selected based on frequently used query filters.
-- **Conversion Costs:** ETL, storage, and related service costs should also be considered.
+**5. Important Considerations When Optimizing Data Lakes**
 
-## 6. Personal Learning Experience and Lessons Learned
+Converting all data to Parquet and creating a large number of partitions does not necessarily guarantee better performance.
 
-While studying Amazon Athena and Data Lake architectures on AWS, I realized that the efficiency of an analytics system depends not only on SQL query optimization but also significantly on how data is stored and organized.
+- **Over-partitioning:** Excessively granular partitioning can increase metadata processing costs.
+- **Small Files Problem:** Too many small files increase the number of read operations on S3.
+- **Partition Key:** Partition keys should be selected based on frequently used query filtering conditions.
+- **Conversion Costs:** ETL, storage, and other related service costs should also be considered.
 
-Analyzing experimental results published by AWS helped me better understand the relationships between data formats, data scanned, query execution time, and operational costs.
+Based on the experimental results above, Data Lake optimization is not only about writing efficient SQL queries but also begins with how data is stored and organized.
 
-From a Data Engineering perspective, this is an important lesson when designing data pipelines. Instead of focusing solely on data collection and processing, engineers should also consider appropriate storage formats, partitioning strategies, and user query requirements.
+In AWS data analytics architectures, combining Amazon S3, Apache Parquet, Compression, and Partitioning is an approach worth considering to balance performance and operational costs.
 
-Through this article, I also gained a better understanding of the importance of balancing performance, cost, and scalability when building data platforms on AWS.
+**REFERENCES**
 
-## 7. Conclusion
+- AWS – Use CTAS and INSERT INTO for ETL and data analysis:  
+  https://docs.aws.amazon.com/athena/latest/ug/ctas-insert-into-etl.html
+- AWS – Top 10 Performance Tuning Tips for Amazon Athena:  
+  https://aws.amazon.com/blogs/big-data/top-10-performance-tuning-tips-for-amazon-athena/
+- AWS – Optimize data:  
+  https://docs.aws.amazon.com/athena/latest/ug/performance-tuning-data-optimization-techniques.html
+- Amazon Athena Pricing:  
+  https://aws.amazon.com/athena/pricing/
 
-Data Lake optimization is not limited to writing efficient SQL queries. It also begins with how data is stored and organized.
+**#AWS #AmazonAthena #AmazonS3 #ApacheParquet #Partitioning #DataLake #DataEngineering #CostOptimization #AWSStudyGroup #FCAJ #FirstCloudAIJourney**
 
-In AWS data analytics architectures, combining Amazon S3, Apache Parquet, compression, and partitioning is a valuable approach to balancing performance and operational costs.
+---
 
-## 8. References
-
-- [AWS – Use CTAS and INSERT INTO for ETL and data analysis](https://docs.aws.amazon.com/athena/latest/ug/ctas-insert-into-etl.html)
-- [AWS – Top 10 Performance Tuning Tips for Amazon Athena](https://aws.amazon.com/blogs/big-data/top-10-performance-tuning-tips-for-amazon-athena/)
-- [AWS – Optimize data](https://docs.aws.amazon.com/athena/latest/ug/performance-tuning-data-optimization-techniques.html)
-- [Amazon Athena Pricing](https://aws.amazon.com/athena/pricing/)
-
-## 9. Publication Evidence
-
-The article is shared with the AWS Study Group community.
+### Publication Evidence
 
 ![AWS Study Group Facebook Post](../../images/3-BlogsPosted/Blog1/facebook-post.png)
 
-*Figure 2. Individual technical blog published in the AWS Study Group community.*
+*Individual technical article shared with the AWS Study Group community.*
 
 **Original Article:** [View Facebook Post](https://www.facebook.com/share/p/154hCsocF3L/)

@@ -1,4 +1,3 @@
-
 ---
 title: "Week 8 Worklog"
 date: 2026-11-16
@@ -27,7 +26,7 @@ pre: " <b> 1.8. </b> "
 | Thu | **Application Release Automation with CI/CD** <br> - Explore Continuous Integration, Continuous Delivery, and Continuous Deployment concepts. <br> - Study AWS CodePipeline architecture and pipeline stages. <br> - Understand the role of AWS CodeBuild in application building and testing. <br> - Study automated release processes for traditional and Serverless applications. <br> - Explore pipeline monitoring and deployment troubleshooting methods. | 19/11/2026 | 19/11/2026 | [AWS CodePipeline](https://000017.awsfcaj.com/) <br> [Automating Application Deployment](https://000023.awsfcaj.com/) <br> [Auto-release Apps](https://000051.awsfcaj.com/) <br> [CI/CD with CodePipeline](https://000152.awsfcaj.com/vi/) <br> [Serverless CI/CD](https://000084.awsfcaj.com/) |
 | Fri | **CI/CD Integration on Amazon EKS and Knowledge Review** <br> - Explore GitHub integration as a source repository for CI/CD pipelines. <br> - Study Docker Image building and Image storage using Amazon ECR. <br> - Explore automated application updates on Amazon EKS when source code changes. <br> - Study version management, Image vulnerability scanning, and application rollback principles. <br> - Explore Service Mesh concepts for managing communication between services. <br> - Compare Lightsail Containers, ECS, and EKS, and study resource cleanup procedures to minimize unnecessary costs. | 20/11/2026 | 20/11/2026 | [CI/CD on EKS with CodePipeline and GitHub](https://000062.awsfcaj.com/vi/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
-### Expected Achievements for Week 8:
+### Achievements for Week 8:
 
 * **Container Fundamentals:**
   * Understand the operating principles of Docker and container technology.

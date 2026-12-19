@@ -1,4 +1,3 @@
-
 ---
 title: "Week 3 Worklog"
 date: 2026-10-12
@@ -26,7 +25,7 @@ pre: " <b> 1.3. </b> "
 | Thu | **Database Migration with AWS DMS** <br> - Explore Replication Instances, Source Endpoints, and Target Endpoints. <br> - Study Database Migration Task configuration. <br> - Differentiate Full Load and Change Data Capture (CDC). <br> - Explore migration progress monitoring and post-migration data validation. | 15/10/2026 | 15/10/2026 | [AWS DMS and SCT](https://000043.awsfcaj.com/) |
 | Fri | **Advanced Storage Solutions on AWS** <br> - Explore hybrid storage solutions using File Gateway. <br> - Study Amazon FSx for Windows File Server and its use cases. <br> - Compare object storage and file storage models. <br> - Review storage, database, and data migration knowledge. <br> - Explore resource cleanup procedures to minimize unnecessary costs. | 16/10/2026 | 16/10/2026 | [File Storage Gateway](https://000024.awsfcaj.com/) <br> [Amazon FSx](https://000025.awsfcaj.com/) |
 
-### Expected Achievements for Week 3:
+### Achievements for Week 3:
 
 * **Data Storage with Amazon S3:**
   * Understand object storage principles and data organization through Buckets and Objects.

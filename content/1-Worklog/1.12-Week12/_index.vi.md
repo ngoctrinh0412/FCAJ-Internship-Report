@@ -1,4 +1,3 @@
-
 ---
 title: "Worklog Tuần 12"
 date: 2026-12-14

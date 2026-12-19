@@ -1,4 +1,3 @@
-
 ---
 title: "Báo cáo thực tập"
 date: 2026-10-01
@@ -18,13 +17,13 @@ chapter: false
 
 &emsp; **Email:** 23133079@student.hcmute.edu.vn
 
-&emsp; **Trường:** Đại học Sư phạm Kỹ thuật TP. Hồ Chí Minh
+&emsp; **Trường:** Đại học Công nghệ Kỹ thuật TP. Hồ Chí Minh
 
 &emsp; **Khoa:** Công nghệ thông tin
 
 &emsp; **Chuyên ngành:** Kỹ thuật dữ liệu
 
-&emsp; **Lớp:** 23133C
+&emsp; **Lớp:** AWS102026
 
 &emsp; **Công ty thực tập:** Công ty TNHH Amazon Web Services Việt Nam
 

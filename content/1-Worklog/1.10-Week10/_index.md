@@ -1,4 +1,3 @@
-
 ---
 title: "Week 10 Worklog"
 date: 2026-11-30

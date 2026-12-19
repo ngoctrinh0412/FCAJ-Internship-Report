@@ -1,4 +1,3 @@
-
 ---
 title: "Worklog Tuần 7"
 date: 2026-11-09
@@ -27,7 +26,7 @@ pre: " <b> 1.7. </b> "
 | 5 | **Xây dựng giao diện và xác thực người dùng** <br> - Tìm hiểu kiến trúc Single Page Application (SPA). <br> - Nghiên cứu phương pháp kết nối Frontend với Backend thông qua API Gateway. <br> - Tìm hiểu Amazon Cognito, User Pool và App Client. <br> - Nghiên cứu cơ chế đăng ký, đăng nhập và xác thực người dùng. <br> - Tìm hiểu cách tích hợp xác thực và kiểm soát quyền truy cập API. | 12/11/2026 | 12/11/2026 | [Single Page Application](https://000055.awsfcaj.com/) <br> [Frontend and API Gateway](https://000079.awsfcaj.com/) <br> [Amazon Cognito](https://000081.awsfcaj.com/) |
 | 6 | **Triển khai và tổng hợp kiến trúc ứng dụng Serverless** <br> - Tìm hiểu AWS Serverless Application Model (SAM). <br> - Nghiên cứu cấu trúc SAM Template và phương pháp khai báo tài nguyên. <br> - Tìm hiểu quy trình đóng gói, triển khai và cập nhật ứng dụng Serverless. <br> - Tổng hợp mối liên hệ giữa Lambda, API Gateway, Cognito, S3 và DynamoDB. <br> - Nghiên cứu các nguyên tắc lựa chọn kiến trúc phù hợp và dọn dẹp tài nguyên không sử dụng. | 13/11/2026 | 13/11/2026 | [AWS SAM](https://000080.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
-### Kết quả dự kiến đạt được tuần 7:
+### Kết quả đạt được tuần 7:
 
 * **Hiện đại hóa ứng dụng và kiến trúc Microservices:**
   * Phân biệt được kiến trúc Monolithic và Microservices.

@@ -1,4 +1,3 @@
-
 ---
 title: "Week 7 Worklog"
 date: 2026-11-09
@@ -27,7 +26,7 @@ pre: " <b> 1.7. </b> "
 | Thu | **Frontend Development and User Authentication** <br> - Explore Single Page Application (SPA) architecture. <br> - Study frontend and backend integration through API Gateway. <br> - Explore Amazon Cognito, User Pools, and App Clients. <br> - Study user registration, sign-in, and authentication mechanisms. <br> - Explore authentication integration and API access control. | 12/11/2026 | 12/11/2026 | [Single Page Application](https://000055.awsfcaj.com/) <br> [Frontend and API Gateway](https://000079.awsfcaj.com/) <br> [Amazon Cognito](https://000081.awsfcaj.com/) |
 | Fri | **Serverless Application Deployment and Architecture Review** <br> - Explore AWS Serverless Application Model (SAM). <br> - Study SAM Template structures and resource definition methods. <br> - Explore Serverless application packaging, deployment, and updates. <br> - Review the relationships between Lambda, API Gateway, Cognito, S3, and DynamoDB. <br> - Study architecture selection principles and resource cleanup procedures. | 13/11/2026 | 13/11/2026 | [AWS SAM](https://000080.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
-### Expected Achievements for Week 7:
+### Achievements for Week 7:
 
 * **Application Modernization and Microservices Architecture:**
   * Differentiate Monolithic and Microservices architectures.

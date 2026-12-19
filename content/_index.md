@@ -1,4 +1,3 @@
-
 ---
 title: "Internship Report"
 date: 2026-10-01
@@ -24,7 +23,7 @@ chapter: false
 
 &emsp; **Major:** Data Engineering
 
-&emsp; **Class:** 23133C
+&emsp; **Class:** AWS102026
 
 &emsp; **Internship Company:** Amazon Web Services Viet Nam Company Limited
 

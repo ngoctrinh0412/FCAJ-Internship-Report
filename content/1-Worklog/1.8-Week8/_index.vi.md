@@ -1,4 +1,3 @@
-
 ---
 title: "Worklog Tuần 8"
 date: 2026-11-16
@@ -27,7 +26,7 @@ pre: " <b> 1.8. </b> "
 | 5 | **Tự động hóa quy trình phát hành ứng dụng với CI/CD** <br> - Tìm hiểu các khái niệm Continuous Integration, Continuous Delivery và Continuous Deployment. <br> - Nghiên cứu kiến trúc và các giai đoạn của AWS CodePipeline. <br> - Tìm hiểu vai trò của AWS CodeBuild trong quá trình xây dựng và kiểm thử ứng dụng. <br> - Nghiên cứu phương pháp tự động hóa quá trình phát hành ứng dụng truyền thống và ứng dụng Serverless. <br> - Tìm hiểu cách theo dõi trạng thái Pipeline và xử lý lỗi triển khai. | 19/11/2026 | 19/11/2026 | [AWS CodePipeline](https://000017.awsfcaj.com/) <br> [Automating Application Deployment](https://000023.awsfcaj.com/) <br> [Auto-release Apps](https://000051.awsfcaj.com/) <br> [CI/CD with CodePipeline](https://000152.awsfcaj.com/vi/) <br> [Serverless CI/CD](https://000084.awsfcaj.com/) |
 | 6 | **Tích hợp CI/CD trên Amazon EKS và tổng hợp kiến thức** <br> - Tìm hiểu cách tích hợp GitHub làm nguồn mã nguồn cho quy trình CI/CD. <br> - Nghiên cứu cách xây dựng Docker Image và lưu trữ Image trên Amazon ECR. <br> - Tìm hiểu phương pháp tự động cập nhật ứng dụng trên Amazon EKS khi mã nguồn thay đổi. <br> - Nghiên cứu các nguyên tắc quản lý phiên bản, quét lỗ hổng Image và khôi phục ứng dụng. <br> - Tìm hiểu khái niệm Service Mesh trong quản lý giao tiếp giữa các dịch vụ. <br> - So sánh Lightsail Containers, ECS và EKS, đồng thời tìm hiểu cách dọn dẹp tài nguyên nhằm hạn chế chi phí. | 20/11/2026 | 20/11/2026 | [CI/CD on EKS with CodePipeline and GitHub](https://000062.awsfcaj.com/vi/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
-### Kết quả dự kiến đạt được tuần 8:
+### Kết quả đạt được tuần 8:
 
 * **Kiến thức nền tảng về Container:**
   * Hiểu nguyên lý hoạt động của Docker và công nghệ Container.

@@ -1,4 +1,3 @@
-
 ---
 title: "Week 6 Worklog"
 date: 2026-11-02
@@ -26,7 +25,7 @@ pre: " <b> 1.6. </b> "
 | Thu | **Web Application and API Protection with AWS WAF** <br> - Explore Web Application Firewall operating principles. <br> - Study Web ACLs, Rules, and Managed Rule Groups. <br> - Explore methods for controlling and filtering HTTP/HTTPS requests. <br> - Study application protection against common threats such as SQL Injection and Cross-Site Scripting (XSS). | 05/11/2026 | 05/11/2026 | [AWS WAF](https://000026.awsfcaj.com/) |
 | Fri | **Data Encryption and Secure Connections** <br> - Explore encryption key management using AWS KMS. <br> - Differentiate encryption at rest and encryption in transit. <br> - Study encryption key access management. <br> - Understand the roles of SSL/TLS certificates and HTTPS in application security. <br> - Review acquired knowledge of identity management, access control, and AWS system security. | 06/11/2026 | 06/11/2026 | [AWS KMS](https://000033.awsfcaj.com/) <br> [SSL for Serverless Application](https://000082.awsfcaj.com/) |
 
-### Expected Achievements for Week 6:
+### Achievements for Week 6:
 
 * **Centralized Identity and Access Management:**
   * Understand the operating principles of Single Sign-On.

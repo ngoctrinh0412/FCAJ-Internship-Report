@@ -1,4 +1,3 @@
-
 ---
 title: "Week 5 Worklog"
 date: 2026-10-26
@@ -26,7 +25,7 @@ pre: " <b> 1.5. </b> "
 | Thu | **System Administration with AWS Systems Manager** <br> - Explore the functionality and fundamental components of AWS Systems Manager. <br> - Study methods for managing and automating server administration tasks. <br> - Explore Session Manager for connecting to and managing EC2 instances. <br> - Understand the security and access management benefits of Session Manager. | 29/10/2026 | 29/10/2026 | [AWS Systems Manager](https://000031.awsfcaj.com/) <br> [Session Manager](https://000058.awsfcaj.com/) |
 | Fri | **Infrastructure as Code with AWS CloudFormation** <br> - Explore the concept of Infrastructure as Code (IaC). <br> - Study CloudFormation Templates and Stacks. <br> - Explore resource definition, deployment, updates, and deletion using CloudFormation. <br> - Understand the benefits of IaC for infrastructure consistency and reusability. <br> - Review acquired knowledge of operational automation and AWS resource management. | 30/10/2026 | 30/10/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/) |
 
-### Expected Achievements for Week 5:
+### Achievements for Week 5:
 
 * **Operational Automation:**
   * Understand the operating principles and use cases of AWS Lambda.

@@ -1,4 +1,3 @@
-
 ---
 title: "Worklog Tuần 6"
 date: 2026-11-02
@@ -26,7 +25,7 @@ pre: " <b> 1.6. </b> "
 | 5 | **Bảo vệ ứng dụng web và API với AWS WAF** <br> - Tìm hiểu nguyên lý hoạt động của Web Application Firewall. <br> - Nghiên cứu các thành phần Web ACL, Rule và Managed Rule Group. <br> - Tìm hiểu phương pháp kiểm soát và lọc các yêu cầu HTTP/HTTPS. <br> - Nghiên cứu cách bảo vệ ứng dụng trước các mối đe dọa phổ biến như SQL Injection và Cross-Site Scripting (XSS). | 05/11/2026 | 05/11/2026 | [AWS WAF](https://000026.awsfcaj.com/) |
 | 6 | **Mã hóa dữ liệu và bảo mật kết nối** <br> - Tìm hiểu chức năng và nguyên lý quản lý khóa mã hóa bằng AWS KMS. <br> - Phân biệt mã hóa dữ liệu khi lưu trữ và khi truyền tải. <br> - Nghiên cứu cách quản lý quyền sử dụng khóa mã hóa. <br> - Tìm hiểu vai trò của chứng chỉ SSL/TLS và HTTPS trong bảo mật ứng dụng. <br> - Tổng hợp kiến thức về quản lý danh tính, phân quyền và bảo mật hệ thống AWS. | 06/11/2026 | 06/11/2026 | [AWS KMS](https://000033.awsfcaj.com/) <br> [SSL for Serverless Application](https://000082.awsfcaj.com/) |
 
-### Kết quả dự kiến đạt được tuần 6:
+### Kết quả đạt được tuần 6:
 
 * **Quản lý danh tính và quyền truy cập tập trung:**
   * Hiểu nguyên lý hoạt động của Single Sign-On.

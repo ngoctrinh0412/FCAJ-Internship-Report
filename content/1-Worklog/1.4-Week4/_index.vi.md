@@ -1,4 +1,3 @@
-
 ---
 title: "Worklog Tuần 4"
 date: 2026-10-19
@@ -26,7 +25,7 @@ pre: " <b> 1.4. </b> "
 | 5 | **Quản lý DNS và kiến trúc có tính sẵn sàng cao** <br> - Tìm hiểu chức năng của Amazon Route 53 trong quản lý DNS. <br> - Nghiên cứu mô hình tích hợp DNS giữa môi trường nội bộ và Amazon VPC. <br> - Tìm hiểu kiến trúc ứng dụng web triển khai trên nhiều Availability Zone. <br> - Nghiên cứu cách kết hợp Load Balancer và Auto Scaling để nâng cao tính sẵn sàng của hệ thống. | 22/10/2026 | 22/10/2026 | [Amazon Route 53](https://000010.awsfcaj.com/) <br> [Highly Available Web Application](https://000021.awsfcaj.com/) |
 | 6 | **Sao lưu và khôi phục dữ liệu với AWS Backup** <br> - Tìm hiểu chức năng và các thành phần cơ bản của AWS Backup. <br> - Nghiên cứu cách xây dựng kế hoạch sao lưu và chính sách lưu giữ dữ liệu. <br> - Tìm hiểu quy trình khôi phục tài nguyên từ bản sao lưu. <br> - Tổng hợp kiến thức về giám sát, khả năng mở rộng và độ tin cậy của hệ thống. | 23/10/2026 | 23/10/2026 | [AWS Backup](https://000013.awsfcaj.com/) |
 
-### Kết quả dự kiến đạt được tuần 4:
+### Kết quả đạt được tuần 4:
 
 * **Triển khai và quản lý ứng dụng:**
   * Hiểu chức năng và các trường hợp sử dụng Amazon Lightsail.

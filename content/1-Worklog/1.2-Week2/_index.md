@@ -1,4 +1,3 @@
-
 ---
 title: "Week 2 Worklog"
 date: 2026-10-05
@@ -26,7 +25,7 @@ pre: " <b> 1.2. </b> "
 | Thu | **Introduction to Cloud Migration** <br> - Understand the objectives and benefits of migrating systems to AWS. <br> - Explore application and server migration strategies. <br> - Study system assessment and migration planning methods. <br> - Identify security, cost, and downtime requirements. | 08/10/2026 | 08/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 | Fri | **Virtual Server Migration with AWS VM Import/Export** <br> - Explore the service's functionality and supported virtual machine formats. <br> - Understand the roles of Amazon S3, IAM Roles, and Amazon EC2 in the migration process. <br> - Study the process of importing virtual machines and creating Amazon Machine Images (AMIs). <br> - Explore how to launch EC2 instances from imported AMIs and perform post-migration validation. <br> - Review acquired knowledge and explore resource cleanup procedures. | 09/10/2026 | 09/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) |
 
-### Expected Achievements for Week 2:
+### Achievements for Week 2:
 
 * **Networking Infrastructure:**
   * Understand the functions of Amazon VPC and its fundamental networking components.

@@ -22,7 +22,6 @@ pre: " <b> 1. </b> "
 
 **Week 8:** [Container Orchestration and CI/CD Automation on AWS](1.8-week8/)
 
-
 **Week 9:** [Project Topic Selection and Solution Design](1.9-week9/)
 
 **Week 10:** [AWS Services Research and Configuration](1.10-week10/)

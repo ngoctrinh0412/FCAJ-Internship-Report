@@ -1,4 +1,3 @@
-
 ---
 title: "Week 12 Worklog"
 date: 2026-12-14

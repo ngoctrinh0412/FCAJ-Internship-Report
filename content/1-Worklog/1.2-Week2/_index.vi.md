@@ -1,4 +1,3 @@
-
 ---
 title: "Worklog Tuần 2"
 date: 2026-10-05
@@ -26,7 +25,7 @@ pre: " <b> 1.2. </b> "
 | 5 | **Tổng quan về Cloud Migration** <br> - Tìm hiểu mục đích và lợi ích của việc di chuyển hệ thống lên AWS. <br> - Nghiên cứu các chiến lược di chuyển ứng dụng và máy chủ. <br> - Tìm hiểu phương pháp đánh giá hệ thống hiện tại và lập kế hoạch di chuyển. <br> - Xác định các yêu cầu về bảo mật, chi phí và thời gian gián đoạn. | 08/10/2026 | 08/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 | 6 | **Di chuyển máy chủ ảo bằng AWS VM Import/Export** <br> - Tìm hiểu chức năng và các định dạng máy ảo được hỗ trợ. <br> - Nghiên cứu vai trò của Amazon S3, IAM Role và Amazon EC2 trong quá trình di chuyển. <br> - Tìm hiểu quy trình nhập máy ảo và tạo Amazon Machine Image (AMI). <br> - Nghiên cứu cách khởi tạo EC2 Instance từ AMI và kiểm tra sau di chuyển. <br> - Tổng hợp kiến thức và tìm hiểu cách dọn dẹp tài nguyên. | 09/10/2026 | 09/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) |
 
-### Kết quả dự kiến đạt được tuần 2:
+### Kết quả đạt được tuần 2:
 
 * **Cơ sở hạ tầng mạng:**
   * Hiểu chức năng của Amazon VPC và các thành phần mạng cơ bản.

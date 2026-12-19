@@ -1,4 +1,3 @@
-
 ---
 title: "Week 1 Worklog"
 date: 2026-10-01
@@ -21,7 +20,7 @@ pre: " <b> 1.1. </b> "
 | Thu | **Introduction to the FCAJ Program and AWS Platform** <br> - Explore the First Cloud AI Journey program and its learning roadmap. <br> - Learn fundamental cloud computing concepts. <br> - Understand the AWS account registration process. <br> - Become familiar with the AWS Management Console. | 01/10/2026 | 01/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) <br> [AWS Account](https://000001.awsfcaj.com/) |
 | Fri | **AWS Cost and Access Management** <br> - Explore cost monitoring and budget alerts using AWS Budgets. <br> - Learn about available support channels through AWS Support. <br> - Become familiar with AWS IAM, Users, Groups, and Policies. <br> - Understand the principle of least privilege. | 02/10/2026 | 02/10/2026 | [AWS Budgets](https://000007.awsfcaj.com/) <br> [AWS Support](https://000009.awsfcaj.com/) <br> [AWS IAM](https://000002.awsfcaj.com/) |
 
-### Expected Achievements for Week 1:
+### Achievements for Week 1:
 
 * **Foundational Knowledge:**
   * Understand fundamental cloud computing concepts.

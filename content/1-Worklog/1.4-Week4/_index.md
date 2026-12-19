@@ -1,4 +1,3 @@
-
 ---
 title: "Week 4 Worklog"
 date: 2026-10-19
@@ -26,7 +25,7 @@ pre: " <b> 1.4. </b> "
 | Thu | **DNS Management and High Availability Architecture** <br> - Explore the role of Amazon Route 53 in DNS management. <br> - Study DNS integration between on-premises environments and Amazon VPC. <br> - Explore web application architectures deployed across multiple Availability Zones. <br> - Study how Load Balancers and Auto Scaling improve system availability. | 22/10/2026 | 22/10/2026 | [Amazon Route 53](https://000010.awsfcaj.com/) <br> [Highly Available Web Application](https://000021.awsfcaj.com/) |
 | Fri | **Data Backup and Recovery with AWS Backup** <br> - Explore AWS Backup functionality and fundamental components. <br> - Study backup plans and data retention policies. <br> - Explore resource restoration processes using backups. <br> - Review acquired knowledge of monitoring, scalability, and system reliability. | 23/10/2026 | 23/10/2026 | [AWS Backup](https://000013.awsfcaj.com/) |
 
-### Expected Achievements for Week 4:
+### Achievements for Week 4:
 
 * **Application Deployment and Management:**
   * Understand Amazon Lightsail functionality and common use cases.

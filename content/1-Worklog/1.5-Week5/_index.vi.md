@@ -1,4 +1,3 @@
-
 ---
 title: "Worklog Tuần 5"
 date: 2026-10-26
@@ -26,7 +25,7 @@ pre: " <b> 1.5. </b> "
 | 5 | **Quản trị hệ thống với AWS Systems Manager** <br> - Tìm hiểu chức năng và các thành phần cơ bản của AWS Systems Manager. <br> - Nghiên cứu phương pháp quản lý và tự động hóa các tác vụ vận hành máy chủ. <br> - Tìm hiểu cách sử dụng Session Manager để kết nối và quản trị EC2 Instance. <br> - Nghiên cứu lợi ích của Session Manager đối với bảo mật và quản lý quyền truy cập máy chủ. | 29/10/2026 | 29/10/2026 | [AWS Systems Manager](https://000031.awsfcaj.com/) <br> [Session Manager](https://000058.awsfcaj.com/) |
 | 6 | **Infrastructure as Code với AWS CloudFormation** <br> - Tìm hiểu khái niệm Infrastructure as Code (IaC). <br> - Nghiên cứu cấu trúc CloudFormation Template và Stack. <br> - Tìm hiểu quy trình khai báo, triển khai, cập nhật và xóa tài nguyên bằng CloudFormation. <br> - Nghiên cứu lợi ích của IaC đối với tính nhất quán và khả năng tái sử dụng cơ sở hạ tầng. <br> - Tổng hợp kiến thức về tự động hóa vận hành và quản trị tài nguyên AWS. | 30/10/2026 | 30/10/2026 | [AWS CloudFormation](https://000037.awsfcaj.com/) |
 
-### Kết quả dự kiến đạt được tuần 5:
+### Kết quả đạt được tuần 5:
 
 * **Tự động hóa vận hành hệ thống:**
   * Hiểu nguyên lý hoạt động và các trường hợp sử dụng AWS Lambda.

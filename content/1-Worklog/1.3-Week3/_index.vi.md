@@ -1,4 +1,3 @@
-
 ---
 title: "Worklog Tuần 3"
 date: 2026-10-12
@@ -26,7 +25,7 @@ pre: " <b> 1.3. </b> "
 | 5 | **Di chuyển dữ liệu bằng AWS DMS** <br> - Tìm hiểu Replication Instance, Source Endpoint và Target Endpoint. <br> - Nghiên cứu cách cấu hình Database Migration Task. <br> - Phân biệt cơ chế Full Load và Change Data Capture (CDC). <br> - Tìm hiểu cách theo dõi tiến độ và kiểm tra tính toàn vẹn của dữ liệu sau di chuyển. | 15/10/2026 | 15/10/2026 | [AWS DMS và SCT](https://000043.awsfcaj.com/) |
 | 6 | **Các giải pháp lưu trữ nâng cao trên AWS** <br> - Tìm hiểu giải pháp lưu trữ kết hợp giữa hệ thống nội bộ và AWS bằng File Gateway. <br> - Nghiên cứu Amazon FSx for Windows File Server và các trường hợp sử dụng. <br> - So sánh các mô hình lưu trữ đối tượng và lưu trữ tệp. <br> - Tổng hợp kiến thức về lưu trữ, cơ sở dữ liệu và di chuyển dữ liệu. <br> - Tìm hiểu cách dọn dẹp tài nguyên nhằm hạn chế chi phí phát sinh. | 16/10/2026 | 16/10/2026 | [File Storage Gateway](https://000024.awsfcaj.com/) <br> [Amazon FSx](https://000025.awsfcaj.com/) |
 
-### Kết quả dự kiến đạt được tuần 3:
+### Kết quả đạt được tuần 3:
 
 * **Lưu trữ dữ liệu trên Amazon S3:**
   * Hiểu nguyên lý lưu trữ đối tượng và cách tổ chức dữ liệu thông qua Bucket và Object.
