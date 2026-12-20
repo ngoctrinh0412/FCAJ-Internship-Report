@@ -26,22 +26,16 @@ Thông qua các bài thực hành, bạn đã:
 
 Sau khi hoàn thành workshop, thực hiện các bước dưới đây để giải phóng tài nguyên và hạn chế phát sinh chi phí không cần thiết.
 
-{{% notice warning %}}
-Việc xóa tài nguyên có thể làm mất dữ liệu vĩnh viễn. Hãy sao lưu dữ liệu cần thiết và đảm bảo rằng hệ thống không còn được sử dụng trước khi thực hiện.
-
-Chỉ xóa các tài nguyên thuộc workshop LostLink. Không xóa tài nguyên dùng chung của các thành viên hoặc tài nguyên thuộc những dự án khác.
-{{% /notice %}}
-
 ### 1. Xóa ứng dụng AWS Amplify
 
 - Truy cập AWS Amplify Console.
 - Chọn ứng dụng LostLink đã triển khai.
 - Điều hướng đến App settings → General settings.
-![Trang Amplify](../../../images/5-workshop/5.10-Resource-cleanup/AmplifyScreen.png)
+![Trang Amplify](../../../images/5-Workshop/5.10-Resource-cleanup/AmplifyScreen.png)
 - Chọn Delete app.
-![Delete](../../../images/5-workshop/5.10-Resource-cleanup/DeleteAmplify.png)
+![Delete](../../../images/5-Workshop/5.10-Resource-cleanup/DeleteAmplify.png)
 - Xác nhận thao tác xóa ứng dụng.
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2018-59-20.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2018-59-20.png)
 ### 2. Xóa Amazon API Gateway
 
 - Truy cập Amazon API Gateway Console.
@@ -51,17 +45,17 @@ Chỉ xóa các tài nguyên thuộc workshop LostLink. Không xóa tài nguyên
   - Admin HTTP API.
   - Notification WebSocket API.
 
-![1](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-01-41.png)
+![1](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-01-41.png)
 
 - Chọn từng API thuộc workshop.
 - Chọn Actions → Delete.
 
-![2](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-01-41.png)
+![2](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-01-41.png)
 - Xác nhận xóa API.
 
-![3](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-02-09.png)
+![3](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-02-09.png)
 - Xóa thành công
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-03-15.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-03-15.png)
 ### 3. Xóa các Trigger và Event Source Mapping
 
 - Truy cập AWS Lambda Console.
@@ -72,15 +66,15 @@ Chỉ xóa các tài nguyên thuộc workshop LostLink. Không xóa tài nguyên
   - lost-link-ws-notification
 
 - Điều hướng đến Configuration → Triggers.
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-05-34.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-05-34.png)
 
 - Xóa các DynamoDB Stream trigger được cấu hình cho từng Lambda.
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-05-54.png)
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-06-10.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-05-54.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-06-10.png)
 ### 4. Xóa AWS Lambda Functions
 
 - Truy cập AWS Lambda Console.
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-14-32.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-14-32.png)
 - Xác định các Lambda Function được sử dụng trong hệ thống LostLink.
 
 Các nhóm chức năng bao gồm:
@@ -96,11 +90,11 @@ Các nhóm chức năng bao gồm:
 - Realtime Notification.
 
 - Chọn các Lambda Function riêng của workshop có tiền tố lost-link- hoặc lostlink-app-.
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-15-23.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-15-23.png)
 - Chọn Actions → Delete.
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-15-43.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-15-43.png)
 - Xác nhận xóa các Lambda Function đã chọn.
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-16-26.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-16-26.png)
 ### 5. Xóa các bảng Amazon DynamoDB
 
 - Truy cập Amazon DynamoDB Console.
@@ -121,11 +115,11 @@ Các nhóm chức năng bao gồm:
 
 - Chọn từng bảng cần xóa.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-18-10.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-18-10.png)
 
 - Chọn Delete table.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-18-58.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-18-58.png)
 
 - Nhập thông tin xác nhận và hoàn tất thao tác.
 
@@ -137,19 +131,19 @@ Các nhóm chức năng bao gồm:
 - Chọn vector bucket lost-link-vectors.
 - Kiểm tra danh sách vector index được tạo trong workshop.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-20-48.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-20-48.png)
 
 - Xóa các vector index, bao gồm các index phục vụ thử nghiệm và tìm kiếm đa phương thức.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-21-20.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-21-20.png)
 
 - Sau khi toàn bộ index trong bucket đã được xóa, tiến hành xóa vector bucket.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-24-02.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-24-02.png)
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-25-22.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-25-22.png)
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-25-53.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-25-53.png)
 
 ### 7. Xóa Amazon S3 Buckets
 
@@ -159,20 +153,20 @@ Các nhóm chức năng bao gồm:
   - lostfound-app-images-143795941068
 - Chọn bucket cần giải phóng.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-26-50.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-26-50.png)
 
 - Chọn Empty để xóa dữ liệu bên trong bucket.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-10.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-10.png)
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-22.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-22.png)
 
 - Sau khi bucket đã được làm trống, chọn Delete.
 - Nhập tên bucket để xác nhận xóa.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-58.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-58.png)
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-28-16.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-28-16.png)
 
 ### 8. Xóa Amazon Cognito
 
@@ -180,13 +174,13 @@ Các nhóm chức năng bao gồm:
 - Chọn User pools.
 - Chọn lostlink-user-pool.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-33-10.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-33-10.png)
 
 - Xác nhận xóa User Pool.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-33-56.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-33-56.png)
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-34-00.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-34-00.png)
 
 ### 9. Xóa AWS IAM Roles và Policies
 
@@ -194,11 +188,11 @@ Các nhóm chức năng bao gồm:
 - Chọn Roles.
 - Xác định các IAM Role riêng được tạo cho Lambda, API Gateway, đồng bộ dữ liệu và CI/CD của LostLink.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-34-17.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-34-17.png)
 
 - Xóa các Role.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-36-01.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-36-01.png)
 
 
 ### 10. Xóa Amazon CloudWatch Logs
@@ -212,15 +206,15 @@ Các nhóm chức năng bao gồm:
   - /aws/lambda/lost-link-ws-notification
   - /aws/lambda/lostlink-app-api
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-38-57.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-38-57.png)
 
 - Chọn Action → Delete log group.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-39-19.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-39-19.png)
 
 - Xóa các Log Group, Alarm và Dashboard riêng của workshop nếu không còn sử dụng.
 
-![](../../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-39-46.png)
+![](../../../images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-39-46.png)
 
 ### Kết thúc:
 Sau khi hoàn thành các bước trên, các tài nguyên của workshop LostLink sẽ được giải phóng, giúp hạn chế chi phí lưu trữ và vận hành phát sinh sau khi kết thúc workshop.

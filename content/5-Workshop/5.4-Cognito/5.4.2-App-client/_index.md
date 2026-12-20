@@ -32,12 +32,12 @@ Use the app client ID generated for your user pool. Never embed a client secret 
 
 #### App client creation settings
 
-![App client creation settings](../../../images/5-workshop/5.4.2/cognito-create-app-client.png)
+![App client creation settings](../../../images/5-Workshop/5.4.2/cognito-create-app-client.png)
 
 #### Authentication flows and token settings
 
-![Authentication flows and token settings](../../../images/5-workshop/5.4.2/cognito-app-client-configuration.png)
+![Authentication flows and token settings](../../../images/5-Workshop/5.4.2/cognito-app-client-configuration.png)
 
 #### LostLink app client
 
-![LostLink app client](../../../images/5-workshop/5.4.2/cognito-app-client-overview.png)
+![LostLink app client](../../../images/5-Workshop/5.4.2/cognito-app-client-overview.png)

@@ -40,12 +40,12 @@ Apply the settings for each table’s key schema and access patterns.
 
 #### DynamoDB table configuration
 
-![DynamoDB table configuration](../../../images/5-workshop/5.2.2/dynamodb-create-table.png)
+![DynamoDB table configuration](../../../images/5-Workshop/5.2.2/dynamodb-create-table.png)
 
 #### Global secondary index configuration
 
-![Global secondary index configuration](../../../images/5-workshop/5.2.2/dynamodb-global-secondary-indexes.png)
+![Global secondary index configuration](../../../images/5-Workshop/5.2.2/dynamodb-global-secondary-indexes.png)
 
 #### DynamoDB tables created for LostLink
 
-![DynamoDB tables created for LostLink](../../../images/5-workshop/5.2.2/dynamodb-tables-list.png)
+![DynamoDB tables created for LostLink](../../../images/5-Workshop/5.2.2/dynamodb-tables-list.png)

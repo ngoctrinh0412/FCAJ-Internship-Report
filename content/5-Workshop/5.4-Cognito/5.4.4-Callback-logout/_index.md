@@ -29,4 +29,4 @@ Check OAuth flows and scopes against the source and identify the application red
 
 #### Callback and sign-out URL settings
 
-![Callback and sign-out URL settings](../../../images/5-workshop/5.4.4/cognito-callback-logout-urls.png)
+![Callback and sign-out URL settings](../../../images/5-Workshop/5.4.4/cognito-callback-logout-urls.png)

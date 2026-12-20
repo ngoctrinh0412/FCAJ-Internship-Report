@@ -27,4 +27,4 @@ The LostLink user pool uses an Amazon Cognito domain with managed login (version
 
 ### Deployment screenshots
 
-![Cognito domain configuration](../../../images/5-workshop/5.4.3/cognito-domain-configuration.png)
+![Cognito domain configuration](../../../images/5-Workshop/5.4.3/cognito-domain-configuration.png)

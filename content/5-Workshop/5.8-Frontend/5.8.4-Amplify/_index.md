@@ -43,12 +43,12 @@ After the site loads, test sign-in, redirects, API access and CORS with the real
 
 #### Amplify application settings
 
-![Amplify application settings](../../../images/5-workshop/5.8.4/amplify-app-configuration.png)
+![Amplify application settings](../../../images/5-Workshop/5.8.4/amplify-app-configuration.png)
 
 #### Production environment settings
 
-![Production environment settings](../../../images/5-workshop/5.8.4/amplify-production-settings.png)
+![Production environment settings](../../../images/5-Workshop/5.8.4/amplify-production-settings.png)
 
 #### Frontend deployment result
 
-![Frontend deployment result](../../../images/5-workshop/5.8.4/amplify-deployment-success.png)
+![Frontend deployment result](../../../images/5-Workshop/5.8.4/amplify-deployment-success.png)

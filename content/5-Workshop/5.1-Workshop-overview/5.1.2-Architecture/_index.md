@@ -24,4 +24,4 @@ IAM is global and AWS Budgets operates at account level. The model access check 
 
 Sign in to the AWS Management Console. Select **Asia Pacific (Sydney)** in the Region selector and confirm `ap-southeast-2`.
 
-![Sydney Region selection](../../../images/5-workshop/5.1.2/evidence-01.png)
+![Sydney Region selection](../../../images/5-Workshop/5.1.2/evidence-01.png)

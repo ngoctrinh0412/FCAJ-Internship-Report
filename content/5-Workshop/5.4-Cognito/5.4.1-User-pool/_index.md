@@ -37,4 +37,4 @@ AWS generates a new user pool ID when you recreate the pool. Use that ID in the 
 
 #### LostLink Cognito user pool
 
-![LostLink Cognito user pool](../../../images/5-workshop/5.4.1/cognito-user-pool-overview.png)
+![LostLink Cognito user pool](../../../images/5-Workshop/5.4.1/cognito-user-pool-overview.png)

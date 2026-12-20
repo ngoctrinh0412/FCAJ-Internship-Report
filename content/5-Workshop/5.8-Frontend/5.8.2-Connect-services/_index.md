@@ -44,4 +44,4 @@ A value of `VITE_USE_MOCK=true` in `.env.example` applies to the example configu
 
 #### API connection settings in the frontend source code
 
-![API connection settings in the frontend source code](../../../images/5-workshop/5.8.2/frontend-api-config.png)
+![API connection settings in the frontend source code](../../../images/5-Workshop/5.8.2/frontend-api-config.png)

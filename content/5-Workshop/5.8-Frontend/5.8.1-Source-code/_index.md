@@ -26,8 +26,8 @@ The React frontend uses TypeScript and Vite and builds to `dist/`. Check the bra
 
 #### LostLinkProject repository
 
-![LostLinkProject repository](../../../images/5-workshop/5.8.1/frontend-github-repository.png)
+![LostLinkProject repository](../../../images/5-Workshop/5.8.1/frontend-github-repository.png)
 
 #### Frontend source code structure
 
-![Frontend source code structure](../../../images/5-workshop/5.8.1/frontend-source-structure.png)
+![Frontend source code structure](../../../images/5-Workshop/5.8.1/frontend-source-structure.png)
