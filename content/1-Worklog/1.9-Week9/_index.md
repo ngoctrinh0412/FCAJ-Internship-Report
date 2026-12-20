@@ -1,6 +1,6 @@
 ---
 title: "Week 9 Worklog"
-date: 2026-11-23
+date: 2026-11-30
 weight: 9
 chapter: false
 pre: " <b> 1.9. </b> "
@@ -8,25 +8,22 @@ pre: " <b> 1.9. </b> "
 
 ### Week 9 Objectives
 
-* Explore AWS data storage, processing, and analytics services.
-* Identify potential project topics and evaluate their feasibility.
-* Define the problem, functional requirements, and solution approach for LostLink.
-* Design the system architecture, estimate costs, and allocate project responsibilities.
+**AWS Service Research and Setup**
 
-### Tasks to Be Completed This Week
+* Evaluate AWS CodeCommit and AWS CodeBuild as options for managing source code and automating builds for LostLink.
+* Identify access permissions and security requirements within my Cloud & Infrastructure responsibilities.
+
+### Tasks for the Week
 
 | Day | Tasks | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| Monday | - Discuss and identify potential project topics.<br>- Outline initial ideas and identify suitable AWS services for each topic.<br>- Explore Data Lakes, Amazon S3, and AWS Glue to evaluate data storage and processing capabilities. | 23/11/2026 | 23/11/2026 | [AWS Data Lake](https://000035.awsfcaj.com/) |
-| Tuesday | - Agree on the project topic: LostLink – Intelligent Lost & Found Network using Multimodal AI on AWS.<br>- Define the lost-and-found problem, use cases, and functional requirements.<br>- Explore Multimodal AI and Vector Search approaches. | 24/11/2026 | 24/11/2026 | [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/) |
-| Wednesday | - Participate in designing the overall system architecture.<br>- Identify suitable AWS services for each component.<br>- Explore data storage using Amazon DynamoDB and Amazon S3.<br>- Estimate implementation costs using AWS Pricing Calculator. | 25/11/2026 | 25/11/2026 | [AWS Architecture Center](https://aws.amazon.com/architecture/), [AWS Pricing Calculator](https://calculator.aws/) |
-| Thursday | - Discuss and allocate responsibilities among team members.<br>- Take responsibility for infrastructure, security, access management, and application deployment tasks.<br>- Identify coordination requirements with Backend, AI, and Frontend components. | 26/11/2026 | 26/11/2026 | [AWS IAM](https://docs.aws.amazon.com/iam/) |
-| Friday | - Prepare the AWS deployment environment.<br>- Explore AWS Regions, access permissions, resource management, and cost control.<br>- Prepare the development environment and source code repository. | 27/11/2026 | 27/11/2026 | [AWS Budgets](https://000007.awsfcaj.com/), [AWS Documentation](https://docs.aws.amazon.com/) |
+| Monday | - Study how AWS CodeCommit manages Git repositories, branches and version history.<br>- Identify repository access requirements for the LostLink team. | 30/11/2026 | 30/11/2026 | [AWS CodeCommit](https://docs.aws.amazon.com/codecommit/) |
+| Tuesday | - Explore build projects, build environments and buildspec files in AWS CodeBuild.<br>- Review how to install dependencies, run build commands and collect output files. | 01/12/2026 | 01/12/2026 | [AWS CodeBuild](https://docs.aws.amazon.com/codebuild/) |
+| Wednesday | - Explore using CodeCommit as the source for CodeBuild in a CI/CD workflow.<br>- Determine how to select a source revision, trigger a build and pass the output files to the deployment stage. | 02/12/2026 | 02/12/2026 | [AWS CI/CD](https://000017.awsfcaj.com/), [AWS CodeBuild](https://docs.aws.amazon.com/codebuild/) |
+| Thursday | - Study IAM roles and policies. Distinguish the permissions of a repository administrator from those a service needs to run a build.<br>- Review the scope of repository access, logging permissions and ways to protect sensitive information during deployment. | 03/12/2026 | 03/12/2026 | [AWS IAM](https://docs.aws.amazon.com/iam/), [IAM Execution Roles](../../5-workshop/5.3-iam/) |
+| Friday | - Summarize the research on CodeCommit and CodeBuild. Assess their suitability for LostLink based on the GitHub repository, build requirements and costs.<br>- Prepare a deployment checklist covering the source branch, build environment, service permissions and logs. | 04/12/2026 | 04/12/2026 | [LostLink Source Code](../../5-workshop/5.8-frontend/5.8.1-source-code/), [Deployment on Amplify](../../5-workshop/5.8-frontend/5.8.4-amplify/) |
 
-### Achievements
+### Outcomes
 
-* Agreed on the LostLink project topic and defined its scope.
-* Identified key use cases and a Multimodal AI approach to the lost-and-found problem.
-* Developed an initial architecture and identified required AWS services.
-* Established individual responsibilities related to infrastructure, security, and application deployment.
-* Improved understanding of the relationship between business requirements, architecture design, and AWS operational costs.
+* I identified how CodeCommit supports version control and how CodeBuild handles application builds.
+* I summarized the access control, security and monitoring requirements for builds. CodeCommit and CodeBuild remained options under consideration.

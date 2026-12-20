@@ -1,6 +1,6 @@
 ---
 title: "Week 7 Worklog"
-date: 2026-11-09
+date: 2026-11-16
 weight: 7
 chapter: false
 pre: " <b> 1.7. </b> "
@@ -8,71 +8,36 @@ pre: " <b> 1.7. </b> "
 
 ### Week 7 Objectives:
 
-* Explore methods for modernizing traditional applications on AWS.
-* Study the transition from Monolithic to Microservices architectures.
-* Explore data restructuring, business workflows, and event-driven architectures.
-* Understand the principles of building Serverless applications using AWS Lambda and Amazon API Gateway.
-* Explore frontend development and user authentication using Amazon Cognito.
-* Study business workflow orchestration using AWS Step Functions, Amazon SQS, and Amazon SNS.
-* Explore Serverless application definition and deployment using AWS SAM.
+**AI & Machine Learning – AI/ML Services and Amazon Bedrock**
 
-### Tasks to be completed this week:
+* Distinguish image captioning, object classification and similarity search.
+* Explore the role of Amazon Bedrock and how vectors represent text and images.
+* Analyze how to identify candidates and evaluate matches between LOST and FOUND reports.
+
+### Tasks for the Week:
 
 | Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| Mon | **Application Modernization and Microservices Architecture** <br> - Explore the characteristics and limitations of Monolithic architecture. <br> - Study the process of migrating Java Spring Boot applications to AWS. <br> - Explore application decomposition into independent Microservices based on business capabilities. <br> - Study data and workflow restructuring across services. | 09/11/2026 | 09/11/2026 | [Application Migrate Monolith](https://000050.awsfcaj.com/) <br> [Create a Microservice](https://000052.awsfcaj.com/) <br> [Data and Workflow Restructuring](https://000053.awsfcaj.com/) |
-| Tue | **Event-driven Architecture and Business Workflow Orchestration** <br> - Differentiate synchronous and asynchronous communication between Microservices. <br> - Explore Event-driven Architecture. <br> - Study Amazon SQS message queues and the Amazon SNS Publish/Subscribe model. <br> - Explore AWS Step Functions and State Machines for business workflow orchestration. | 10/11/2026 | 10/11/2026 | [Microservices Messaging and Eventing](https://000054.awsfcaj.com/) <br> [Order Processing with SQS and SNS](https://000083.awsfcaj.com/) <br> [AWS Step Functions](https://000047.awsfcaj.com/) |
-| Wed | **Serverless Backend Development and API Integration** <br> - Explore the operating principles of Serverless architecture. <br> - Study how AWS Lambda interacts with Amazon S3 and Amazon DynamoDB. <br> - Explore Backend API development using Amazon API Gateway. <br> - Differentiate REST APIs and GraphQL APIs. <br> - Explore AWS AppSync for GraphQL API development. | 11/11/2026 | 11/11/2026 | [Lambda with S3 and DynamoDB](https://000078.awsfcaj.com/) <br> [Frontend and API Gateway](https://000079.awsfcaj.com/) <br> [AWS AppSync](https://000086.awsfcaj.com/) |
-| Thu | **Frontend Development and User Authentication** <br> - Explore Single Page Application (SPA) architecture. <br> - Study frontend and backend integration through API Gateway. <br> - Explore Amazon Cognito, User Pools, and App Clients. <br> - Study user registration, sign-in, and authentication mechanisms. <br> - Explore authentication integration and API access control. | 12/11/2026 | 12/11/2026 | [Single Page Application](https://000055.awsfcaj.com/) <br> [Frontend and API Gateway](https://000079.awsfcaj.com/) <br> [Amazon Cognito](https://000081.awsfcaj.com/) |
-| Fri | **Serverless Application Deployment and Architecture Review** <br> - Explore AWS Serverless Application Model (SAM). <br> - Study SAM Template structures and resource definition methods. <br> - Explore Serverless application packaging, deployment, and updates. <br> - Review the relationships between Lambda, API Gateway, Cognito, S3, and DynamoDB. <br> - Study architecture selection principles and resource cleanup procedures. | 13/11/2026 | 13/11/2026 | [AWS SAM](https://000080.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
+| Monday | **From data to an AI/ML problem** <br> - Identify the inputs and outputs of three tasks: image captioning, classification and similarity search. <br> - Compare predicting an item category with ranking reports by similarity. | 16/11/2026 | 16/11/2026 | [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/) <br> Image Captioning and Classification |
+| Tuesday | **Exploring models in Amazon Bedrock** <br> - Read the Bedrock documentation on foundation models. Consider the AWS Region, invocation permissions and input type when selecting a model. <br> - Compare the roles of Nova Lite and Nova Multimodal Embeddings in the LostLink architecture. | 17/11/2026 | 17/11/2026 | [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/) <br> Image Captioning and Classification <br> [Embedding Pipeline](../../5-workshop/5.6-multimodal-ai/5.6.1-vector-storage/#4-read-the-image-and-generate-an-embedding-with-amazon-nova-2-multimodal-embeddings-in-cloudshell) |
+| Wednesday | **Image captioning and classification** <br> - Trace how Lambda reads an image from S3, prepares an analysis request and receives a caption and an item category. <br> - Identify the information needed to link the analysis to the original report. | 18/11/2026 | 18/11/2026 | Image Captioning and Classification <br> [LostLink’s Two S3 Buckets](../../5-workshop/5.2-storage-and-database/5.2.1-s3-bucket/) <br> [Lambda Function Configuration](../../5-workshop/5.5-lambda/) |
+| Thursday | **Generating embeddings and storing vectors** <br> - Study how vectors represent text and images. Examine the compatibility of vectors used for indexing and querying. <br> - Review the vector bucket and vector index settings and the role of metadata in report retrieval. | 19/11/2026 | 19/11/2026 | [Embedding Pipeline](../../5-workshop/5.6-multimodal-ai/5.6.1-vector-storage/#4-read-the-image-and-generate-an-embedding-with-amazon-nova-2-multimodal-embeddings-in-cloudshell) <br> [Vector Bucket and Vector Index](../../5-workshop/5.6-multimodal-ai/5.6.1-vector-storage/) |
+| Friday | **Multimodal search and matching** <br> - Compare text and image queries from embedding generation to filtering and ranking results. <br> - Trace matching in both directions between LOST and FOUND reports. Study how ground truth, Hit@K and MRR support evaluation. | 20/11/2026 | 20/11/2026 | [Multimodal Search](../../5-workshop/5.1-workshop-overview/5.1.3-workflow/#search-and-notifications) <br> Automatic Matching <br> [LostLink Monitoring and Testing](../../5-workshop/5.9-monitoring-and-testing/) |
 
-### Achievements for Week 7:
+### Week 7 Outcomes:
 
-* **Application Modernization and Microservices Architecture:**
-  * Differentiate Monolithic and Microservices architectures.
-  * Understand the benefits and challenges of modernizing traditional applications into Cloud-native architectures.
-  * Understand service decomposition principles based on business capabilities.
-  * Understand data and workflow restructuring across services.
-
-* **Event-driven Architecture and Workflow Orchestration:**
-  * Differentiate synchronous and asynchronous communication.
-  * Understand the operating principles of Event-driven Architecture.
-  * Differentiate Amazon SQS message queues and the Amazon SNS Publish/Subscribe model.
-  * Understand the role of AWS Step Functions in task and business workflow orchestration.
-
-* **Serverless Backend Development:**
-  * Understand the operating principles and benefits of Serverless architecture.
-  * Understand how AWS Lambda interacts with Amazon S3 and Amazon DynamoDB.
-  * Understand how Amazon API Gateway and AWS Lambda can be combined to develop Backend APIs.
-  * Differentiate REST APIs and GraphQL APIs.
-  * Understand the fundamental functionality of AWS AppSync.
-
-* **Application Frontend and User Authentication:**
-  * Understand the architecture and operating principles of Single Page Applications.
-  * Understand frontend and backend integration through APIs.
-  * Understand the role of Amazon Cognito in user identity management.
-  * Understand fundamental concepts of User Pools, App Clients, and user authentication.
-  * Recognize the importance of API access control.
-
-* **Serverless Application Deployment:**
-  * Understand the functionality and benefits of AWS SAM.
-  * Understand the fundamental structure of SAM Templates.
-  * Understand Serverless application definition, packaging, and deployment processes.
-  * Identify appropriate AWS services for different application components.
-  * Develop an understanding of scalable, secure, and maintainable Cloud-native application design.
+* **Image analysis:** In the LostLink design, captions describe images in words and classification identifies the item category.
+* **Search:** The two query methods accept different inputs. Both compare vectors to retrieve similar reports.
+* **Evaluation:** Ranked results provide candidates for review. Evaluating accuracy requires comparison with report pairs whose matching status is known.
 
 ### References
 
-* [First Cloud Journey - Modernize the Application](https://cloudjourney.awsfcaj.com/)
-* [Application Migrate Monolith](https://000050.awsfcaj.com/)
-* [Create a Microservice](https://000052.awsfcaj.com/)
-* [Data and Workflow Restructuring](https://000053.awsfcaj.com/)
-* [Microservices Messaging and Eventing](https://000054.awsfcaj.com/)
-* [Single Page Application](https://000055.awsfcaj.com/)
-* [AWS Step Functions](https://000047.awsfcaj.com/)
-* [Lambda with S3 and DynamoDB](https://000078.awsfcaj.com/)
-* [Frontend and API Gateway](https://000079.awsfcaj.com/)
-* [AWS SAM](https://000080.awsfcaj.com/)
-* [Amazon Cognito](https://000081.awsfcaj.com/)
-* [Order Processing with SQS and SNS](https://000083.awsfcaj.com/)
-* [AWS AppSync](https://000086.awsfcaj.com/)
+* [Amazon Bedrock](https://docs.aws.amazon.com/bedrock/)
+* Image Captioning and Classification
+* [Embedding Pipeline](../../5-workshop/5.6-multimodal-ai/5.6.1-vector-storage/#4-read-the-image-and-generate-an-embedding-with-amazon-nova-2-multimodal-embeddings-in-cloudshell)
+* [LostLink’s Two S3 Buckets](../../5-workshop/5.2-storage-and-database/5.2.1-s3-bucket/)
+* [Lambda Function Configuration](../../5-workshop/5.5-lambda/)
+* [Vector Bucket and Vector Index](../../5-workshop/5.6-multimodal-ai/5.6.1-vector-storage/)
+* [Multimodal Search](../../5-workshop/5.1-workshop-overview/5.1.3-workflow/#search-and-notifications)
+* Automatic Matching
+* [LostLink Monitoring and Testing](../../5-workshop/5.9-monitoring-and-testing/)

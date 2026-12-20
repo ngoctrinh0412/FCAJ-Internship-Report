@@ -1,6 +1,6 @@
 ---
 title: "Week 3 Worklog"
-date: 2026-10-12
+date: 2026-10-19
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
@@ -8,58 +8,42 @@ pre: " <b> 1.3. </b> "
 
 ### Week 3 Objectives:
 
-* Explore storage and database services on AWS.
-* Understand how to organize, manage, and secure data using Amazon S3.
-* Learn how to deploy and manage relational databases using Amazon RDS.
-* Study database schema conversion using AWS Schema Conversion Tool (SCT).
-* Explore database migration processes using AWS Database Migration Service (DMS).
-* Gain an understanding of hybrid storage and file storage solutions on AWS.
+**Optimize – Performance, Resource and Cost Optimization**
 
-### Tasks to be completed this week:
+* Identify resources to monitor and group them by application or environment.
+* Use logs and metrics to identify performance issues before changing settings.
+* Consider costs, scalability and data recovery requirements.
+
+### Tasks for the Week:
 
 | Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
-| Mon | **Data Storage with Amazon S3** <br> - Explore Amazon S3, Buckets, and Objects. <br> - Study data organization and management in Amazon S3. <br> - Explore storage classes and access control mechanisms. <br> - Study static website hosting on Amazon S3. | 12/10/2026 | 12/10/2026 | [Amazon S3](https://000057.awsfcaj.com/) |
-| Tue | **Relational Databases with Amazon RDS** <br> - Explore Amazon RDS functionality and supported database engines. <br> - Study the process of launching and configuring DB instances. <br> - Explore database connectivity, security, and management. <br> - Learn about database backup and recovery mechanisms. | 13/10/2026 | 13/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/) |
-| Wed | **Database Schema Conversion with AWS SCT** <br> - Differentiate homogeneous and heterogeneous database migrations. <br> - Explore source and target database connections. <br> - Study database compatibility assessment methods. <br> - Explore the process of converting schemas and database objects. | 14/10/2026 | 14/10/2026 | [AWS DMS and SCT](https://000043.awsfcaj.com/) |
-| Thu | **Database Migration with AWS DMS** <br> - Explore Replication Instances, Source Endpoints, and Target Endpoints. <br> - Study Database Migration Task configuration. <br> - Differentiate Full Load and Change Data Capture (CDC). <br> - Explore migration progress monitoring and post-migration data validation. | 15/10/2026 | 15/10/2026 | [AWS DMS and SCT](https://000043.awsfcaj.com/) |
-| Fri | **Advanced Storage Solutions on AWS** <br> - Explore hybrid storage solutions using File Gateway. <br> - Study Amazon FSx for Windows File Server and its use cases. <br> - Compare object storage and file storage models. <br> - Review storage, database, and data migration knowledge. <br> - Explore resource cleanup procedures to minimize unnecessary costs. | 16/10/2026 | 16/10/2026 | [File Storage Gateway](https://000024.awsfcaj.com/) <br> [Amazon FSx](https://000025.awsfcaj.com/) |
+| Monday | **Identifying resources and costs** <br> - Compare Lightsail and EC2 in terms of configuration, cost and management. <br> - Learn how to tag resources, create resource groups and track the budget for each group. | 19/10/2026 | 19/10/2026 | [Amazon Lightsail](https://000045.awsfcaj.com/) <br> [Tag and AWS Resource Groups](https://000027.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
+| Tuesday | **System monitoring with Amazon CloudWatch** <br> - Review metrics, logs and alarms. <br> - Study how to monitor EC2 performance metrics. <br> - Learn how to set alerts when resource usage exceeds a threshold. <br> - Examine how monitoring helps detect and resolve incidents. | 20/10/2026 | 20/10/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/) |
+| Wednesday | **Monitoring and analyzing system activity** <br> - Explore how Amazon CloudWatch and Grafana visualize system metrics. <br> - Study how to build dashboards for resource monitoring. <br> - Learn how to monitor logs and metrics for serverless applications. <br> - Examine how AWS X-Ray traces requests and helps identify bottlenecks. | 21/10/2026 | 21/10/2026 | [CloudWatch and Grafana](https://000029.awsfcaj.com/) <br> [CloudWatch and X-Ray](https://000085.awsfcaj.com/) |
+| Thursday | **Adjusting capacity to demand** <br> - Study launch templates, Auto Scaling groups and policies for increasing or decreasing the number of EC2 instances. <br> - Relate scaling requirements to traffic routing and application health checks in Route 53. | 22/10/2026 | 22/10/2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) <br> [Amazon Route 53](https://000010.awsfcaj.com/) <br> [Highly Available Web Application](https://000021.awsfcaj.com/) |
+| Friday | **Balancing storage and recovery costs** <br> - Compare S3 storage classes by access frequency. Review how to select data for backup and define retention periods in AWS Backup. <br> - Summarize costs to monitor in AWS Budgets and ways to identify unused resources. | 23/10/2026 | 23/10/2026 | [Amazon S3](https://000057.awsfcaj.com/) <br> [AWS Backup](https://000013.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
 
-### Achievements for Week 3:
+### Week 3 Outcomes:
 
-* **Data Storage with Amazon S3:**
-  * Understand object storage principles and data organization through Buckets and Objects.
-  * Differentiate storage classes according to usage requirements.
-  * Understand data security and access control mechanisms.
-  * Understand the process of hosting static websites on Amazon S3.
-
-* **Database Management with Amazon RDS:**
-  * Understand Amazon RDS functionality and common use cases.
-  * Understand the process of launching, configuring, and connecting to databases.
-  * Recognize the importance of database backup, recovery, and security.
-
-* **Database Schema Conversion:**
-  * Differentiate homogeneous and heterogeneous database migrations.
-  * Understand the role of AWS SCT in migration between database engines.
-  * Understand database compatibility assessment and schema conversion processes.
-
-* **Database Migration with AWS DMS:**
-  * Understand the architecture and fundamental components of AWS DMS.
-  * Differentiate Full Load and Change Data Capture (CDC).
-  * Understand migration monitoring and post-migration data validation methods.
-  * Recognize the importance of data integrity and minimizing system downtime.
-
-* **Advanced Storage Solutions:**
-  * Understand the role of File Gateway in hybrid storage architectures.
-  * Understand the functionality and use cases of Amazon FSx for Windows File Server.
-  * Differentiate object storage and file storage.
-  * Develop an understanding of storage service selection based on system requirements, security, and costs.
+* **Monitoring:** I learned to distinguish metrics, logs and alarms and to combine CloudWatch, Grafana and X-Ray when analyzing application behavior.
+* **Resources:** I learned how Auto Scaling adjusts capacity to demand and how tags help organize resources.
+* **Costs:** I learned how to select storage classes, track budgets and plan backups. Relevant LostLink metrics include Lambda invocations, errors and execution duration.
 
 ### References
 
-* [First Cloud Journey](https://cloudjourney.awsfcaj.com/)
-* [Amazon Simple Storage Service](https://000057.awsfcaj.com/)
-* [Amazon Relational Database Service](https://000005.awsfcaj.com/)
-* [Database Migration with AWS DMS and SCT](https://000043.awsfcaj.com/)
-* [File Storage Gateway](https://000024.awsfcaj.com/)
-* [Amazon FSx for Windows File Server](https://000025.awsfcaj.com/)
+* [Amazon Lightsail](https://000045.awsfcaj.com/)
+* [Tag and AWS Resource Groups](https://000027.awsfcaj.com/)
+* [AWS Budgets](https://000007.awsfcaj.com/)
+* [Amazon CloudWatch](https://000008.awsfcaj.com/)
+* [CloudWatch and Grafana](https://000029.awsfcaj.com/)
+* [CloudWatch and X-Ray](https://000085.awsfcaj.com/)
+* [EC2 Auto Scaling](https://000006.awsfcaj.com/)
+* [Amazon Route 53](https://000010.awsfcaj.com/)
+* [Highly Available Web Application](https://000021.awsfcaj.com/)
+* [Amazon S3](https://000057.awsfcaj.com/)
+* [AWS Backup](https://000013.awsfcaj.com/)
+* [LostLink Monitoring and Testing](../../5-workshop/5.9-monitoring-and-testing/)
+* [AWS Systems Manager](https://000031.awsfcaj.com/)
+* [Session Manager](https://000058.awsfcaj.com/)
+* [AWS Security Hub](https://000018.awsfcaj.com/)

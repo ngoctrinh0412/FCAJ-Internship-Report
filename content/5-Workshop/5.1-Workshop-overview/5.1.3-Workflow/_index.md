@@ -17,17 +17,7 @@ pre: "<b>5.1.3. </b>"
 
 1. Supply a description or image.
 2. The backend searches similar reports and ranks results using contextual, spatial and temporal information.
-3. When a suitable candidate is found, the intended notification flow informs relevant users; WebSocket is covered in section 5.8.
-4. Users verify the item; similarity alone does not prove ownership.
+3. When a suitable candidate is found, the intended notification flow informs relevant users; WebSocket is covered in section [5.7.1](../../5.7-api-gateway/5.7.1-api-gateway/#websocket).
+4. Users verify the item and follow the recovery process. Similarity alone does not prove ownership.
 
-These are intended business workflows, not evidence of a working automated notification channel.
-
-### Evidence screenshots to add
-
-> **Insert screenshot: System workflows — evidence 1**
-
-<!-- ![System workflows — evidence 1](/images/5-workshop/5.1.3/evidence-01.png) -->
-
-> **Insert screenshot: System workflows — evidence 2**
-
-<!-- ![System workflows — evidence 2](/images/5-workshop/5.1.3/evidence-02.png) -->
+To test the complete workflow, follow an image from upload through AI processing and storage of the match. Check the WebSocket connection and confirm that the intended user receives the notification.

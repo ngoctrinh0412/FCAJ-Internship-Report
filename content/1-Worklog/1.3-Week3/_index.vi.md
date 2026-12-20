@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 3"
-date: 2026-10-12
+date: 2026-10-19
 weight: 3
 chapter: false
 pre: " <b> 1.3. </b> "
@@ -8,58 +8,42 @@ pre: " <b> 1.3. </b> "
 
 ### Mục tiêu tuần 3:
 
-* Tìm hiểu các dịch vụ lưu trữ và cơ sở dữ liệu trên nền tảng AWS.
-* Nắm được cách tổ chức, quản lý và bảo mật dữ liệu trên Amazon S3.
-* Tìm hiểu cách triển khai và quản lý cơ sở dữ liệu quan hệ bằng Amazon RDS.
-* Nghiên cứu phương pháp chuyển đổi cấu trúc cơ sở dữ liệu bằng AWS Schema Conversion Tool (SCT).
-* Tìm hiểu quy trình di chuyển cơ sở dữ liệu bằng AWS Database Migration Service (DMS).
-* Tiếp cận các giải pháp lưu trữ kết hợp và lưu trữ tệp trên AWS.
+**Optimize – Tối ưu hiệu suất, tài nguyên và chi phí**
+
+* Xác định tài nguyên cần theo dõi và phân nhóm chúng theo ứng dụng hoặc môi trường.
+* Đọc nhật ký và chỉ số để nhận biết vấn đề hiệu suất trước khi thay đổi cấu hình.
+* Cân nhắc chi phí, khả năng mở rộng và yêu cầu khôi phục dữ liệu.
 
 ### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | **Lưu trữ dữ liệu với Amazon S3** <br> - Tìm hiểu Amazon S3, Bucket và Object. <br> - Nghiên cứu cách tổ chức và quản lý dữ liệu trên S3. <br> - Tìm hiểu các lớp lưu trữ và cơ chế kiểm soát quyền truy cập. <br> - Nghiên cứu cách triển khai website tĩnh trên Amazon S3. | 12/10/2026 | 12/10/2026 | [Amazon S3](https://000057.awsfcaj.com/) |
-| 3 | **Cơ sở dữ liệu quan hệ với Amazon RDS** <br> - Tìm hiểu chức năng và các hệ quản trị cơ sở dữ liệu được Amazon RDS hỗ trợ. <br> - Nghiên cứu quy trình khởi tạo và cấu hình DB Instance. <br> - Tìm hiểu cách kết nối, bảo mật và quản lý cơ sở dữ liệu. <br> - Tìm hiểu cơ chế sao lưu và phục hồi dữ liệu trên Amazon RDS. | 13/10/2026 | 13/10/2026 | [Amazon RDS](https://000005.awsfcaj.com/) |
-| 4 | **Chuyển đổi cấu trúc cơ sở dữ liệu bằng AWS SCT** <br> - Phân biệt di chuyển cơ sở dữ liệu đồng nhất và không đồng nhất. <br> - Tìm hiểu cách kết nối cơ sở dữ liệu nguồn và đích. <br> - Nghiên cứu phương pháp đánh giá khả năng tương thích giữa các hệ quản trị cơ sở dữ liệu. <br> - Tìm hiểu quy trình chuyển đổi schema và các đối tượng cơ sở dữ liệu. | 14/10/2026 | 14/10/2026 | [AWS DMS và SCT](https://000043.awsfcaj.com/) |
-| 5 | **Di chuyển dữ liệu bằng AWS DMS** <br> - Tìm hiểu Replication Instance, Source Endpoint và Target Endpoint. <br> - Nghiên cứu cách cấu hình Database Migration Task. <br> - Phân biệt cơ chế Full Load và Change Data Capture (CDC). <br> - Tìm hiểu cách theo dõi tiến độ và kiểm tra tính toàn vẹn của dữ liệu sau di chuyển. | 15/10/2026 | 15/10/2026 | [AWS DMS và SCT](https://000043.awsfcaj.com/) |
-| 6 | **Các giải pháp lưu trữ nâng cao trên AWS** <br> - Tìm hiểu giải pháp lưu trữ kết hợp giữa hệ thống nội bộ và AWS bằng File Gateway. <br> - Nghiên cứu Amazon FSx for Windows File Server và các trường hợp sử dụng. <br> - So sánh các mô hình lưu trữ đối tượng và lưu trữ tệp. <br> - Tổng hợp kiến thức về lưu trữ, cơ sở dữ liệu và di chuyển dữ liệu. <br> - Tìm hiểu cách dọn dẹp tài nguyên nhằm hạn chế chi phí phát sinh. | 16/10/2026 | 16/10/2026 | [File Storage Gateway](https://000024.awsfcaj.com/) <br> [Amazon FSx](https://000025.awsfcaj.com/) |
+| 2 | **Xác định tài nguyên và chi phí** <br> - So sánh Lightsail với EC2 về cấu hình, chi phí và cách quản lý. <br> - Tìm hiểu cách gắn thẻ, tạo Resource Groups và theo dõi ngân sách của từng nhóm tài nguyên. | 19/10/2026 | 19/10/2026 | [Amazon Lightsail](https://000045.awsfcaj.com/) <br> [Tag và AWS Resource Groups](https://000027.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
+| 3 | **Giám sát hệ thống với Amazon CloudWatch** <br> - Tìm hiểu các thành phần Metrics, Logs và Alarms. <br> - Nghiên cứu cách theo dõi các chỉ số hoạt động của EC2. <br> - Tìm hiểu cách thiết lập cảnh báo khi tài nguyên vượt ngưỡng cho phép. <br> - Nghiên cứu vai trò của giám sát trong việc phát hiện và xử lý sự cố. | 20/10/2026 | 20/10/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/) |
+| 4 | **Giám sát và phân tích hoạt động hệ thống** <br> - Tìm hiểu cách kết hợp Amazon CloudWatch và Grafana để trực quan hóa các chỉ số hệ thống. <br> - Nghiên cứu cách xây dựng Dashboard phục vụ giám sát tài nguyên. <br> - Tìm hiểu cách theo dõi nhật ký và chỉ số hoạt động của ứng dụng Serverless. <br> - Nghiên cứu vai trò của AWS X-Ray trong việc theo dõi luồng xử lý yêu cầu và xác định điểm nghẽn. | 21/10/2026 | 21/10/2026 | [CloudWatch và Grafana](https://000029.awsfcaj.com/) <br> [CloudWatch và X-Ray](https://000085.awsfcaj.com/) |
+| 5 | **Điều chỉnh công suất theo tải** <br> - Nghiên cứu Launch Template, Auto Scaling Group và chính sách tăng, giảm số lượng EC2 Instance. <br> - Đối chiếu nhu cầu mở rộng với cách phân phối lưu lượng và kiểm tra tình trạng ứng dụng qua Route 53. | 22/10/2026 | 22/10/2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) <br> [Amazon Route 53](https://000010.awsfcaj.com/) <br> [Highly Available Web Application](https://000021.awsfcaj.com/) |
+| 6 | **Cân đối chi phí lưu trữ và khôi phục** <br> - So sánh lớp lưu trữ S3 theo tần suất truy cập. Xem cách xác định dữ liệu cần sao lưu và thời gian lưu bản sao trong AWS Backup. <br> - Tổng hợp các khoản cần theo dõi trong AWS Budgets và cách rà soát tài nguyên không còn sử dụng. | 23/10/2026 | 23/10/2026 | [Amazon S3](https://000057.awsfcaj.com/) <br> [AWS Backup](https://000013.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 3:
 
-* **Lưu trữ dữ liệu trên Amazon S3:**
-  * Hiểu nguyên lý lưu trữ đối tượng và cách tổ chức dữ liệu thông qua Bucket và Object.
-  * Phân biệt được các lớp lưu trữ phù hợp với nhu cầu sử dụng.
-  * Hiểu các phương pháp kiểm soát quyền truy cập và bảo mật dữ liệu.
-  * Nắm được quy trình triển khai website tĩnh trên Amazon S3.
-
-* **Quản lý cơ sở dữ liệu với Amazon RDS:**
-  * Hiểu chức năng và các trường hợp sử dụng Amazon RDS.
-  * Nắm được quy trình khởi tạo, cấu hình và kết nối cơ sở dữ liệu.
-  * Hiểu vai trò của cơ chế sao lưu, phục hồi và bảo mật cơ sở dữ liệu.
-
-* **Chuyển đổi cấu trúc cơ sở dữ liệu:**
-  * Phân biệt được di chuyển cơ sở dữ liệu đồng nhất và không đồng nhất.
-  * Hiểu vai trò của AWS SCT trong quá trình chuyển đổi giữa các hệ quản trị cơ sở dữ liệu.
-  * Nắm được phương pháp đánh giá khả năng tương thích và chuyển đổi schema.
-
-* **Di chuyển dữ liệu với AWS DMS:**
-  * Hiểu kiến trúc và các thành phần cơ bản của AWS DMS.
-  * Phân biệt được Full Load và Change Data Capture (CDC).
-  * Nắm được phương pháp theo dõi tiến độ và xác thực dữ liệu sau di chuyển.
-  * Nhận thức được tầm quan trọng của tính toàn vẹn dữ liệu và việc hạn chế thời gian gián đoạn hệ thống.
-
-* **Các giải pháp lưu trữ nâng cao:**
-  * Hiểu vai trò của File Gateway trong mô hình lưu trữ kết hợp.
-  * Nắm được chức năng và các trường hợp sử dụng Amazon FSx for Windows File Server.
-  * Phân biệt được lưu trữ đối tượng và lưu trữ tệp.
-  * Hình thành tư duy lựa chọn dịch vụ lưu trữ dựa trên yêu cầu hệ thống, bảo mật và chi phí.
+* **Giám sát:** Phân biệt được Metrics, Logs và Alarms. Hiểu cách kết hợp CloudWatch, Grafana và X-Ray khi phân tích hoạt động của ứng dụng.
+* **Tài nguyên:** Hiểu vai trò của Auto Scaling trong điều chỉnh công suất theo tải và cách dùng thẻ để quản lý tài nguyên.
+* **Chi phí:** Nắm được các tiêu chí lựa chọn lớp lưu trữ, theo dõi ngân sách và sao lưu. Với LostLink, các chỉ số cần chú ý gồm số lần gọi Lambda, lỗi và thời gian thực thi.
 
 ### Tài liệu tham khảo
 
-* [First Cloud Journey](https://cloudjourney.awsfcaj.com/)
-* [Amazon Simple Storage Service](https://000057.awsfcaj.com/)
-* [Amazon Relational Database Service](https://000005.awsfcaj.com/)
-* [Database Migration with AWS DMS and SCT](https://000043.awsfcaj.com/)
-* [File Storage Gateway](https://000024.awsfcaj.com/)
-* [Amazon FSx for Windows File Server](https://000025.awsfcaj.com/)
+* [Amazon Lightsail](https://000045.awsfcaj.com/)
+* [Tag và AWS Resource Groups](https://000027.awsfcaj.com/)
+* [AWS Budgets](https://000007.awsfcaj.com/)
+* [Amazon CloudWatch](https://000008.awsfcaj.com/)
+* [CloudWatch và Grafana](https://000029.awsfcaj.com/)
+* [CloudWatch và X-Ray](https://000085.awsfcaj.com/)
+* [EC2 Auto Scaling](https://000006.awsfcaj.com/)
+* [Amazon Route 53](https://000010.awsfcaj.com/)
+* [Highly Available Web Application](https://000021.awsfcaj.com/)
+* [Amazon S3](https://000057.awsfcaj.com/)
+* [AWS Backup](https://000013.awsfcaj.com/)
+* [Giám sát và kiểm thử LostLink](../../5-workshop/5.9-monitoring-and-testing/)
+* [AWS Systems Manager](https://000031.awsfcaj.com/)
+* [Session Manager](https://000058.awsfcaj.com/)
+* [AWS Security Hub](https://000018.awsfcaj.com/)

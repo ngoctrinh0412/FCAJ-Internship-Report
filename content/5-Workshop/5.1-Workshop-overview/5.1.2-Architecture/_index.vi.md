@@ -5,27 +5,21 @@ chapter: false
 pre: "<b>5.1.2. </b>"
 ---
 
+![Kiến trúc mục tiêu LostLink trên AWS](../../../../images/2-Proposal/lostlink-architecture.png)
+
 ### Kiến trúc mục tiêu
 
-| Thành phần | Vai trò |
-| --- | --- |
-| AWS Amplify | Hosting giao diện React |
-| Amazon Cognito | Đăng ký, đăng nhập, cấp token |
-| Amazon API Gateway | HTTP API; WebSocket phục vụ thông báo theo thiết kế bổ sung |
-| AWS Lambda | Xử lý Backend, AI và tìm kiếm |
-| Amazon S3 | Lưu ảnh |
-| Amazon DynamoDB | Lưu báo cáo LOST/FOUND |
-| DynamoDB Streams | Kích hoạt xử lý thay đổi dữ liệu |
-| Amazon Bedrock | Phân tích hình ảnh và xử lý AI |
-| Vector storage | Tìm kiếm tương đồng; S3 Vectors là lựa chọn thiết kế ban đầu |
-| AWS IAM, CloudWatch, Budgets | Phân quyền, giám sát và chi phí |
+Trong kiến trúc Serverless của LostLink, frontend gửi yêu cầu đến Amazon API Gateway (HTTP API), sau đó API Gateway chuyển tiếp yêu cầu đến AWS Lambda để xử lý nghiệp vụ. Lambda truy cập các tài nguyên thông qua IAM Execution Role. Khi dữ liệu trong Amazon DynamoDB thay đổi, DynamoDB Streams kích hoạt các Lambda xử lý AI, kết hợp Amazon Bedrock và Amazon S3 Vectors để phân tích hình ảnh, tạo embedding, tìm kiếm tương đồng và tự động đối sánh các bài đăng LOST và FOUND. Kết quả đối sánh được lưu vào DynamoDB, đồng thời thông báo được gửi đến người dùng theo thời gian thực thông qua Amazon API Gateway (WebSocket API).
 
-Frontend gọi HTTP API, API chuyển yêu cầu đến Lambda, Lambda truy cập tài nguyên lưu trữ qua Execution Role. Khi dữ liệu được thay đổi, luồng xử lý AI dự kiến nhận sự kiện, phân tích và đối sánh. WebSocket là phần bổ sung cho luồng thông báo; cần xác minh cấu hình thật trước khi chốt sơ đồ.
+Xem [vai trò của từng dịch vụ](../5.1.4-aws-services/) và [luồng xử lý báo cáo](../5.1.3-workflow/).
 
-Không xem sơ đồ mục tiêu là bằng chứng hệ thống đã chạy hoàn chỉnh.
+### AWS Region triển khai
 
-### Hình ảnh minh chứng cần bổ sung
+- **Asia Pacific (Sydney) – `ap-southeast-2`:** Triển khai các tài nguyên chính của hệ thống, bao gồm Amazon S3, Amazon DynamoDB, AWS Lambda, Amazon Cognito, Amazon API Gateway, Amazon S3 Vectors, AWS Amplify và Amazon CloudWatch.
+- **US East (N. Virginia) – `us-east-1`:** Endpoint Amazon Bedrock phục vụ phân tích hình ảnh và tạo vector embedding bằng Nova Lite và Nova Multimodal Embeddings.
 
-> **Chèn hình: Kiến trúc AWS tổng thể của LostLink**
+AWS IAM hoạt động ở phạm vi toàn cục (Global), trong khi AWS Budgets quản lý ngân sách ở cấp tài khoản (Account-level).
 
-<!-- ![Kiến trúc AWS tổng thể của LostLink](/images/5-workshop/5.1.2/evidence-01.png) -->
+Đăng nhập AWS Management Console. Trong danh sách Region, chọn **Asia Pacific (Sydney)** và xác nhận mã `ap-southeast-2`.
+
+![Lựa chọn AWS Region Sydney](../../../../images/5-workshop/5.1.2/evidence-01.png)

@@ -1,0 +1,13 @@
+---
+title: "Configure IAM roles and policies"
+weight: 3
+chapter: false
+pre: "<b>5.3. </b>"
+---
+
+Use a common procedure for policies, roles and IAM groups; vary only resource-specific settings.
+
+### Contents
+
+1. [Create and configure IAM execution roles](5.3.1-execution-roles/)
+2. [Create an IAM user group](5.3.2-user-group/)

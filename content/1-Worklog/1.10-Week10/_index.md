@@ -1,6 +1,6 @@
 ---
 title: "Week 10 Worklog"
-date: 2026-11-30
+date: 2026-12-07
 weight: 10
 chapter: false
 pre: " <b> 1.10. </b> "
@@ -8,25 +8,22 @@ pre: " <b> 1.10. </b> "
 
 ### Week 10 Objectives
 
-* Research and configure AWS services according to assigned responsibilities in the LostLink project.
-* Explore source code management and deployment automation using AWS CodeCommit and AWS CodeBuild.
-* Study AWS services supporting infrastructure, security, and user authentication.
-* Coordinate with team members to prepare Workshop content.
+**Solution Evaluation and Refinement**
 
-### Tasks to Be Completed This Week
+* Review the LostLink architecture in light of team feedback and refine the infrastructure deployment plan.
+* Clarify how to deploy the frontend from GitHub and coordinate authentication and authorization across AWS services.
+
+### Tasks for the Week
 
 | Day | Tasks | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| Monday | - Research AWS services according to individual responsibilities.<br>- Explore AWS CodeCommit, Git repositories, and source code version control.<br>- Identify source code management requirements for LostLink. | 30/11/2026 | 30/11/2026 | [AWS CodeCommit](https://docs.aws.amazon.com/codecommit/) |
-| Tuesday | - Explore AWS CodeBuild, Build Projects, Build Environments, and Buildspec files.<br>- Study automated application build and testing workflows.<br>- Understand the role of IAM in the build process. | 01/12/2026 | 01/12/2026 | [AWS CodeBuild](https://docs.aws.amazon.com/codebuild/) |
-| Wednesday | - Study the integration of source code management and deployment automation.<br>- Evaluate the suitability of CodeCommit and CodeBuild for LostLink.<br>- Consider access permissions, security, and cost requirements. | 02/12/2026 | 02/12/2026 | [AWS CI/CD](https://000017.awsfcaj.com/), [AWS IAM](https://docs.aws.amazon.com/iam/) |
-| Thursday | - Research and configure AWS infrastructure components according to assigned responsibilities.<br>- Explore IAM Roles, Amazon Cognito, AWS Lambda, Amazon API Gateway, and Amazon CloudWatch.<br>- Identify integration approaches between services. | 03/12/2026 | 03/12/2026 | [Amazon Cognito](https://docs.aws.amazon.com/cognito/), [AWS Lambda](https://docs.aws.amazon.com/lambda/) |
-| Friday | - Discuss research and implementation progress with team members.<br>- Consolidate technical issues requiring further attention.<br>- Prepare documentation, screenshots, and configuration procedures for the Workshop. | 04/12/2026 | 04/12/2026 | [AWS Documentation](https://docs.aws.amazon.com/) |
+| Monday | - Review feedback on the LostLink proposal and examine the architecture diagram with the team.<br>- Identify changes needed in application deployment, authentication and service connectivity. | 07/12/2026 | 07/12/2026 | [LostLink Architecture](../../5-workshop/5.1-workshop-overview/5.1.2-architecture/) |
+| Tuesday | - Evaluate GitHub Actions as an alternative to AWS CodeCommit and AWS CodeBuild.<br>- Study how source changes trigger workflows and how workflows authenticate to AWS through OIDC. | 08/12/2026 | 08/12/2026 | [GitHub Actions](https://docs.github.com/en/actions), [GitHub Actions and AWS OIDC](https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-amazon-web-services) |
+| Wednesday | - Explore how to connect a GitHub repository to AWS Amplify.<br>- Study and configure user authentication in Amazon Cognito using a user pool, app client and domain. | 09/12/2026 | 09/12/2026 | [AWS Amplify Gen 3](../../5-workshop/5.8-frontend/5.8.4-amplify/), [Amazon Cognito](../../5-workshop/5.4-cognito/) |
+| Thursday | - Set up frontend deployment on AWS Amplify Gen 3 with a direct GitHub connection and enable **Deploy on push** for the `main` branch.<br>- Coordinate with the frontend and backend team members to configure Cognito settings and the HTTP API and WebSocket API endpoints. | 10/12/2026 | 10/12/2026 | [AWS Amplify Gen 3](../../5-workshop/5.8-frontend/5.8.4-amplify/), [Frontend and Backend Connectivity](../../5-workshop/5.8-frontend/5.8.2-connect-services/) |
+| Friday | - Review IAM roles, policies attached to Lambda execution roles and Cognito sign-in and sign-out redirects.<br>- Work with the team to check how the frontend sends JWTs to protected HTTP APIs through API Gateway and finalize the infrastructure deployment plan. | 11/12/2026 | 11/12/2026 | [IAM Execution Roles](../../5-workshop/5.3-iam/), [Callback URL and Logout URL](../../5-workshop/5.4-cognito/5.4.4-callback-logout/), [Authentication and CORS](../../5-workshop/5.7-api-gateway/5.7.2-authentication-cors/) |
 
-### Achievements
+### Outcomes
 
-* Understood the roles and operating principles of AWS CodeCommit and AWS CodeBuild in CI/CD workflows.
-* Identified the components required for source code management, automated builds, and application deployment.
-* Strengthened knowledge of IAM, user authentication, APIs, and AWS system monitoring.
-* Identified technical requirements and areas requiring further improvement in LostLink.
-* Prepared research materials and documentation for the team Workshop.
+* I evaluated GitHub Actions during the research phase. LostLink uses AWS Amplify Gen 3 to build and deploy automatically when changes are pushed to the `main` branch on GitHub.
+* I reviewed service permissions and worked with the team to identify the settings that need to match across Cognito, API Gateway and the frontend.

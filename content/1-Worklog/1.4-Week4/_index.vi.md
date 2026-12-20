@@ -1,6 +1,6 @@
 ---
 title: "Worklog Tuần 4"
-date: 2026-10-19
+date: 2026-10-26
 weight: 4
 chapter: false
 pre: " <b> 1.4. </b> "
@@ -8,57 +8,46 @@ pre: " <b> 1.4. </b> "
 
 ### Mục tiêu tuần 4:
 
-* Tìm hiểu các giải pháp triển khai và vận hành ứng dụng trên nền tảng AWS.
-* Nghiên cứu cơ chế tự động mở rộng tài nguyên nhằm đáp ứng nhu cầu sử dụng.
-* Tìm hiểu phương pháp giám sát tài nguyên và phát hiện sự cố bằng Amazon CloudWatch.
-* Nắm được các khái niệm cơ bản về quản lý DNS với Amazon Route 53.
-* Tìm hiểu kiến trúc ứng dụng web có tính sẵn sàng cao.
-* Nghiên cứu các giải pháp sao lưu và khôi phục dữ liệu nhằm nâng cao độ tin cậy của hệ thống.
+**Modernize – Hiện đại hóa ứng dụng và kiến trúc Serverless**
+
+* Phân tích cách tách ứng dụng nguyên khối thành các dịch vụ theo chức năng nghiệp vụ.
+* Phân biệt luồng xử lý yêu cầu trực tiếp với luồng xử lý theo sự kiện.
+* Tìm hiểu cách kết nối giao diện, xác thực người dùng và lưu dữ liệu trong ứng dụng Serverless.
 
 ### Các công việc cần triển khai trong tuần này:
 
 | Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
-| 2 | **Triển khai ứng dụng với Amazon Lightsail** <br> - Tìm hiểu chức năng và các trường hợp sử dụng Amazon Lightsail. <br> - Nghiên cứu quy trình khởi tạo và cấu hình máy chủ. <br> - So sánh Amazon Lightsail và Amazon EC2 về khả năng quản lý, cấu hình và chi phí. | 19/10/2026 | 19/10/2026 | [Amazon Lightsail](https://000045.awsfcaj.com/) |
-| 3 | **Tự động mở rộng tài nguyên với EC2 Auto Scaling** <br> - Tìm hiểu nguyên lý hoạt động của Amazon EC2 Auto Scaling. <br> - Nghiên cứu Launch Template và Auto Scaling Group. <br> - Tìm hiểu các chính sách mở rộng và thu hẹp tài nguyên theo nhu cầu sử dụng. <br> - Nghiên cứu lợi ích của Auto Scaling đối với hiệu năng và chi phí hệ thống. | 20/10/2026 | 20/10/2026 | [EC2 Auto Scaling](https://000006.awsfcaj.com/) |
-| 4 | **Giám sát hệ thống với Amazon CloudWatch** <br> - Tìm hiểu các thành phần Metrics, Logs và Alarms. <br> - Nghiên cứu cách theo dõi các chỉ số hoạt động của EC2. <br> - Tìm hiểu cách thiết lập cảnh báo khi tài nguyên vượt ngưỡng cho phép. <br> - Nghiên cứu vai trò của giám sát trong việc phát hiện và xử lý sự cố. | 21/10/2026 | 21/10/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/) |
-| 5 | **Quản lý DNS và kiến trúc có tính sẵn sàng cao** <br> - Tìm hiểu chức năng của Amazon Route 53 trong quản lý DNS. <br> - Nghiên cứu mô hình tích hợp DNS giữa môi trường nội bộ và Amazon VPC. <br> - Tìm hiểu kiến trúc ứng dụng web triển khai trên nhiều Availability Zone. <br> - Nghiên cứu cách kết hợp Load Balancer và Auto Scaling để nâng cao tính sẵn sàng của hệ thống. | 22/10/2026 | 22/10/2026 | [Amazon Route 53](https://000010.awsfcaj.com/) <br> [Highly Available Web Application](https://000021.awsfcaj.com/) |
-| 6 | **Sao lưu và khôi phục dữ liệu với AWS Backup** <br> - Tìm hiểu chức năng và các thành phần cơ bản của AWS Backup. <br> - Nghiên cứu cách xây dựng kế hoạch sao lưu và chính sách lưu giữ dữ liệu. <br> - Tìm hiểu quy trình khôi phục tài nguyên từ bản sao lưu. <br> - Tổng hợp kiến thức về giám sát, khả năng mở rộng và độ tin cậy của hệ thống. | 23/10/2026 | 23/10/2026 | [AWS Backup](https://000013.awsfcaj.com/) |
+| 2 | **Hiện đại hóa ứng dụng và kiến trúc Microservices** <br> - Tìm hiểu đặc điểm và những hạn chế của kiến trúc Monolithic. <br> - Nghiên cứu quy trình di chuyển ứng dụng Java Spring Boot lên AWS. <br> - Tìm hiểu phương pháp phân tách ứng dụng thành các Microservices độc lập theo chức năng nghiệp vụ. <br> - Nghiên cứu cách tái cấu trúc dữ liệu và quy trình xử lý giữa các dịch vụ. | 26/10/2026 | 26/10/2026 | [Application Migrate Monolith](https://000050.awsfcaj.com/) <br> [Create a Microservice](https://000052.awsfcaj.com/) <br> [Data and Workflow Restructuring](https://000053.awsfcaj.com/) |
+| 3 | **Kiến trúc hướng sự kiện và điều phối quy trình nghiệp vụ** <br> - Phân biệt giao tiếp đồng bộ và bất đồng bộ giữa các Microservices. <br> - Tìm hiểu kiến trúc Event-driven Architecture. <br> - Nghiên cứu cơ chế hàng đợi thông điệp của Amazon SQS và mô hình Publish/Subscribe của Amazon SNS. <br> - Tìm hiểu AWS Step Functions và State Machine trong việc điều phối các tác vụ nghiệp vụ. | 27/10/2026 | 27/10/2026 | [Microservices Messaging and Eventing](https://000054.awsfcaj.com/) <br> [Order Processing with SQS and SNS](https://000083.awsfcaj.com/) <br> [AWS Step Functions](https://000047.awsfcaj.com/) |
+| 4 | **Xây dựng Backend Serverless và tích hợp API** <br> - Tìm hiểu nguyên lý hoạt động của kiến trúc Serverless. <br> - Nghiên cứu cách sử dụng AWS Lambda để tương tác với Amazon S3 và Amazon DynamoDB. <br> - Tìm hiểu cách xây dựng Backend API bằng Amazon API Gateway. <br> - Phân biệt REST API và GraphQL API. <br> - Tìm hiểu chức năng của AWS AppSync trong việc xây dựng API GraphQL. | 28/10/2026 | 28/10/2026 | [AWS Lambda](https://000022.awsfcaj.com/) <br> [Lambda with S3 and DynamoDB](https://000078.awsfcaj.com/) <br> [Frontend and API Gateway](https://000079.awsfcaj.com/) <br> [AWS AppSync](https://000086.awsfcaj.com/) |
+| 5 | **Xây dựng giao diện và xác thực người dùng** <br> - Tìm hiểu kiến trúc Single Page Application (SPA). <br> - Nghiên cứu phương pháp kết nối Frontend với Backend thông qua API Gateway. <br> - Tìm hiểu Amazon Cognito, User Pool và App Client. <br> - Nghiên cứu cơ chế đăng ký, đăng nhập và xác thực người dùng. <br> - Tìm hiểu cách tích hợp xác thực và kiểm soát quyền truy cập API. | 29/10/2026 | 29/10/2026 | [Single Page Application](https://000055.awsfcaj.com/) <br> [Frontend and API Gateway](https://000079.awsfcaj.com/) <br> [Amazon Cognito](https://000081.awsfcaj.com/) |
+| 6 | **Triển khai và tổng hợp kiến trúc ứng dụng Serverless** <br> - Tìm hiểu AWS Serverless Application Model (SAM). <br> - Nghiên cứu cấu trúc SAM Template và phương pháp khai báo tài nguyên. <br> - Tìm hiểu quy trình đóng gói, triển khai và cập nhật ứng dụng Serverless. <br> - Tổng hợp mối liên hệ giữa Lambda, API Gateway, Cognito, S3 và DynamoDB. <br> - Nghiên cứu các nguyên tắc lựa chọn kiến trúc phù hợp và dọn dẹp tài nguyên không sử dụng. | 30/10/2026 | 30/10/2026 | [AWS SAM](https://000080.awsfcaj.com/) <br> [AWS CloudFormation](https://000037.awsfcaj.com/) <br> [First Cloud Journey](https://cloudjourney.awsfcaj.com/) |
 
 ### Kết quả đạt được tuần 4:
 
-* **Triển khai và quản lý ứng dụng:**
-  * Hiểu chức năng và các trường hợp sử dụng Amazon Lightsail.
-  * Phân biệt được những đặc điểm cơ bản giữa Amazon Lightsail và Amazon EC2.
-  * Nắm được các tiêu chí lựa chọn dịch vụ điện toán phù hợp với nhu cầu triển khai ứng dụng.
-
-* **Khả năng mở rộng hệ thống:**
-  * Hiểu nguyên lý hoạt động của Amazon EC2 Auto Scaling.
-  * Nắm được vai trò của Launch Template và Auto Scaling Group.
-  * Hiểu cách điều chỉnh tài nguyên theo nhu cầu sử dụng nhằm cân bằng hiệu năng và chi phí.
-
-* **Giám sát và vận hành hệ thống:**
-  * Hiểu chức năng của Metrics, Logs và Alarms trong Amazon CloudWatch.
-  * Nắm được phương pháp theo dõi các chỉ số hoạt động của tài nguyên AWS.
-  * Nhận thức được tầm quan trọng của việc giám sát và cảnh báo sớm khi xảy ra sự cố.
-
-* **Quản lý DNS và tính sẵn sàng cao:**
-  * Hiểu vai trò của Amazon Route 53 trong quản lý DNS.
-  * Nắm được các nguyên tắc cơ bản khi triển khai ứng dụng trên nhiều Availability Zone.
-  * Hiểu cách kết hợp Load Balancer và Auto Scaling để nâng cao khả năng phục vụ của hệ thống.
-
-* **Sao lưu và khôi phục dữ liệu:**
-  * Hiểu chức năng và các thành phần cơ bản của AWS Backup.
-  * Nắm được phương pháp xây dựng kế hoạch sao lưu và khôi phục tài nguyên.
-  * Hình thành tư duy thiết kế hệ thống có khả năng mở rộng, độ tin cậy cao và hạn chế rủi ro mất dữ liệu.
+* **Kiến trúc:** Phân biệt được ứng dụng nguyên khối và microservices, giao tiếp đồng bộ và bất đồng bộ, hàng đợi SQS và mô hình phát hành, đăng ký của SNS.
+* **Backend:** Hiểu cách API Gateway chuyển yêu cầu đến Lambda và cách Lambda truy cập S3, DynamoDB. Trong thiết kế LostLink, ảnh và thông tin báo cáo được lưu riêng.
+* **Xác thực và triển khai:** Hiểu vai trò của Cognito User Pool, App Client và quyền truy cập API. Nắm được cấu trúc cơ bản của SAM Template và quy trình đóng gói ứng dụng.
 
 ### Tài liệu tham khảo
 
-* [First Cloud Journey - Explore AWS Services](https://cloudjourney.awsfcaj.com/)
-* [First Cloud Journey - Optimizing the System](https://cloudjourney.awsfcaj.com/)
-* [Amazon Lightsail](https://000045.awsfcaj.com/)
-* [Amazon EC2 Auto Scaling](https://000006.awsfcaj.com/)
-* [Amazon CloudWatch](https://000008.awsfcaj.com/)
-* [Amazon Route 53](https://000010.awsfcaj.com/)
-* [Highly Available Web Application](https://000021.awsfcaj.com/)
-* [AWS Backup](https://000013.awsfcaj.com/)
+* [Application Migrate Monolith](https://000050.awsfcaj.com/)
+* [Create a Microservice](https://000052.awsfcaj.com/)
+* [Data and Workflow Restructuring](https://000053.awsfcaj.com/)
+* [Microservices Messaging and Eventing](https://000054.awsfcaj.com/)
+* [Order Processing with SQS and SNS](https://000083.awsfcaj.com/)
+* [AWS Step Functions](https://000047.awsfcaj.com/)
+* [AWS Lambda](https://000022.awsfcaj.com/)
+* [Lambda with S3 and DynamoDB](https://000078.awsfcaj.com/)
+* [Frontend and API Gateway](https://000079.awsfcaj.com/)
+* [AWS AppSync](https://000086.awsfcaj.com/)
+* [Single Page Application](https://000055.awsfcaj.com/)
+* [Amazon Cognito](https://000081.awsfcaj.com/)
+* [AWS SAM](https://000080.awsfcaj.com/)
+* [AWS CloudFormation](https://000037.awsfcaj.com/)
+* [First Cloud Journey](https://cloudjourney.awsfcaj.com/)
+* [Cấu hình Lambda Functions](../../5-workshop/5.5-lambda/)
+* [AWS WAF](https://000026.awsfcaj.com/)
+* [SSL for Serverless Application](https://000082.awsfcaj.com/)
+* [IAM Execution Roles](../../5-workshop/5.3-iam/)

@@ -5,27 +5,23 @@ chapter: false
 pre: "<b>5.1.2. </b>"
 ---
 
+![LostLink target architecture on AWS](../../../images/2-Proposal/lostlink-architecture.png)
+
+[Download editable Draw.io diagram](../../../images/5-workshop/5.1.2/LostLink_AWS_Architecture.drawio)
+
 ### Target architecture
 
-| Component | Role |
-| --- | --- |
-| AWS Amplify | React hosting |
-| Amazon Cognito | Sign-up, sign-in and tokens |
-| Amazon API Gateway | HTTP API; proposed WebSocket notification channel |
-| AWS Lambda | Backend, AI and search processing |
-| Amazon S3 | Image storage |
-| Amazon DynamoDB | LOST/FOUND reports |
-| DynamoDB Streams | Change-triggered processing |
-| Amazon Bedrock | Image analysis and AI |
-| Vector storage | Similarity search; S3 Vectors was the original design choice |
-| AWS IAM, CloudWatch, Budgets | Access, monitoring and cost control |
+In the LostLink serverless design, the React frontend calls the HTTP API. Lambda uses an execution role to access storage. DynamoDB Streams triggers image analysis and matching with Amazon Bedrock and S3 Vectors. Matches are stored in DynamoDB. The design uses WebSocket for real-time notifications.
 
-The frontend calls the HTTP API, which invokes Lambda. Lambda accesses storage via an execution role. The intended AI pipeline consumes data-change events, analyzes reports and ranks potential matches. WebSocket configuration requires verification before finalizing the diagram.
+See [service roles](../5.1.4-aws-services/) and [report workflows](../5.1.3-workflow/).
 
-The target architecture is not proof of a fully operational deployment.
+### Deployment Regions
 
-### Evidence screenshots to add
+- **Asia Pacific (Sydney) – `ap-southeast-2`** is the main Region for S3, DynamoDB, Lambda, Cognito, API Gateway, S3 Vectors, Amplify and CloudWatch in the design.
+- **US East (N. Virginia) – `us-east-1`** is the Bedrock endpoint in the design for Nova Lite and Nova Multimodal Embeddings.
 
-> **Insert screenshot: Solution architecture — evidence 1**
+IAM is global and AWS Budgets operates at account level. The model access check alone does not establish which endpoint was deployed.
 
-<!-- ![Solution architecture — evidence 1](/images/5-workshop/5.1.2/evidence-01.png) -->
+Sign in to the AWS Management Console. Select **Asia Pacific (Sydney)** in the Region selector and confirm `ap-southeast-2`.
+
+![Sydney Region selection](../../../images/5-workshop/5.1.2/evidence-01.png)

@@ -14,4 +14,4 @@ LostLink – Intelligent Lost & Found Network using Multimodal AI on AWS helps c
 - Deploy the React interface and test business workflows, including match notifications if integrated.
 - Monitor operations and costs, then clean up resources.
 
-AI and WebSocket sections describe target implementation steps. Actual results require evidence.
+The AI and WebSocket sections describe the intended implementation. Test multimodal search, automatic matching and notifications separately.

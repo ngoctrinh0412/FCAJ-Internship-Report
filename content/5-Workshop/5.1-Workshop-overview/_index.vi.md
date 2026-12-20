@@ -5,8 +5,6 @@ chapter: false
 pre: "<b>5.1. </b>"
 ---
 
-Tìm hiểu bài toán, kiến trúc mục tiêu, luồng nghiệp vụ và vai trò các dịch vụ AWS trước khi thực hành.
-
 ### Nội dung
 
 1. [Giới thiệu LostLink](5.1.1-introduction/)

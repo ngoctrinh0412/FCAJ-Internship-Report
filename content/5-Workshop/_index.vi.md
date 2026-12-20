@@ -5,22 +5,32 @@ chapter: false
 pre: "<b>5. </b>"
 ---
 
-## LostLink – Intelligent Lost & Found Network using Multimodal AI on AWS
+## LostLink – Mạng lưới tìm kiếm đồ thất lạc thông minh ứng dụng AI đa phương thức trên AWS
 
-Workshop hướng dẫn triển khai LostLink trên AWS theo thứ tự phụ thuộc giữa các dịch vụ, từ chuẩn bị môi trường, tạo tài nguyên, phân quyền, xác thực, Lambda, AI đến API Gateway, WebSocket, Frontend, kiểm thử và dọn dẹp.
+### Tổng quan
 
-Các giá trị được ghi là lịch sử là thông tin từng được ghi nhận trong các trao đổi triển khai. Các mục chưa xác minh mô tả quy trình thực hành cần đối chiếu với tài nguyên/mã nguồn thực tế; không phải tuyên bố hệ thống đã hoàn thành. Không sao chép ID của môi trường cũ vào lab mới hoặc công khai thông tin nhạy cảm.
+Việc tìm kiếm đồ vật thất lạc bằng các phương pháp truyền thống thường gặp khó khăn do thông tin nằm rải rác ở nhiều nơi, khác biệt trong cách mô tả đồ vật và hạn chế trong việc kết nối người đánh mất với người nhặt được.
+
+Workshop hướng dẫn xây dựng LostLink – hệ thống tìm kiếm và kết nối đồ thất lạc thông minh trên AWS, ứng dụng trí tuệ nhân tạo đa phương thức (Multimodal AI) kết hợp kiến trúc Serverless. Hệ thống hướng tới hỗ trợ đăng tin LOST/FOUND, tìm kiếm bằng văn bản hoặc hình ảnh, tự động đối sánh và thông báo khi có kết quả phù hợp.
+
+### Mục tiêu
+
+- Chuẩn bị môi trường AWS tại Sydney và quản lý chi phí.
+- Thiết lập S3, DynamoDB, IAM và Cognito.
+- Triển khai Lambda, HTTP API và các chức năng Backend.
+- Tích hợp pipeline Multimodal AI, tìm kiếm và automatic matching.
+- Tích hợp WebSocket để gửi thông báo theo thời gian thực đến người dùng khi phát hiện kết quả đối sánh phù hợp.
+- Triển khai Frontend trên Amplify, kiểm thử, giám sát và dọn dẹp tài nguyên.
 
 ### Nội dung
 
 1. [Tổng quan hệ thống](5.1-workshop-overview/)
-2. [Chuẩn bị môi trường](5.2-prerequisites/)
-3. [Thiết lập tài nguyên lưu trữ và cơ sở dữ liệu](5.3-storage-and-database/)
-4. [Thiết lập IAM Roles và Policies](5.4-iam/)
-5. [Thiết lập xác thực người dùng với Amazon Cognito](5.5-cognito/)
-6. [Xây dựng AWS Lambda Functions](5.6-lambda/)
-7. [Xây dựng hệ thống Multimodal AI](5.7-multimodal-ai/)
-8. [Thiết lập Amazon API Gateway](5.8-api-gateway/)
-9. [Xây dựng và triển khai Frontend](5.9-frontend/)
-10. [Giám sát và kiểm thử hệ thống](5.10-monitoring-and-testing/)
-11. [Dọn dẹp tài nguyên](5.11-cleanup/)
+2. [Thiết lập tài nguyên lưu trữ và cơ sở dữ liệu](5.2-storage-and-database/)
+3. [Tạo và cấu hình IAM Execution Roles](5.3-iam/)
+4. [Thiết lập xác thực với Amazon Cognito](5.4-cognito/)
+5. [Tạo và cấu hình Lambda Functions](5.5-lambda/)
+6. [Xây dựng hệ thống Multimodal AI](5.6-multimodal-ai/)
+7. [Thiết lập Amazon API Gateway](5.7-api-gateway/)
+8. [Xây dựng và triển khai Frontend](5.8-frontend/)
+9. [Giám sát và kiểm thử hệ thống](5.9-monitoring-and-testing/)
+10. [Dọn dẹp tài nguyên](5.10-cleanup/)

@@ -175,4 +175,4 @@ Qua sự kiện, em có thêm định hướng nghiên cứu về Cloud Data Eng
 
 ![Event 2](../../../images/4-EventParticipated/Event2/05.jpg)
 *Hình 3. Hình ảnh lưu niệm tại sự kiện.*
-![Event 2](../../images/4-EventParticipated/Event2/01.png)
+![Event 2](../../../images/4-EventParticipated/Event2/01.png)

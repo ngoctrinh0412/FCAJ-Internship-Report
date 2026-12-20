@@ -1,6 +1,6 @@
 ---
 title: "Week 11 Worklog"
-date: 2026-12-07
+date: 2026-12-14
 weight: 11
 chapter: false
 pre: " <b> 1.11. </b> "
@@ -8,35 +8,27 @@ pre: " <b> 1.11. </b> "
 
 ### Week 11 Objectives
 
-* Receive feedback and evaluations on the LostLink project architecture.
-* Refine the technical solution based on identified requirements.
-* Transition the CI/CD approach from AWS CodeCommit and AWS CodeBuild to GitHub Actions.
-* Explore security, cost optimization, and deployment efficiency.
+**System Integration and Workshop Development**
 
-### Tasks to Be Completed This Week
+* Work with the team to integrate LostLink components and check the demo.
+* Update the architecture diagram, proposal and workshop documentation to reflect the AWS configuration within my Cloud & Infrastructure responsibilities.
+
+### Tasks for the Week
 
 | Day | Tasks | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |
-| Monday | - Receive evaluations and feedback on the LostLink project proposal.<br>- Identify areas requiring clarification, including architecture, Vector Search, post statuses, and notifications.<br>- Discuss improvement approaches with team members. | 07/12/2026 | 07/12/2026 | [AWS Well-Architected Framework](https://aws.amazon.com/architecture/well-architected/) |
-| Tuesday | - Reevaluate the use of AWS CodeCommit and AWS CodeBuild.<br>- Explore GitHub Actions as an alternative CI/CD solution.<br>- Study Workflows, Jobs, Steps, Triggers, and Runners. | 08/12/2026 | 08/12/2026 | [GitHub Actions](https://docs.github.com/en/actions) |
-| Wednesday | - Transition the source code management and deployment automation approach to GitHub Actions.<br>- Explore AWS authentication through OpenID Connect (OIDC) and IAM Roles.<br>- Consider least-privilege access in CI/CD workflows. | 09/12/2026 | 09/12/2026 | [GitHub Actions OIDC with AWS](https://docs.github.com/en/actions/security-for-github-actions/security-hardening-your-deployments/configuring-openid-connect-in-amazon-web-services) |
-| Thursday | - Review infrastructure, security, and system monitoring components.<br>- Coordinate with members responsible for APIs, Vector Search, and notifications to establish integration requirements.<br>- Evaluate access permissions and deployment costs. | 10/12/2026 | 10/12/2026 | [AWS IAM](https://docs.aws.amazon.com/iam/), [Amazon CloudWatch](https://docs.aws.amazon.com/cloudwatch/) |
-| Friday | - Review the updated architecture and changes based on received feedback.<br>- Consolidate technical documentation for system integration.<br>- Research Amazon Athena query cost optimization using Parquet and partitioning in preparation for an individual technical blog. | 11/12/2026 | 11/12/2026 | [Amazon Athena Data Optimization](https://docs.aws.amazon.com/athena/latest/ug/performance-tuning-data-optimization-techniques.html) |
+| Monday | - Integrate the team’s contributions and check the LostLink demo together.<br>- Review connections from the frontend hosted on Amplify to Cognito and API Gateway, along with the integrations between API Gateway and Lambda. | 14/12/2026 | 14/12/2026 | [Frontend and Backend Connectivity](../../5-workshop/5.8-frontend/5.8.2-connect-services/), [API Gateway Integration](../../5-workshop/5.7-api-gateway/5.7.1-api-gateway/) |
+| Tuesday | - Update the architecture diagram and annotate each service’s role. Identify Sydney (`ap-southeast-2`) as the primary Region and Northern Virginia (`us-east-1`) as the location of the Amazon Bedrock endpoint.<br>- Help finalize the proposal and review estimated costs for each service. | 15/12/2026 | 15/12/2026 | [LostLink Architecture](../../5-workshop/5.1-workshop-overview/5.1.2-architecture/), [AWS Pricing Calculator](https://calculator.aws/) |
+| Wednesday | - Compile the AWS settings for the Cloud & Infrastructure section of the workshop.<br>- Write instructions for creating IAM execution roles, attaching policies and configuring Amazon Cognito for sign-in and sign-out. | 16/12/2026 | 16/12/2026 | [IAM Execution Roles](../../5-workshop/5.3-iam/), [Amazon Cognito](../../5-workshop/5.4-cognito/) |
+| Thursday | - Refine the instructions for configuring Lambda, connecting API Gateway routes to Lambda and setting up authentication.<br>- Work with the team to verify deployed resources and compile information on CloudWatch Logs, metrics and access permissions. | 17/12/2026 | 17/12/2026 | [AWS Lambda](../../5-workshop/5.5-lambda/), [API Gateway](../../5-workshop/5.7-api-gateway/), [Monitoring and Testing](../../5-workshop/5.9-monitoring-and-testing/) |
+| Friday | - Consolidate the workshop materials and compare the AWS configuration with the architecture diagram and cost estimates.<br>- Prepare screenshots and review the workshop website’s content, links and structure.<br>- Compile the team’s integration, monitoring and testing notes, identifying areas where evidence is still missing. | 18/12/2026 | 18/12/2026 | [LostLink Workshop](../../5-workshop/), [Monitoring and Testing](../../5-workshop/5.9-monitoring-and-testing/) |
 
-### Team Project Collaboration
+### Team Collaboration
 
-After receiving feedback, the team refined the system components according to individual responsibilities:
+* **My responsibilities (Cloud & Infrastructure):** Review AWS settings, permissions and costs. Write the infrastructure deployment guide.
+* **Team collaboration:** Check integration points with the backend, AI and frontend team members while reviewing the demo and compiling documentation.
 
-* **Trinh:** Transition the CI/CD approach from AWS CodeCommit and AWS CodeBuild to GitHub Actions; review infrastructure and security requirements.
-* **Man:** Add post statuses to the API.
-* **HGiang:** Research and clarify the Vector Search problem.
-* **QDat:** Add notification functionality to the system.
+### Outcomes
 
-### Achievements
-
-* Identified areas requiring improvement in the LostLink architecture and functionality.
-* Transitioned the CI/CD approach to GitHub Actions.
-* Improved understanding of authentication between GitHub Actions and AWS through OIDC.
-* Established coordination requirements between infrastructure, Backend, AI, and Frontend components.
-* Strengthened knowledge of security, cost optimization, and deployment automation.
-* Prepared research content for an individual technical blog about Amazon Athena.
+* I updated the infrastructure details in the architecture diagram and compiled the configuration instructions for IAM, Cognito, Lambda and API Gateway.
+* I collected the team’s observations and compared them with the workshop documentation. Features without sufficient evidence still require testing and verification.

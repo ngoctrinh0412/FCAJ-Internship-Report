@@ -17,7 +17,7 @@ chapter: false
 
 &emsp; **Email:** 23133079@student.hcmute.edu.vn
 
-&emsp; **University:** Ho Chi Minh City University of Technology and Education
+&emsp; **University:** Ho Chi Minh City University of Technology and Engineering
 
 &emsp; **Faculty:** Information Technology
 
