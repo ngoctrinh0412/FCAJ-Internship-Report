@@ -13,7 +13,7 @@ pre: " <b> 1.10. </b> "
 * Review the LostLink architecture in light of team feedback and refine the infrastructure deployment plan.
 * Clarify how to deploy the frontend from GitHub and coordinate authentication and authorization across AWS services.
 
-### Tasks for the Week
+### Tasks Completed During the Week
 
 | Day | Tasks | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |

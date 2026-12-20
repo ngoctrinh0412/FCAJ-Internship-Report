@@ -14,9 +14,9 @@ pre: " <b> 1.6. </b> "
 * Learn how to organize data in S3, prepare it with AWS Glue and analyze it with Amazon Athena.
 * Distinguish data for analytical queries from operational data that requires event-driven updates.
 
-### Tasks for the Week:
+### Tasks Completed During the Week
 
-| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
 | Monday | **Organizing data in Amazon S3** <br> - Distinguish buckets, objects and storage classes. Review how to group files by dataset and control access. <br> - Relate these concepts to how LostLink separates uploaded images from images used for AI processing. | 09/11/2026 | 09/11/2026 | [Amazon S3](https://000057.awsfcaj.com/) <br> [LostLink’s Two S3 Buckets](../../5-workshop/5.2-storage-and-database/5.2.1-s3-bucket/) |
 | Tuesday | **Choosing a database** <br> - Review how to configure, connect to and back up a relational database in Amazon RDS. <br> - Compare storing report details in DynamoDB with storing image files in S3. Identify the required keys and query patterns. | 10/11/2026 | 10/11/2026 | [Amazon RDS](https://000005.awsfcaj.com/) <br> [LostLink DynamoDB Tables](../../5-workshop/5.2-storage-and-database/5.2.2-dynamodb/) <br> [Lambda with S3 and DynamoDB](https://000078.awsfcaj.com/) |

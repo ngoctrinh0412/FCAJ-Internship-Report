@@ -14,9 +14,9 @@ pre: " <b> 1.4. </b> "
 * Distinguish direct request handling from event-driven processing.
 * Study frontend connectivity, user authentication and data storage in serverless applications.
 
-### Tasks for the Week:
+### Tasks Completed During the Week
 
-| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
 | Monday | **Application modernization and microservices architecture** <br> - Examine the characteristics and limitations of monolithic architecture. <br> - Study the process of migrating a Java Spring Boot application to AWS. <br> - Learn how to separate an application into independent microservices by business function. <br> - Review how to restructure data and workflows across services. | 26/10/2026 | 26/10/2026 | [Application Migrate Monolith](https://000050.awsfcaj.com/) <br> [Create a Microservice](https://000052.awsfcaj.com/) <br> [Data and Workflow Restructuring](https://000053.awsfcaj.com/) |
 | Tuesday | **Event-driven architecture and business workflow orchestration** <br> - Distinguish synchronous from asynchronous communication between microservices. <br> - Study event-driven architecture. <br> - Compare Amazon SQS message queues with the Amazon SNS publish/subscribe model. <br> - Examine how AWS Step Functions uses state machines to coordinate business tasks. | 27/10/2026 | 27/10/2026 | [Microservices Messaging and Eventing](https://000054.awsfcaj.com/) <br> [Order Processing with SQS and SNS](https://000083.awsfcaj.com/) <br> [AWS Step Functions](https://000047.awsfcaj.com/) |

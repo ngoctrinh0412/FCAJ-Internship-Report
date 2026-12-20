@@ -35,3 +35,17 @@ LostLink uses nine DynamoDB tables in Sydney. Three have DynamoDB Streams enable
 | Table ARN / Region | Copy the ARN from the table details in `ap-southeast-2`. |
 
 Apply the settings for each table’s key schema and access patterns.
+
+### Deployment screenshots
+
+#### DynamoDB table configuration
+
+![DynamoDB table configuration](../../../images/5-workshop/5.2.2/dynamodb-create-table.png)
+
+#### Global secondary index configuration
+
+![Global secondary index configuration](../../../images/5-workshop/5.2.2/dynamodb-global-secondary-indexes.png)
+
+#### DynamoDB tables created for LostLink
+
+![DynamoDB tables created for LostLink](../../../images/5-workshop/5.2.2/dynamodb-tables-list.png)

@@ -38,15 +38,15 @@ Only remove resources created specifically for the LostLink workshop. Do not del
 - Select the deployed LostLink application.
 - Navigate to App settings → General settings.
 
-  ![Amplify app settings](/images/5-Workshop/5.10-Resource-cleanup/AmplifyScreen.png)
+  ![Amplify app settings](../../images/5-workshop/5.10-Resource-cleanup/AmplifyScreen.png)
 
 - Choose Delete app.
 
-  ![Delete the Amplify app](/images/5-Workshop/5.10-Resource-cleanup/DeleteAmplify.png)
+  ![Delete the Amplify app](../../images/5-workshop/5.10-Resource-cleanup/DeleteAmplify.png)
 
 - Confirm the deletion.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2018-59-20.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2018-59-20.png)
 
 ### 2. Delete Amazon API Gateway resources
 
@@ -57,18 +57,18 @@ Only remove resources created specifically for the LostLink workshop. Do not del
   - Admin HTTP API.
   - Notification WebSocket API.
 
-  ![LostLink APIs in the API Gateway console](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-01-41.png)
+  ![LostLink APIs in the API Gateway console](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-01-41.png)
 
 - Select each workshop-specific API.
 - Choose Actions → Delete.
 
-  ![API Gateway delete action](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-01-41.png)
+  ![API Gateway delete action](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-01-41.png)
 
 - Confirm the deletion.
 
-  ![API Gateway deletion confirmation](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-02-09.png)
+  ![API Gateway deletion confirmation](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-02-09.png)
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-03-15.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-03-15.png)
 
 ### 3. Remove triggers and event source mappings
 
@@ -80,13 +80,13 @@ Only remove resources created specifically for the LostLink workshop. Do not del
   - lost-link-ws-notification
 - Navigate to Configuration → Triggers.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-05-34.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-05-34.png)
 
 - Remove the DynamoDB Stream triggers associated with these functions.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-05-54.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-05-54.png)
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-06-10.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-06-10.png)
 
 - Review and remove workshop-specific S3 Event Notifications.
 
@@ -94,7 +94,7 @@ Only remove resources created specifically for the LostLink workshop. Do not del
 
 - Open the AWS Lambda Console.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-14-32.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-14-32.png)
 
 - Identify Lambda functions associated with LostLink.
 
@@ -112,15 +112,15 @@ These functions are responsible for:
 
 - Select workshop-specific Lambda functions using the lost-link- and lostlink-app- naming prefixes.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-15-23.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-15-23.png)
 
 - Choose Actions → Delete.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-15-43.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-15-43.png)
 
 - Confirm the deletion.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-16-26.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-16-26.png)
 
 ### 5. Delete Amazon DynamoDB tables
 
@@ -142,11 +142,11 @@ These functions are responsible for:
 
 - Select each table that is no longer required.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-18-10.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-18-10.png)
 
 - Choose Delete table.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-18-58.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-18-58.png)
 
 - Confirm the deletion.
 
@@ -157,19 +157,19 @@ These functions are responsible for:
 - Select the lost-link-vectors vector bucket.
 - Review the vector indexes created during the workshop.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-20-48.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-20-48.png)
 
 - Delete unused indexes associated with experiments and multimodal similarity search.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-21-20.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-21-20.png)
 
 - After removing all indexes, delete the vector bucket if it is dedicated exclusively to LostLink.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-24-02.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-24-02.png)
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-25-22.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-25-22.png)
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-25-53.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-25-53.png)
 
 ### 7. Delete Amazon S3 buckets
 
@@ -179,20 +179,20 @@ These functions are responsible for:
   - lostfound-app-images-143795941068
 - Select each bucket that is no longer required.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-26-50.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-26-50.png)
 
 - Choose Empty to remove its contents, including object versions if Versioning is enabled.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-10.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-10.png)
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-22.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-22.png)
 
 - Once the bucket is empty, choose Delete.
 - Enter the bucket name to confirm the deletion.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-58.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-27-58.png)
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-28-16.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-28-16.png)
 
 ### 8. Delete Amazon Cognito resources
 
@@ -200,7 +200,7 @@ These functions are responsible for:
 - Navigate to User pools.
 - Select lostlink-user-pool.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-33-10.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-33-10.png)
 
 - Review the App Clients, User Groups, and Lambda Triggers associated with LostLink.
 - Remove workshop-specific domain and Lambda Trigger configurations if necessary.
@@ -208,9 +208,9 @@ These functions are responsible for:
 - Disable Deletion protection if it is enabled and deletion has been authorized.
 - Confirm the deletion.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-33-56.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-33-56.png)
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-34-00.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-34-00.png)
 
 ### 9. Delete AWS IAM roles and policies
 
@@ -218,12 +218,12 @@ These functions are responsible for:
 - Navigate to Roles.
 - Identify dedicated IAM roles created for Lambda functions, API Gateway, data synchronization, and CI/CD.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-34-17.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-34-17.png)
 
 - Verify that the roles are no longer associated with active resources.
 - Delete unused roles and customer-managed policies created for the workshop.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-36-01.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-36-01.png)
 
 - Do not delete AWS-managed policies or shared IAM roles.
 
@@ -238,16 +238,16 @@ These functions are responsible for:
   - /aws/lambda/lost-link-ws-notification
   - /aws/lambda/lostlink-app-api
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-38-57.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-38-57.png)
 
 - Preserve any logs required for reporting and evaluation.
 - Choose Action → Delete log group.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-39-19.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-39-19.png)
 
 - Remove workshop-specific log groups, alarms, and dashboards that are no longer required.
 
-  ![](/images/5-Workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-39-46.png)
+  ![](../../images/5-workshop/5.10-Resource-cleanup/Screenshot%20From%202026-12-20%2019-39-46.png)
 
 ### 11. Verify remaining resources and costs
 

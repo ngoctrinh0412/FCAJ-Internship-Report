@@ -24,3 +24,9 @@ Check OAuth flows and scopes against the source and identify the application red
 | Allowed callback URLs | `http://localhost:5173/`, `https://lostlink-frontend.amplify.app/`, `https://oauth.pstmn.io/v1/callback` |
 | Allowed sign-out URLs | `http://localhost:5173/`, `https://lostlink-frontend.amplify.app/` |
 | OAuth flows, scopes | Authorization code grant with `openid` and `email` |
+
+### Deployment screenshots
+
+#### Callback and sign-out URL settings
+
+![Callback and sign-out URL settings](../../../images/5-workshop/5.4.4/cognito-callback-logout-urls.png)

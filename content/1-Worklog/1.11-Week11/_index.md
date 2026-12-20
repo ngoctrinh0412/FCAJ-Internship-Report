@@ -13,7 +13,7 @@ pre: " <b> 1.11. </b> "
 * Work with the team to integrate LostLink components and check the demo.
 * Update the architecture diagram, proposal and workshop documentation to reflect the AWS configuration within my Cloud & Infrastructure responsibilities.
 
-### Tasks for the Week
+### Tasks Completed During the Week
 
 | Day | Tasks | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |

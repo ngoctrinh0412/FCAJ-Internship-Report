@@ -14,9 +14,9 @@ pre: " <b> 1.4. </b> "
 * Phân biệt luồng xử lý yêu cầu trực tiếp với luồng xử lý theo sự kiện.
 * Tìm hiểu cách kết nối giao diện, xác thực người dùng và lưu dữ liệu trong ứng dụng Serverless.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc thực hiện trong tuần
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | **Hiện đại hóa ứng dụng và kiến trúc Microservices** <br> - Tìm hiểu đặc điểm và những hạn chế của kiến trúc Monolithic. <br> - Nghiên cứu quy trình di chuyển ứng dụng Java Spring Boot lên AWS. <br> - Tìm hiểu phương pháp phân tách ứng dụng thành các Microservices độc lập theo chức năng nghiệp vụ. <br> - Nghiên cứu cách tái cấu trúc dữ liệu và quy trình xử lý giữa các dịch vụ. | 26/10/2026 | 26/10/2026 | [Application Migrate Monolith](https://000050.awsfcaj.com/) <br> [Create a Microservice](https://000052.awsfcaj.com/) <br> [Data and Workflow Restructuring](https://000053.awsfcaj.com/) |
 | 3 | **Kiến trúc hướng sự kiện và điều phối quy trình nghiệp vụ** <br> - Phân biệt giao tiếp đồng bộ và bất đồng bộ giữa các Microservices. <br> - Tìm hiểu kiến trúc Event-driven Architecture. <br> - Nghiên cứu cơ chế hàng đợi thông điệp của Amazon SQS và mô hình Publish/Subscribe của Amazon SNS. <br> - Tìm hiểu AWS Step Functions và State Machine trong việc điều phối các tác vụ nghiệp vụ. | 27/10/2026 | 27/10/2026 | [Microservices Messaging and Eventing](https://000054.awsfcaj.com/) <br> [Order Processing with SQS and SNS](https://000083.awsfcaj.com/) <br> [AWS Step Functions](https://000047.awsfcaj.com/) |

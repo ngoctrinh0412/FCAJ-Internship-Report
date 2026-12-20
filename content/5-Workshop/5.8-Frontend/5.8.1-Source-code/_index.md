@@ -21,3 +21,13 @@ LostLink uses a React frontend. Retrieve the revision actually used by the team 
 Provided repository: [QuocDat485/LostLinkProject](https://github.com/QuocDat485/LostLinkProject).
 
 The React frontend uses TypeScript and Vite and builds to `dist/`. Check the branch, commit, Node.js version and mock mode before building.
+
+### Deployment screenshots
+
+#### LostLinkProject repository
+
+![LostLinkProject repository](../../../images/5-workshop/5.8.1/frontend-github-repository.png)
+
+#### Frontend source code structure
+
+![Frontend source code structure](../../../images/5-workshop/5.8.1/frontend-source-structure.png)

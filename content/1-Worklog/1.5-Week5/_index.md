@@ -14,9 +14,9 @@ pre: " <b> 1.5. </b> "
 * Follow the deployment steps in the practical guides for Lightsail Containers, ECS and Fargate.
 * Compare application management in ECS and Kubernetes before studying CI/CD.
 
-### Tasks for the Week:
+### Tasks Completed During the Week
 
-| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
 | Monday | **Packaging applications with Docker** <br> - Read the Dockerfile in the exercise. Identify the base image, installation steps and application startup command. <br> - Distinguish building an image, running a container and storing an image in a registry. | 02/11/2026 | 02/11/2026 | [Docker](https://000015.awsfcaj.com/) |
 | Tuesday | **Deploying with Amazon Lightsail Containers** <br> - Follow the exercise from image selection through container service configuration. <br> - Identify the application port and endpoint and review how to check deployment status. | 03/11/2026 | 03/11/2026 | [Amazon Lightsail Containers](https://000046.awsfcaj.com/vi/) |

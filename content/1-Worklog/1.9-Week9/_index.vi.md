@@ -13,7 +13,7 @@ pre: " <b> 1.9. </b> "
 * Đánh giá phương án quản lý mã nguồn và tự động hóa quá trình build cho LostLink bằng AWS CodeCommit và AWS CodeBuild.
 * Xác định các quyền truy cập và yêu cầu bảo mật cần chuẩn bị trong phạm vi Cloud & Infrastructure.
 
-### Các công việc cần thực hiện trong tuần
+### Các công việc thực hiện trong tuần
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |

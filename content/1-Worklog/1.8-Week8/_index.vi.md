@@ -13,9 +13,9 @@ pre: " <b> 1.8. </b> "
 * Cùng các thành viên trong nhóm đánh giá các đề tài dựa trên yêu cầu hạ tầng, chi phí và thời gian triển khai.
 * Tham gia thiết kế kiến trúc LostLink và xác định phạm vi công việc em phụ trách trong vai trò Cloud & Infrastructure.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc thực hiện trong tuần
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | **Đánh giá đề tài** <br> - Nhóm em chọn các đề tài tiềm năng và phác thảo ý tưởng cho từng phương án. <br> - Xác định dịch vụ AWS cần dùng và đánh giá tính khả thi về tài nguyên, chi phí và thời gian. | 23/11/2026 | 23/11/2026 | [AWS Architecture Center](https://aws.amazon.com/architecture/) |
 | 3 | **Lựa chọn LostLink** <br> - Nhóm em thống nhất chọn đề tài LostLink và xác định các tình huống đăng tin mất đồ, đăng tin nhặt được đồ và tìm kiếm bằng văn bản hoặc hình ảnh. <br> - Tìm hiểu các dịch vụ AWS phù hợp để xác thực người dùng, lưu ảnh và lưu thông tin báo cáo. | 24/11/2026 | 24/11/2026 | [Luồng nghiệp vụ LostLink](../../5-workshop/5.1-workshop-overview/5.1.3-workflow/) <br> [Dịch vụ và quyền truy cập](../../5-workshop/5.1-workshop-overview/5.1.4-aws-services/) |

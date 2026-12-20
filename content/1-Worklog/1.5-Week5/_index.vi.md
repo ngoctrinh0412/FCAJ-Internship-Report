@@ -14,9 +14,9 @@ pre: " <b> 1.5. </b> "
 * Theo dõi các bước triển khai trong tài liệu thực hành Lightsail Containers, ECS và Fargate.
 * So sánh cách quản lý ứng dụng trên ECS và Kubernetes trước khi tìm hiểu CI/CD.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc thực hiện trong tuần
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | **Đóng gói ứng dụng với Docker** <br> - Đọc Dockerfile trong bài thực hành. Xác định image nền, các bước cài đặt và lệnh khởi động ứng dụng. <br> - Phân biệt thao tác xây dựng image, chạy container và lưu image trên registry. | 02/11/2026 | 02/11/2026 | [Docker](https://000015.awsfcaj.com/) |
 | 3 | **Triển khai với Amazon Lightsail Containers** <br> - Theo dõi bài thực hành từ bước chọn image đến cấu hình dịch vụ container. <br> - Xác định cổng ứng dụng, điểm truy cập và cách kiểm tra trạng thái triển khai. | 03/11/2026 | 03/11/2026 | [Amazon Lightsail Containers](https://000046.awsfcaj.com/vi/) |

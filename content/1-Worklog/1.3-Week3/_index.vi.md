@@ -14,9 +14,9 @@ pre: " <b> 1.3. </b> "
 * Đọc nhật ký và chỉ số để nhận biết vấn đề hiệu suất trước khi thay đổi cấu hình.
 * Cân nhắc chi phí, khả năng mở rộng và yêu cầu khôi phục dữ liệu.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc thực hiện trong tuần
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | **Xác định tài nguyên và chi phí** <br> - So sánh Lightsail với EC2 về cấu hình, chi phí và cách quản lý. <br> - Tìm hiểu cách gắn thẻ, tạo Resource Groups và theo dõi ngân sách của từng nhóm tài nguyên. | 19/10/2026 | 19/10/2026 | [Amazon Lightsail](https://000045.awsfcaj.com/) <br> [Tag và AWS Resource Groups](https://000027.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
 | 3 | **Giám sát hệ thống với Amazon CloudWatch** <br> - Tìm hiểu các thành phần Metrics, Logs và Alarms. <br> - Nghiên cứu cách theo dõi các chỉ số hoạt động của EC2. <br> - Tìm hiểu cách thiết lập cảnh báo khi tài nguyên vượt ngưỡng cho phép. <br> - Nghiên cứu vai trò của giám sát trong việc phát hiện và xử lý sự cố. | 20/10/2026 | 20/10/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/) |

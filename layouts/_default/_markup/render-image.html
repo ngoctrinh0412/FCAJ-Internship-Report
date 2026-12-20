@@ -1,0 +1,19 @@
+{{- $src := .Destination -}}
+{{- /* Resolve page resources before static images, including bundle-local images/ paths. */ -}}
+{{- with .Page.Resources.Get .Destination -}}
+  {{- $src = .RelPermalink -}}
+{{- else -}}
+  {{- if findRE "^(\\.\\./)*/?images/" $src -}}
+    {{- $src = replaceRE "^(\\.\\./)*/?" "" $src -}}
+    {{- /* A Windows checkout may preserve a different folder case than the Git tree. */ -}}
+    {{- if hasPrefix (lower $src) "images/5-workshop/" -}}
+      {{- range readDir "static/images" -}}
+        {{- if and .IsDir (eq (lower .Name) "5-workshop") -}}
+          {{- $src = replaceRE "(?i)^images/5-workshop/" (printf "images/%s/" .Name) $src -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+    {{- $src = relURL $src -}}
+  {{- end -}}
+{{- end -}}
+<img alt="{{ .Text | plainify }}" src="{{ $src }}"{{ with .Title }} title="{{ . }}"{{ end }}>

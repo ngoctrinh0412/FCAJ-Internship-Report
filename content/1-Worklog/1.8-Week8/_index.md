@@ -13,9 +13,9 @@ pre: " <b> 1.8. </b> "
 * Evaluate potential projects with the team based on infrastructure requirements, costs and implementation time.
 * Contribute to the LostLink architecture and define my responsibilities in Cloud & Infrastructure.
 
-### Tasks for the Week:
+### Tasks Completed During the Week
 
-| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
 | Monday | **Evaluating project options** <br> - Work with the team to shortlist potential projects and outline each proposal. <br> - Identify the AWS services required and assess feasibility in terms of resources, cost and time. | 23/11/2026 | 23/11/2026 | [AWS Architecture Center](https://aws.amazon.com/architecture/) |
 | Tuesday | **Selecting LostLink** <br> - Agree on LostLink with the team and define use cases for reporting lost and found items and searching by text or image. <br> - Explore AWS services for user authentication, image storage and report storage. | 24/11/2026 | 24/11/2026 | [LostLink Workflows](../../5-workshop/5.1-workshop-overview/5.1.3-workflow/) <br> [Services and Access Permissions](../../5-workshop/5.1-workshop-overview/5.1.4-aws-services/) |

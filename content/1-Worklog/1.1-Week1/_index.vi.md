@@ -14,9 +14,9 @@ pre: " <b> 1.1. </b> "
 * Phân biệt vai trò của IAM, VPC, EC2 và S3 trong một ứng dụng trên AWS.
 * Tìm hiểu cách theo dõi chi phí và cấp quyền cho ứng dụng truy cập tài nguyên.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc thực hiện trong tuần
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | **Làm quen với chương trình FCAJ và nền tảng AWS** <br> - Tìm hiểu nội dung và lộ trình học tập của chương trình First Cloud AI Journey. <br> - Tìm hiểu các khái niệm cơ bản về điện toán đám mây. <br> - Tìm hiểu quy trình đăng ký tài khoản AWS. <br> - Làm quen với giao diện AWS Management Console. | 05/10/2026 | 05/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) <br> [AWS Account](https://000001.awsfcaj.com/) |
 | 3 | **Quản lý tài khoản và chi phí** <br> - Tìm hiểu IAM User, Group, Policy và nguyên tắc cấp quyền tối thiểu. <br> - Xem cách đặt ngân sách với AWS Budgets và tìm kênh hỗ trợ phù hợp trên AWS Support. | 06/10/2026 | 06/10/2026 | [AWS IAM](https://000002.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) <br> [AWS Support](https://000009.awsfcaj.com/) |

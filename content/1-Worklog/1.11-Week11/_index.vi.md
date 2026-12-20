@@ -13,7 +13,7 @@ pre: " <b> 1.11. </b> "
 * Phối hợp với các thành viên trong nhóm để tích hợp các thành phần của LostLink và kiểm tra bản demo.
 * Cập nhật sơ đồ kiến trúc, Proposal và tài liệu Workshop theo cấu hình AWS thực tế trong phạm vi Cloud & Infrastructure.
 
-### Các công việc cần thực hiện trong tuần
+### Các công việc thực hiện trong tuần
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |

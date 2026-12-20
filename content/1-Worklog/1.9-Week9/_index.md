@@ -13,7 +13,7 @@ pre: " <b> 1.9. </b> "
 * Evaluate AWS CodeCommit and AWS CodeBuild as options for managing source code and automating builds for LostLink.
 * Identify access permissions and security requirements within my Cloud & Infrastructure responsibilities.
 
-### Tasks for the Week
+### Tasks Completed During the Week
 
 | Day | Tasks | Start Date | Completion Date | References |
 | --- | --- | --- | --- | --- |

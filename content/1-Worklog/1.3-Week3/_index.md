@@ -14,9 +14,9 @@ pre: " <b> 1.3. </b> "
 * Use logs and metrics to identify performance issues before changing settings.
 * Consider costs, scalability and data recovery requirements.
 
-### Tasks for the Week:
+### Tasks Completed During the Week
 
-| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
 | Monday | **Identifying resources and costs** <br> - Compare Lightsail and EC2 in terms of configuration, cost and management. <br> - Learn how to tag resources, create resource groups and track the budget for each group. | 19/10/2026 | 19/10/2026 | [Amazon Lightsail](https://000045.awsfcaj.com/) <br> [Tag and AWS Resource Groups](https://000027.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) |
 | Tuesday | **System monitoring with Amazon CloudWatch** <br> - Review metrics, logs and alarms. <br> - Study how to monitor EC2 performance metrics. <br> - Learn how to set alerts when resource usage exceeds a threshold. <br> - Examine how monitoring helps detect and resolve incidents. | 20/10/2026 | 20/10/2026 | [Amazon CloudWatch](https://000008.awsfcaj.com/) |

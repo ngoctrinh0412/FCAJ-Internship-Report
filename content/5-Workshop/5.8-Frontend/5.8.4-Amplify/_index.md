@@ -38,3 +38,17 @@ After obtaining the hosting URL, finalize Cognito, API Gateway and frontend sett
 5. Retest all connections in [section 5.9](../../5.9-monitoring-and-testing/#website).
 
 After the site loads, test sign-in, redirects, API access and CORS with the real backend. Disable mock mode only after checking connectivity.
+
+### Deployment screenshots
+
+#### Amplify application settings
+
+![Amplify application settings](../../../images/5-workshop/5.8.4/amplify-app-configuration.png)
+
+#### Production environment settings
+
+![Production environment settings](../../../images/5-workshop/5.8.4/amplify-production-settings.png)
+
+#### Frontend deployment result
+
+![Frontend deployment result](../../../images/5-workshop/5.8.4/amplify-deployment-success.png)

@@ -14,9 +14,9 @@ pre: " <b> 1.1. </b> "
 * Distinguish the roles of IAM, VPC, EC2 and S3 in an AWS application.
 * Learn how to track costs and grant applications access to resources.
 
-### Tasks for the Week:
+### Tasks Completed During the Week
 
-| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
 | Monday | **Introduction to FCAJ and AWS** <br> - Review the First Cloud AI Journey curriculum and learning path. <br> - Study the fundamentals of cloud computing. <br> - Review the AWS account registration process. <br> - Explore the AWS Management Console. | 05/10/2026 | 05/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) <br> [AWS Account](https://000001.awsfcaj.com/) |
 | Tuesday | **Account and cost management** <br> - Study IAM users, groups, policies and the principle of least privilege. <br> - Review how to set budgets in AWS Budgets and find the appropriate AWS Support channel. | 06/10/2026 | 06/10/2026 | [AWS IAM](https://000002.awsfcaj.com/) <br> [AWS Budgets](https://000007.awsfcaj.com/) <br> [AWS Support](https://000009.awsfcaj.com/) |

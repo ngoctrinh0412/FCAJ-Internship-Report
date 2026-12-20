@@ -14,9 +14,9 @@ pre: " <b> 1.2. </b> "
 * Distinguish database schema conversion from data replication.
 * Identify post-migration checks and ways to minimize downtime.
 
-### Tasks for the Week:
+### Tasks Completed During the Week
 
-| Day | Tasks | Start Date | Expected Completion Date | Reference Materials |
+| Day | Tasks | Start Date | Completion Date | Reference Materials |
 | --- | --- | --- | --- | --- |
 | Monday | **Cloud migration overview** <br> - Examine the objectives and benefits of migrating systems to AWS. <br> - Study application and server migration strategies. <br> - Learn how to assess the current system and plan a migration. <br> - Identify security requirements, cost constraints and acceptable downtime. | 12/10/2026 | 12/10/2026 | [First Cloud Journey](https://cloudjourney.awsfcaj.com/) <br> [AWS Pricing Calculator](https://calculator.aws/) |
 | Tuesday | **Virtual machine migration with AWS VM Import/Export** <br> - Review the service’s capabilities and supported virtual machine formats. <br> - Examine the roles of Amazon S3, IAM roles and Amazon EC2 in migration. <br> - Study how to import a virtual machine and create an Amazon Machine Image (AMI). <br> - Review how to launch an EC2 instance from the AMI and perform post-migration checks. <br> - Summarize the key concepts and review resource cleanup. | 13/10/2026 | 13/10/2026 | [AWS VM Import/Export](https://000014.awsfcaj.com/) <br> [Amazon S3](https://000057.awsfcaj.com/) <br> [IAM Role](https://000048.awsfcaj.com/) |

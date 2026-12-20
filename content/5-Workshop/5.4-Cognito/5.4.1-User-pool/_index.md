@@ -32,3 +32,9 @@ AWS generates a new user pool ID when you recreate the pool. Use that ID in the 
 | Pool name | `lostlink-user-pool` |
 | Sign-in options, attributes, password policy | Email and password. Email is required. Passwords must contain at least 8 characters, including uppercase and lowercase letters, a number and a special character. |
 | Verification, MFA | Email confirmation code. MFA is disabled. |
+
+### Deployment screenshots
+
+#### LostLink Cognito user pool
+
+![LostLink Cognito user pool](../../../images/5-workshop/5.4.1/cognito-user-pool-overview.png)

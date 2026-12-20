@@ -13,7 +13,7 @@ pre: " <b> 1.10. </b> "
 * Rà soát kiến trúc LostLink theo góp ý của các thành viên trong nhóm em và điều chỉnh phương án triển khai hạ tầng.
 * Làm rõ cách triển khai Frontend từ GitHub và phối hợp cấu hình xác thực, phân quyền giữa các dịch vụ AWS.
 
-### Các công việc cần thực hiện trong tuần
+### Các công việc thực hiện trong tuần
 
 | Ngày | Công việc | Ngày bắt đầu | Ngày hoàn thành | Tài liệu tham khảo |
 | --- | --- | --- | --- | --- |

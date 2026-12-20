@@ -14,9 +14,9 @@ pre: " <b> 1.6. </b> "
 * Tìm hiểu cách tổ chức dữ liệu trên S3, chuẩn bị dữ liệu với AWS Glue và phân tích bằng Amazon Athena.
 * Phân biệt dữ liệu phục vụ truy vấn phân tích với dữ liệu nghiệp vụ cần cập nhật theo sự kiện.
 
-### Các công việc cần triển khai trong tuần này:
+### Các công việc thực hiện trong tuần
 
-| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành dự kiến | Nguồn tài liệu |
+| Thứ | Công việc | Ngày bắt đầu | Ngày hoàn thành | Nguồn tài liệu |
 | --- | --- | --- | --- | --- |
 | 2 | **Tổ chức dữ liệu trên Amazon S3** <br> - Phân biệt Bucket, Object và lớp lưu trữ. Xem cách tổ chức tệp theo nhóm dữ liệu và kiểm soát quyền truy cập. <br> - Liên hệ cách LostLink tách ảnh tải lên và ảnh phục vụ xử lý AI. | 09/11/2026 | 09/11/2026 | [Amazon S3](https://000057.awsfcaj.com/) <br> [Hai S3 Bucket của LostLink](../../5-workshop/5.2-storage-and-database/5.2.1-s3-bucket/) |
 | 3 | **Lựa chọn cơ sở dữ liệu** <br> - Ôn cách cấu hình, kết nối và sao lưu cơ sở dữ liệu quan hệ trên Amazon RDS. <br> - So sánh cách lưu thông tin báo cáo trên DynamoDB với việc lưu tệp ảnh trên S3. Xác định khóa và kiểu truy vấn cần hỗ trợ. | 10/11/2026 | 10/11/2026 | [Amazon RDS](https://000005.awsfcaj.com/) <br> [Bảng DynamoDB của LostLink](../../5-workshop/5.2-storage-and-database/5.2.2-dynamodb/) <br> [Lambda with S3 and DynamoDB](https://000078.awsfcaj.com/) |

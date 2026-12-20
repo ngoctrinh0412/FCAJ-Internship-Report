@@ -39,3 +39,9 @@ A value of `VITE_USE_MOCK=true` in `.env.example` applies to the example configu
 | Cognito domain / HTTP endpoint | Use `VITE_COGNITO_DOMAIN` for the user pool domain and `VITE_MEMBER_API_BASE_URL` and `VITE_AI_API_BASE_URL` for the HTTP APIs. |
 | WebSocket endpoint | Set `VITE_WS_URL` to the WebSocket stage URL, including the stage name. |
 | Mock flag, env keys | Set `VITE_USE_MOCK=false` for live API requests. Match the keys in `src/config/env.ts`. |
+
+### Deployment screenshots
+
+#### API connection settings in the frontend source code
+
+![API connection settings in the frontend source code](../../../images/5-workshop/5.8.2/frontend-api-config.png)
