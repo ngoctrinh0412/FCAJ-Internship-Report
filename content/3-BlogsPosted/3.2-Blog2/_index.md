@@ -54,7 +54,7 @@ Furthermore, Incremental Processing, Spatial Indexing, Selective Enrichment, and
 
 ### Blog Link
 
-[Blog post published in AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2370543403710618/)
+[View the post on Facebook](https://www.facebook.com/share/p/1Dc8JqV2pX/)
 
 ### References
 
@@ -65,3 +65,7 @@ Furthermore, Incremental Processing, Spatial Indexing, Selective Enrichment, and
 * [Amazon Location Service Places](https://docs.aws.amazon.com/location/latest/developerguide/places.html)
 * [Managing Spatial Data with PostGIS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.PostGIS.html)
 * [Querying Geospatial Data in Amazon Athena](https://docs.aws.amazon.com/athena/latest/ug/querying-geospatial-data.html)
+
+### Post evidence
+
+[![View the Blog 2 post on Facebook](/images/3-BlogsPosted/blog2.1.jpg)](https://www.facebook.com/share/p/1Dc8JqV2pX/)

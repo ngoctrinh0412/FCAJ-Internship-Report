@@ -12,7 +12,7 @@ pre: " <b> 3.1. </b> "
 - **Topic:** Data Engineering & Cost Optimization
 - **Publication Date:** December 14, 2026
 - **Platform:** AWS Study Group
-- **Original Article:** [View Facebook Post](https://www.facebook.com/share/p/154hCsocF3L/)
+- **Original Article:** [View the post on Facebook](https://www.facebook.com/share/p/154hCsocF3L/)
 
 ---
 
@@ -111,4 +111,4 @@ In AWS data analytics architectures, combining Amazon S3, Apache Parquet, Compre
 
 *Individual technical article shared with the AWS Study Group community.*
 
-**Original Article:** [View Facebook Post](https://www.facebook.com/share/p/154hCsocF3L/)
+**Original Article:** [View the post on Facebook](https://www.facebook.com/share/p/154hCsocF3L/)

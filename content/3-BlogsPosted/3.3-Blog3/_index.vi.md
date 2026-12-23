@@ -113,6 +113,10 @@ Kiến trúc này có thể được áp dụng trong nhiều lĩnh vực như I
 
 ## Bài viết gốc
 
-https://www.facebook.com/groups/660548818043427/?multi_permalinks=2370537873711171
+[Xem bài viết trên Facebook](https://www.facebook.com/share/p/19sarEjkFc/)
 
 **Tags:** #AWS #ApacheFlink #AmazonKinesis #AmazonS3 #StreamingProcessing #RealTimeAnalytics #FCAJ #AWSStudyGroup
+
+## Minh chứng bài đăng
+
+[![Xem bài viết Blog 3 trên Facebook](/images/3-BlogsPosted/blog3.1.jpg)](https://www.facebook.com/share/p/19sarEjkFc/)

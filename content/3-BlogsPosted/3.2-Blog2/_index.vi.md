@@ -54,7 +54,7 @@ Ngoài ra, việc áp dụng Incremental Processing, Spatial Indexing, Selective
 
 ### Liên kết bài viết
 
-[Bài viết được đăng tải trên AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj/permalink/2370543403710618/)
+[Xem bài viết trên Facebook](https://www.facebook.com/share/p/1Dc8JqV2pX/)
 
 ### Tài liệu tham khảo
 
@@ -66,3 +66,7 @@ Ngoài ra, việc áp dụng Incremental Processing, Spatial Indexing, Selective
 * [Managing Spatial Data with PostGIS](https://docs.aws.amazon.com/AmazonRDS/latest/UserGuide/Appendix.PostgreSQL.CommonDBATasks.PostGIS.html)
 * [Querying Geospatial Data in Amazon Athena](https://docs.aws.amazon.com/athena/latest/ug/querying-geospatial-data.html)
 
+
+### Minh chứng bài đăng
+
+[![Xem bài viết Blog 2 trên Facebook](/images/3-BlogsPosted/blog2.1.jpg)](https://www.facebook.com/share/p/1Dc8JqV2pX/)
