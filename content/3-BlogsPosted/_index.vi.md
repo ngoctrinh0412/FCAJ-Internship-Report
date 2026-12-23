@@ -6,12 +6,28 @@ chapter: false
 pre: " <b> 3. </b> "
 ---
 
-Trong quá trình thực tập tại First Cloud AI Journey (FCAJ), em đã tìm hiểu các phương pháp xây dựng và tối ưu nền tảng phân tích dữ liệu trên AWS. Từ những kiến thức đã nghiên cứu, em xây dựng bài viết kỹ thuật cá nhân nhằm chia sẻ kiến thức và những bài học thu nhận được với cộng đồng AWS Study Group.
+Trong kỳ thực tập First Cloud AI Journey (FCAJ), em đã viết ba bài blog kỹ thuật về xử lý dữ liệu trên AWS. Các bài viết lần lượt tìm hiểu chi phí truy vấn, lịch sử thay đổi địa giới hành chính và cách xử lý sự kiện đến sai thứ tự.
 
-### [Blog 1 - Tối ưu hiệu năng và chi phí truy vấn Amazon Athena với Parquet, Snappy và Partitioning](3.1-blog1/)
+### 3.1. Cùng một câu SQL, tại sao chi phí truy vấn Athena lại khác nhau? Tối ưu Data Lake với Parquet và Partitioning
 
-Bài viết tập trung phân tích các yếu tố ảnh hưởng đến hiệu năng và chi phí truy vấn dữ liệu trên Amazon Athena. Thông qua việc so sánh định dạng CSV với Parquet kết hợp kỹ thuật nén Snappy và phân vùng dữ liệu, bài viết làm rõ lợi ích của việc tổ chức dữ liệu phù hợp đối với thời gian truy vấn, dung lượng dữ liệu quét và chi phí phân tích.
+Vì sao cùng một câu SQL lại có chi phí khác nhau trên Amazon Athena? Qua ví dụ truy vấn doanh thu theo tháng, bài viết giải thích cách lưu dữ liệu theo cột với Parquet, nén bằng Snappy và phân vùng trên Amazon S3 giúp giảm lượng dữ liệu Athena phải quét.
 
-Quá trình nghiên cứu và xây dựng bài viết giúp em củng cố kiến thức về Amazon S3, AWS Glue và Amazon Athena, đồng thời nâng cao khả năng phân tích số liệu, tối ưu hệ thống dữ liệu và trình bày nội dung kỹ thuật.
+![Kiến trúc xử lý và phân tích dữ liệu trên AWS](/images/3-BlogsPosted/Blog1/architecture.jpg)
 
-**Cộng đồng chia sẻ:** [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj)
+[Đọc bài viết]({{< relref "3.1-Blog1" >}})
+
+### 3.2. Dữ liệu địa lý thay đổi theo thời gian: Thiết kế kiến trúc quản lý địa giới và vị trí trên AWS
+
+Khi địa giới thay đổi, làm thế nào để biết một địa điểm thuộc đơn vị hành chính nào tại thời điểm giao dịch? Bài viết đề xuất kiến trúc trên AWS dùng SCD Type 2 để lưu thời gian hiệu lực của từng phiên bản địa giới và Spatial Join để đối chiếu tọa độ với ranh giới tương ứng.
+
+![Bài viết về quản lý dữ liệu địa lý trên AWS](/images/3-BlogsPosted/blog%202.jpg)
+
+[Đọc bài viết]({{< relref "3.2-Blog2" >}})
+
+### 3.3. Xử lý các dữ liệu trong hệ thống streaming với Apache Flink trên AWS
+
+Sự kiện có thể đến hệ thống theo thứ tự khác với lúc chúng phát sinh. Bài viết trình bày cách Apache Flink nhóm sự kiện theo thời điểm phát sinh, dùng watermark để theo dõi tiến độ và cập nhật kết quả khi dữ liệu đến muộn trong khoảng thời gian cho phép.
+
+![Kiến trúc xử lý dữ liệu streaming trên AWS](/images/3-BlogsPosted/blog%203.jpg)
+
+[Đọc bài viết]({{< relref "3.3-Blog3" >}})
